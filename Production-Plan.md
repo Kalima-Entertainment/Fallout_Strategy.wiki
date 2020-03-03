@@ -15,7 +15,7 @@
 
 
 ## Risk and contingency list
-Overall Gantt Chart
+<dt><img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/Gantt.jpg" height = "100" width = "500" ></img> </dt>
 ## Meetings and postmortems
 
 ||Meeting|Postmortem|Versions|
