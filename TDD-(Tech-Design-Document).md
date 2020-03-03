@@ -3,6 +3,10 @@
 ## Code Style
 
 ## Target hardware
+CPU:
+GPU:
+RAM:
+Memory disk:
 
 ## Performance budgets
 
