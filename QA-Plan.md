@@ -81,12 +81,12 @@ All reported issues must follow the issue template guidelines in order the ensur
 **Projects:** We won't use that property as we'll only use one project.
 **Milestone:** The issue will be assigned to the milestone in which we are currently working.
 
-## Workflows-used 
-### Pre-production
+# Workflows-used 
+## Pre-production
 
-### Alpha
+## Alpha
 
-### Gold
+## Gold
 
 # Process-for-Quality-Testing
 
