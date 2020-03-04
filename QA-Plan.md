@@ -49,10 +49,11 @@ In order to report and solve bugs we'll be using Github Issues.
 ### Build: 
 
 ## Labels
-* 
-* 
-* 
-* 
+* **In Review:** The person with the bug assigned claims to have fixed it and it is waiting for QA approval in order to mark it as completed.
+* **Fixed:** Issue is fixed and approved by QA Manager. 
+* **Duplicate:** The issue already exists. The QA Manager will close the issue.
+* **Invalid:** Issue marked as invalid because it doesn't comply with the reporting requirements.
+* **WontFix: The bug has been detected and reported**
 
 # Process for Quality Testing (is it fun?)
 
