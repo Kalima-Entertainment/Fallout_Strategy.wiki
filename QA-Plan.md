@@ -40,7 +40,7 @@ We'll do a major internal QA testing one week before the delivery of bigger mile
 
 # Bug-Report-Parameters
 ## Template
-### Summary: 
+**Summary:** Explain briefly (1-2 sentences) what is the issue. 
 
 ### Type:
 * Game breaking, unplayable ()
@@ -48,16 +48,16 @@ We'll do a major internal QA testing one week before the delivery of bigger mile
 * Aesthetic, graphical or audio bug ()
 
 ### Priority:
-* Urgent: It needs to be addressed and fixed immediately
-* High: It needs to be addressed and fixed within 48-72 hours.
-* Medium: It needs to be addressed and fixed within a week.
-* Low: It needs to be addressed and fixed if there aren't more important tasks to do at the moment.
+* **Urgent:** It needs to be addressed and fixed immediately
+* **High:** It needs to be addressed and fixed within 48-72 hours.
+* **Medium:** It needs to be addressed and fixed within a week.
+* **Low:** It needs to be addressed and fixed if there aren't more important tasks to do at the moment.
 
 ### Frequency:
-* Always: Occurs more than 70% of the time.
-* High: Occurs 40-70% of the time.
-* Regular: Occurs 10-40% of the time.
-* Low: Occurs less than 10% of the time.
+* **Always:** Occurs more than 70% of the time.
+* **High:** Occurs 40-70% of the time.
+* **Regular:** Occurs 10-40% of the time.
+* **Low:** Occurs less than 10% of the time.
 
 **Steps to reproduce:** Explain how the reproduce the issue step by step in a detailed way so other co-workers can fully understand it.
 
@@ -74,6 +74,12 @@ We'll do a major internal QA testing one week before the delivery of bigger mile
 * **Duplicate:** The issue already exists. The QA Manager will close the issue.
 * **Invalid:** Issue marked as invalid because it doesn't comply with the reporting requirements.
 * **WontFix: The bug has been detected and reported**
+
+## Others
+**Assignees:** Person assigned to fix the issue.
+**Labels:** Indicates information about the bug that will be seen in a sight.
+**Projects:** We won't use that property as we'll only use one project.
+**Milestone:** The issue will be assigned to the milestone in which we are currently working.
 
 # Process for Quality Testing (is it fun?)
 
