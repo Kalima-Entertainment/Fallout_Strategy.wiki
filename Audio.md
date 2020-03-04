@@ -9,22 +9,22 @@ The majority of the audio that we will introduce in our videogame will be fram t
 
 ### Special Effects
 
-## UI Effects
+### UI Effects
 
 
 # Code implementation
 
 # Samples
 
-## Music
+### Music
 
-## Ambient Sound
+### Ambient Sound
 
-## Characters Sounds
+### Characters Sounds
 
-## Special Effects
+### Special Effects
 
-## UI effects
+### UI effects
 
 
 # Technical Guidelines
