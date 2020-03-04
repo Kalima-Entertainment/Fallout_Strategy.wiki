@@ -18,16 +18,6 @@ Our goal is to make an enjoyable experience in a real-time strategy game with re
 | [![Macià Dalmau](https://avatars2.githubusercontent.com/u/47743853?s=400&v=4)](https://github.com/maciadalmau)    | [![Pol Juan](https://avatars3.githubusercontent.com/u/47743898?s=400&v=4)](https://github.com/sauko22) | [![Silvino Medina](https://avatars1.githubusercontent.com/u/47743896?s=400&v=4)](https://github.com/silvino00)  | [![Christian Piña](https://avatars1.githubusercontent.com/u/47557433?s=400&v=4)](https://github.com/christianpi4)  |
 | <a href="https://github.com/maciadalmau" target="_blank">`Art`</a> | <a href="https://github.com/sauko22" target="_blank">`Design`</a> | <a href="https://github.com/silvino00" target="_blank">`Audio`</a> | <a href="https://github.com/christianpi4" target="_blank">`User Interface`</a> |
 
-## Table of Contents
-* [General Analysis](#)
-* [GDD](#)
-* [UI Document](#)
-* [Audio Bible](#)
-* [Art Bible](#)
-* [Tech Design Document](#TDD-(Tech-Design-Document))
-* [QA Plan](#)
-* [Production Plan](#Production-Plan)
-
 ## Social Media
 ### Twitter 
 * [@kalimaentmt](https://twitter.com/kalimaentmt)
