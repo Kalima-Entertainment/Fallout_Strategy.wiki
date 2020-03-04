@@ -20,6 +20,7 @@ In order to report and solve bugs we'll be using Github Issues.
 # Milestone delivery protocol
  
 # Bug properties
+## Template
 ### Summary: 
 
 ### Type:
@@ -39,13 +40,19 @@ In order to report and solve bugs we'll be using Github Issues.
 * Regular ()
 * Low ()
 
-### Steps to reproduce:
+### Steps to reproduce: 
 
-### Actual result:
+### Actual result: 
 
-### Expected result:
+### Expected result: 
 
-### Build
+### Build: 
+
+## Labels
+* 
+* 
+* 
+* 
 
 # Process for Quality Testing (is it fun?)
 
