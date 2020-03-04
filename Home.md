@@ -13,13 +13,13 @@ Our goal is to make an enjoyable experience in a real-time strategy game with re
 | <a href="https://github.com/marcpages2020" target="_blank">**Marc Pagès**</a> | <a href="https://github.com/JBGelsenorJ" target="_blank">**Javier Belda**</a> | <a href="https://github.com/pablogalve" target="_blank">**Pablo Galve**</a> | <a href="https://github.com/Germanins6" target="_blank">**Germán Insua**</a> |
 | :---: |:---:| :---:| :---:|
 | [![Marc Pagès](https://avatars1.githubusercontent.com/u/47534017?s=400&v=4)](https://github.com/marcpages2020)    | [![Javier Belda](https://avatars2.githubusercontent.com/u/33731319?s=400&v=4)](https://github.com/JBGelsenorJ) | [![Pablo Galve](https://avatars3.githubusercontent.com/u/30580652?s=400&v=447534017?s=400&v=4)](https://github.com/pablogalve)  | [![Germán Insua](https://avatars3.githubusercontent.com/u/47743816?s=400&v=4)](https://github.com/Germanins6)  |
-| `Team Leader`| `Management` | `Quality Assurance` | `Code` |
+| Team Leader| Management | Quality Assurance | Code |
 
 
 | <a href="https://github.com/maciadalmau" target="_blank">**Macià Dalmau**</a> | <a href="https://github.com/sauko22" target="_blank">**Pol Juan**</a> | <a href="https://github.com/silvino00" target="_blank">**Silvino Medina**</a> | <a href="https://github.com/christianpi4" target="_blank">**Christian Piña**</a> |
 | :---: |:---:| :---:| :---:|
 | [![Macià Dalmau](https://avatars2.githubusercontent.com/u/47743853?s=400&v=4)](https://github.com/maciadalmau)    | [![Pol Juan](https://avatars3.githubusercontent.com/u/47743898?s=400&v=4)](https://github.com/sauko22) | [![Silvino Medina](https://avatars1.githubusercontent.com/u/47743896?s=400&v=4)](https://github.com/silvino00)  | [![Christian Piña](https://avatars1.githubusercontent.com/u/47557433?s=400&v=4)](https://github.com/christianpi4)  |
-| `Art` | `Design`| `Audio` | `User Interface` |
+| Art | Design| Audio | User Interface |
 
 ## Social Media
 ### Twitter 
