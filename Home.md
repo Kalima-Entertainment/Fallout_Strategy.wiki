@@ -5,6 +5,9 @@ Real-time strategy game produced by 2nd year students from CITM/UPC University i
 Kalima Entertainment is an indie video game company based in Terrassa, Barcelona. It is formed by a group of students from the second year of the Bachelor's degree in Video Game Design and Development.
 Our goal is to make an enjoyable experience in a real-time strategy game with resource management.
 
+
+![LOGITO](https://user-images.githubusercontent.com/47743853/75880778-33d75000-5e1e-11ea-92d9-8bd9913b749b.png)
+
 ## About Us
 
 | <a href="https://github.com/marcpages2020" target="_blank">**Marc Pagès**</a> | <a href="https://github.com/JBGelsenorJ" target="_blank">**Javier Belda**</a> | <a href="https://github.com/pablogalve" target="_blank">**Pablo Galve**</a> | <a href="https://github.com/Germanins6" target="_blank">**Germán Insua**</a> |
