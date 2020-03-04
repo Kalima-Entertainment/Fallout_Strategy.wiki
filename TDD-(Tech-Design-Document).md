@@ -9,6 +9,12 @@ Desktop computer
 * RAM: 16 GB
 * Memory disk: 1 TB
 
+Laptop Computer
+* CPU: Intel Core i7-2720QM 2.20 GHz
+* GPU: 
+* RAM: 8 GB
+* Memory Disk: 1 TB 
+
 ## Performance budgets
 
 ## Branching policy
