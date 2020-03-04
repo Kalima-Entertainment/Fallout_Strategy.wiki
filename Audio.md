@@ -1,1 +1,1 @@
-el pablo es tonto
+The majority of the audio that we will introduce in our videogame will be fram the game Fallout Tactics: Brotherhood of Steel.
