@@ -1,35 +1,20 @@
 In this section, we'll explain the tools, methods, parameters and test that we'll use during the development of the game in order to ensure that it has a solid programming background and it is fun to play.
 
 ##### Table of Contents  
-* [Workflows used ](#Workflows-used)  
-  * [Pre-production](#Pre-production) 
-  * [Alpha](#Alpha)
-  * [Gold](#Gold) 
 * [Milestone Delivery Protocol](#Milestone-Delivery-Protocol)
   * [Big Releases](#Big-Releases)
   * [Small Milestones](#Small-Milestones)
+* [Software to be used](#Software-to-be-used)
 * [Bug Report Parameters](#Bug-Report-Parameters)
   * [Template](#Template)
   * [Labels](#Labels)
   * [Other Parameters](#Other-Parameters)
+* [Workflows used ](#Workflows-used)  
+  * [Pre-production](#Pre-production) 
+  * [Alpha](#Alpha)
+  * [Gold](#Gold) 
+* [Process for Quality Testing](#Process-for-Quality-Testing)
 * [](#)
-* [](#)
-* [](#)
-* [](#)
-
-## Workflows-used 
-### Pre-production
-
-### Alpha
-
-### Gold
-
-# Software to be used 
-## Github Issues
-In order to report and solve bugs we'll be using Github Issues.
-All reported issues must follow the issue template guidelines in order the ensure that the process is efficient.
-
-![GitHub Issues](https://github.blog/wp-content/uploads/2016/07/6629b442-42c7-11e6-954b-88a57821a36a.gif?fit=1994%2C1000)
 
 # Milestone-delivery-protocol
 ## Big Releases
@@ -43,6 +28,15 @@ We'll do a major internal QA testing one week before the delivery of bigger mile
 
 ## Small Milestones
 We'll make a weekly build, followed by a QA test session in order to detect weekly issues and to report them to fix them as soon as possible.
+
+# Software-to-be-used
+## Github Issues
+In order to report and solve bugs we'll be using Github Issues.
+All reported issues must follow the issue template guidelines in order the ensure that the process is efficient.
+
+![GitHub Issues](https://github.blog/wp-content/uploads/2016/07/6629b442-42c7-11e6-954b-88a57821a36a.gif?fit=1994%2C1000)
+
+
 
 # Bug-Report-Parameters
 ## Template
@@ -87,5 +81,12 @@ We'll make a weekly build, followed by a QA test session in order to detect week
 **Projects:** We won't use that property as we'll only use one project.
 **Milestone:** The issue will be assigned to the milestone in which we are currently working.
 
-# Process for Quality Testing (is it fun?)
+## Workflows-used 
+### Pre-production
+
+### Alpha
+
+### Gold
+
+# Process-for-Quality-Testing
 
