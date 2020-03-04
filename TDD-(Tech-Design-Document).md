@@ -3,10 +3,11 @@
 ## Code Style
 
 ## Target hardware
-CPU:
-GPU:
-RAM:
-Memory disk:
+Desktop computer
+* CPU: Intel Core i7-9700 3.00 GHz
+* GPU: Nvidia GeForce GTX 1050 Ti
+* RAM: 16 GB
+* Memory disk: 1 TB
 
 ## Performance budgets
 
