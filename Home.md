@@ -19,9 +19,14 @@ Our goal is to make an enjoyable experience in a real-time strategy game with re
 | <a href="https://github.com/maciadalmau" target="_blank">`Art`</a> | <a href="https://github.com/sauko22" target="_blank">`Design`</a> | <a href="https://github.com/silvino00" target="_blank">`Audio`</a> | <a href="https://github.com/christianpi4" target="_blank">`User Interface`</a> |
 
 ## Table of Contents
-[Headers](#headers)  
-[Emphasis](#emphasis)  
-
+* [General Analysis](#)
+* [GDD](#)
+* [UI Document](#)
+* [Audio Bible](#)
+* [Art Bible](#)
+* [Tech Design Document](#TDD-(Tech-Design-Document))
+* [QA Plan](#)
+* [Production Plan](#Production-Plan)
 
 ## Social Media
 ### Twitter 
