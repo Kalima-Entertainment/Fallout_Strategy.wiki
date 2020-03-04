@@ -6,9 +6,9 @@ In this section, we'll explain the tools, methods, parameters and test that we'l
   * [Alpha](#Alpha)
   * [Gold](#Gold) 
 * [Milestone Delivery Protocol](#Milestone-Delivery-Protocol)
-* [](#)
-* [](#)
-* [](#)
+* [Bug Report Parameters](#Bug-Report-Parameters)
+  * [Template](#Template)
+  * [Labels](#Labels)
 * [](#)
 * [](#)
 * [](#)
@@ -38,7 +38,7 @@ We'll do a major internal QA testing one week before the delivery of bigger mile
 | Alpha  | 17/05/2020  | 10/05/2020  |
 | Gold | 10/06/2020  | 01/06/2020  |
 
-# Bug properties
+# Bug-Report-Parameters
 ## Template
 ### Summary: 
 
@@ -48,24 +48,24 @@ We'll do a major internal QA testing one week before the delivery of bigger mile
 * Aesthetic, graphical or audio bug ()
 
 ### Priority:
-* Urgent ()
-* High  ()
-* Regular ()
-* Low ()
+* Urgent: It needs to be addressed and fixed immediately
+* High: It needs to be addressed and fixed within 48-72 hours.
+* Medium: It needs to be addressed and fixed within a week.
+* Low: It needs to be addressed and fixed if there aren't more important tasks to do at the moment.
 
 ### Frequency:
-* Always ()
-* High ()
-* Regular ()
-* Low ()
+* Always: Occurs more than 70% of the time.
+* High: Occurs 40-70% of the time.
+* Regular: Occurs 10-40% of the time.
+* Low: Occurs less than 10% of the time.
 
-### Steps to reproduce: 
+**Steps to reproduce:** Explain how the reproduce the issue step by step in a detailed way so other co-workers can fully understand it.
 
-### Actual result: 
+**Actual result:** Explain what happens when you follow "Steps to reproduce".
 
-### Expected result: 
+**Expected result:** Explain what should happen when you follow "Steps to reproduce".
 
-### Build: 
+**Build:** Build number in which the issue occurs.
 
 ## Labels
 * **In Review:** The person with the bug assigned claims to have fixed it and it is waiting for QA approval in order to mark it as completed.
