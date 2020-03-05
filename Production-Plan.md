@@ -1,10 +1,10 @@
 ## Calendar
 ||Dates|Miletsones|Versions|
 |---|:---:|---|---|
-|**Sprint 1 - Concept Discovery**|24th of February - 9th of March|[Milestones 1](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/Production-Plan/_edit#concept-discovery-9th-of-march)|0.1|
-|**Sprint 2 - Vertical Slice**|9th of March - 23rd of April|[Milestones 2](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/Production-Plan/_edit#vertical-slice-23rd-of-april)|0.2, 0.3, 0.4, 0.5|
-|**Sprint 3 - Alpha**|23rd of April - 17th of May |[Milestones 3](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/Production-Plan/_edit#alpha-17th-of-may)|0.6, 0.7, 0.8|
-|**Sprint 4 - Gold**|17th of May - 1st of June|[Milestones 4](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/Production-Plan/_edit#gold-1st-of-june)|0.9, 1.0|
+|**Sprint 1 - Concept Discovery**|24th of February - 9th of March|[Milestones 1](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/Production-Plan#concept-discovery-9th-of-march)|0.1|
+|**Sprint 2 - Vertical Slice**|9th of March - 23rd of April|[Milestones 2](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/Production-Plan#vertical-slice-23rd-of-april)|0.2, 0.3, 0.4, 0.5|
+|**Sprint 3 - Alpha**|23rd of April - 17th of May |[Milestones 3](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/Production-Plan#alpha-17th-of-may)|0.6, 0.7, 0.8|
+|**Sprint 4 - Gold**|17th of May - 1st of June|[Milestones 4](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/Production-Plan#gold-1st-of-june)|0.9, 1.0|
 
 ### Milestones
 In order to reach our goal of completing the development of Fallout Strategy in time and leave no bugs in he final versions we have set some milestones distributed through this four big sprints which finish in the delivery dates:
