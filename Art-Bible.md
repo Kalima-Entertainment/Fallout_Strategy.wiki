@@ -27,7 +27,17 @@ full spritesheet <a href="https://github.com/Kalima-Entertainment/Fallout_Strate
 full spritesheet <a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/textures/characters/SuperMutant/SuperMutant_Mele.png"><b>here</b></a>
 ##### Gatherer
 <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/sm_gatherer_wiki.png"></img>
-full spritesheet <a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/textures/characters/SuperMutant/SuperMutant_Gatherer.png"><b>here</b></a>
+full spritesheet <a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/textures/characters/SuperMutant/SuperMutant_Gatherer.png">
+#### Ghouls
+##### Ranged
+<img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/ghoul_ranged_wiki.png"></img>
+full spritesheet <a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/textures/characters/Ghouls/Ghouls_Ranged.png"><b>here</b></a>
+##### Melee
+<img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/ghoul_melee_wiki.png"></img>
+full spritesheet <a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/textures/characters/Ghouls/Ghouls_Melee.png"><b>here</b></a>
+##### Gatherer
+<img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/ghoul_gatherer_wiki.png"></img>
+full spritesheet <a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/textures/characters/Ghouls/Ghouls_Gatherer.png"><b>here</b></a>
 ## Scene
 ## Scale
 ## UI
