@@ -1,4 +1,49 @@
-* Genre, compare to similar games.
-* Technical profile: hardware baseline (cpu, gpu, memory), original resolution, fps, etc
-*  History of the game: Original creators, versions, date of release, hardware, etc.
+# 1 Genre, compare to similar games.
+# 2 History of the game
+# Fallout
+![](https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Fallout_cartell.jpg)
+
+**Fallout: A Post Nuclear Role Playing Game**, also known as simply **Fallout**, developed by [Interplay](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/_edit#interplay) and its division, Dragonplay, and self-published on September 30, 1997, is an open-world turn-based role-playing video game that begins the Fallout series.The game has a post-apocalyptic and retro-futuristic setting, in the aftermath of a global nuclear war in an alternate history timeline mid-22nd century, where the main protagonist is an inhabitant of a vault, who has to survive after the bombs exploded.
+ 
+The game was initially intended to use Steve Jackson Games' GURPS system, but when [Interplay](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/_edit#interplay)  made the decision to drop GURPS on February 12, 1997,it created its own system, SPECIAL. The designers proposed many titles, but they agreed on titling it Armageddon. However, they found out that another [Interplay](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/_edit#interplay) project was going to use that title, so they were obligated to switch again, and Fallout was the team’s favorite among the remainder.
+
+## Interplay
+![](https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/interplay%20logo.png)
+
+Interplay Entertainment Corp. is an American video game developer and publisher based in Los Angeles. The company was founded in 1983 as Interplay Productions by developers Brian Fargo, Jay Patel, Troy Worrell, and Rebecca Heineman (then known as Bill Heineman), as well as investor Chris Wells. As a developer, Interplay is best known as the creator of the Fallout series and as a publisher for the Baldur's Gate, Eartworm Jim series and Descent series.
+More information [here](https://en.wikipedia.org/wiki/Interplay_Entertainment)
+
+
+| Developer  | Interplay Entertainment Corp|
+| ------------- | ------------- |
+| **Publisher**  | Interplay Entertainment (PC) MacPlay (Macintosh) Edusoft (ARG) |
+|**Release Date**  | September 30, 1997 |
+| **Genre**  | Role playing game (RPG) |
+| **Model** | Single-player |
+| **Director**  | [Feargus Urquhart](https://en.wikipedia.org/wiki/Feargus_Urquhart) |
+| **Producer**  | [Tim Cain](https://en.wikipedia.org/wiki/Tim_Cain) |
+| **Designer**  | [Christopher Taylor](https://en.wikipedia.org/wiki/Christopher_Taylor_(game_designer)) |
+| **Programmers**  | [Tim Cain](https://en.wikipedia.org/wiki/Tim_Cain)  [Chris Jones](https://en.wikipedia.org/wiki/Chris_Jones_(game_developer)) |
+| **Artists**  |[Leonard Boyarsky](https://en.wikipedia.org/wiki/Leonard_Boyarsky)   [Jason D. Anderson](https://en.wikipedia.org/wiki/Jason_D._Anderson)   Gary Platner |
+| **Writer**  | Mark O'Green |
+| **Composer**  | [Mark Morgan](https://en.wikipedia.org/wiki/Mark_Morgan_(composer)) |
+| **Platforms** | MS-DOS,Microsoft Windows, Mac OS |
+| **Technical profile**  | [Here](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/_edit#3-technical-profile) |
+| **Available**  | [Steam](https://store.steampowered.com/app/38400/Fallout_A_Post_Nuclear_Role_Playing_Game/) |
+
+# 3 Technical profile
+ |      | Windows | DOS | MAC OS |
+| ------------- | ------------- |-------------|-------------|
+| Release date  | 1997  | 1997 | 1997 |
+| Operating system(OS)  | 95  | 5.0 | 7.5 or greater |
+| Processor(CPU)  | Intel Pentium 90 MHZ  | Intel Pentium | 80 MHz or faster PowerPC |
+| System Memory(RAM)  | 16 MB  | 32 MB | 16 MB (with Virtual Memory turned off)|
+| Hard Disk Drive(HDD)  | 10 MB | 10 MB | 95 MB |
+| Video Card(GPU)  | DirectX 3.0a   | SVGA | 640x480 capable color monitor; Display Library (version 1.0 or greater) required for System 7.5 to System 7.5.2; Display Enabler (version 2.0 or greater) required for System 7.5 to System 7.5.1; DrawSprocket 1.1.2 or later is required for all (classic) system software |
+
+At the time the game was released, the original screen resolution was **640x480**.
+
+
+
+
 * Plot and narrative. Add screenshots as reference# 
