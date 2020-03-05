@@ -7,7 +7,7 @@ In the gameplay of a lot of games we can find a compilation of songs that mimeti
 
 ### Sound effects
 * **Character Sounds**:
-We consider a character everything that the character reproduce when he is hitted, when he punch, when he die or even when he jump or crouch. In the case of our game, jump and crouch sounds will not be necessary, because we won't use this type of animations. So, related with character sounds, those will be the sound effects:
+We consider a character everything that the character reproduce when he is hit, when he punch, when he die or even when he jump or crouch. In the case of our game, jump and crouch sounds will not be necessary, because we won't use this type of animations. So, related with character sounds, those will be the sound effects:
   * Walk
   * Hit
   * Punch
