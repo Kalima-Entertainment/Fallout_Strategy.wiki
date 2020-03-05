@@ -5,7 +5,7 @@
 * [Fallout](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/_edit#fallout)
 * [Interplay](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/_edit#interplay)
 
-[3-Technical profile](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/_edit#interplay)
+[3-Technical profile](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/_edit#3-technical-profile)
 
 [4-Plot and narrative](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/_edit#4-plot-and-narrative-add-screenshots-as-reference)
 
