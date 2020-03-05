@@ -10,9 +10,8 @@ In the gameplay of a lot of games we can find a compilation of songs that mimeti
 We consider a character everything that the character reproduce when he is hit, when he punch, when he die or even when he jump or crouch. In the case of our game, jump and crouch sounds will not be necessary, because we won't use this type of animations. So, related with character sounds, those will be the sound effects:
   * Walk
   * Hit
-  * Punch
+  * Punch/Shot/Loot (depending on the unit)
   * Die
-  * Loot
 
 * **Ambient Sounds**:
 As we said before, in orther to make the experience of the player more inmersive we have decided to use ambient sounds instead of a long song. Some examples wuould be animal sounds, wind, snow, rain, etc. This will make the player be more mimetized with the game and will enjoy more the hole experience.
