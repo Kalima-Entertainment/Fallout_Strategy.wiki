@@ -42,35 +42,39 @@ During the development of the game we will be using three branches:
 
 ## Version list
 In the production plan it is explained in which sprint we are going to implement each feature, here we will determine in which version it will be included. 
+### Sprint 1
 ### 0.1
 * All art included into the project.
-* Simple base for entities.
+* Basic entity system.
 * Basic movement implemented.
+* Zoom.
+### Sprint 2
 ### 0.2
 * All faction entities working.
 * Buildings basic functionality.
 * The player can create multiple entities. 
 ### 0.3
-* Buildings fully working. 
 * Map fully designed and created.
+* Random map functionality implemented. 
+* Resource management. 
 ### 0.4
+* Event system.
 * Fog of War.
-* 2
+* Buildings fully working. 
 ### 0.5
-* 1
-* 2
+* Pause menu.
+* Wild animals. 
+### Sprint 3
 ### 0.6
 * Minimap. 
-* 2
 ### 0.7
 * Fully functional UI.
-* 2
 ### 0.8
-* Deathclaws. 
+* Main menu.
 * Alpha installer.
+### Sprint 4
 ### 0.9
-* 1
-* 2
+* Deathclaws. 
 ### 1.0
 * Polished game. 
 * No bugs left.
