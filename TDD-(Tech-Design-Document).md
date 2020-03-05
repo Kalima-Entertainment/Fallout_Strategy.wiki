@@ -1,14 +1,15 @@
 # Main Index
-* [Target hardware]()
-* [Performance budget]()
+* [Target hardware](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/TDD-(Tech-Design-Document)#target-hardware)
+* [Performance budget](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/TDD-(Tech-Design-Document)#performance-budget)
 * [UML](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/TDD-%28Tech-Design-Document%29/_edit#uml)
-* [Code Style]()
-* [Version list]()
-* [External libraries and tools]()
-* [Build delivery method]()
+* [Code Style](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/TDD-(Tech-Design-Document)#code-style)
+* [Branching policy](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/TDD-(Tech-Design-Document)#branching-policy)
+* [Version list](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/TDD-(Tech-Design-Document)#version-list)
+* [External libraries and tools used](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/TDD-(Tech-Design-Document)#external-libraries-and-tools-used)
+* [Build delivery method](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/TDD-(Tech-Design-Document)#build-delivery-method)
 
 ## Target hardware
-Desktop computer
+#### Desktop computer
 |Component|Requirements|
 |:---|:---|
 |CPU|Intel Core i7-9700 3.00 GHz|
@@ -17,7 +18,7 @@ Desktop computer
 |Memory disk|300 MB|
 |OS|Windows 10|
 ***
-Laptop Computer
+#### Laptop Computer
 |Component|Requirements|
 |:---|:---|
 |CPU| Intel Core i7-2720QM 2.20 GHz|
@@ -37,7 +38,7 @@ Laptop Computer
 During the development of the game we will be using three branches: 
 * Master: for fully working versions.
 * Programming: to implement new features.
-* UI: for ui implementation. 
+* UI: for UI implementation. 
 
 ## Version list
 In the production plan it is explained in which sprint we are going to implement each feature, here we will determine in which version it will be included. 
@@ -59,7 +60,7 @@ In the production plan it is explained in which sprint we are going to implement
 * 1
 * 2
 ### 0.6
-* 1
+* Minimap. 
 * 2
 ### 0.7
 * Fully functional UI.
