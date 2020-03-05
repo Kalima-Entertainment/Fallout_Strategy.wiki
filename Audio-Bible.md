@@ -57,10 +57,10 @@ When talking about how all these sounds will be implemented in the code, we want
   * [Ambient sounds](https://github.com/Kalima-Entertainment/Fallout_Strategy/tree/master/FalloutStrategy/Game/audio/fx/Ambient%20Sounds)
 
 
-  * [UI Sounds](https://github.com/Kalima-Entertainment/Fallout_Strategy/tree/master/FalloutStrategy/Game/audio/fx/Others)
+  * [UI Sounds](https://github.com/Kalima-Entertainment/Fallout_Strategy/tree/master/FalloutStrategy/Game/audio/fx/UI%20Sounds)
     
 
-  * [Others](https://github.com/Kalima-Entertainment/Fallout_Strategy/tree/master/FalloutStrategy/Game/audio/fx/Ambient%20Sounds)
+  * [Others](https://github.com/Kalima-Entertainment/Fallout_Strategy/tree/master/FalloutStrategy/Game/audio/fx/Others)
     * [Foley](https://github.com/Kalima-Entertainment/Fallout_Strategy/tree/master/FalloutStrategy/Game/audio/fx/Others/Foley)
     * [Miscellaneous](https://github.com/Kalima-Entertainment/Fallout_Strategy/tree/master/FalloutStrategy/Game/audio/fx/Others/Miscellaneous)
     * [Vehicles](https://github.com/Kalima-Entertainment/Fallout_Strategy/tree/master/FalloutStrategy/Game/audio/fx/Others/Vehicles)
