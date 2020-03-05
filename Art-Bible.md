@@ -9,44 +9,24 @@ We wanted to do an RTS with a post-apocalyptic style where resources were limite
 
 We have 4 different factions with it's corresponding ranged, melee and gatherer unit.
 
-| Image|Faction|Rol|Link|
+| Image|Faction|Rol|Link to sprites|
 | ------------- | -------------------------------------- | ------------- |------------- |
 | <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/boe_ranged_wiki.png"></img> | Brotherhood of Steel | Ranged | <a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/textures/characters/Brotherhood/Brotherhood_Ranged.png"><b>here</b></a> |
 | <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/boe_melee_wiki.png"></img> | Brotherhood of Steel | Melee | <a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/textures/characters/Brotherhood/Brotherhood_melee.png"><b>here</b></a> |
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/gatherer_wiki.png"></img> | Brotherhood of Steel | Gatherer| <a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/textures/characters/Brotherhood/Brotherhood_gatherer.png"><b>here</b></a> |
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/sm_ranged_wiki.png"></img> | Super Mutant | Ranged| <a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/textures/characters/SuperMutant/SuperMutant_Ranged.png"><b>here</b></a> |
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/sm_melee_wiki.png"></img>| Super Mutant | Melee| <a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/textures/characters/SuperMutant/SuperMutant_Mele.png"><b>here</b></a> |
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/sm_gatherer_wiki.png"></img>| Super Mutant | Gatherer|<a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/textures/characters/SuperMutant/SuperMutant_Gatherer.png"><b>here</b></a> |
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/vault_ranged_wiki.png"></img>| Vault Dwellers | Ranged |<a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/textures/characters/VaultDwellers/Vault_Dweller_Ranged.png.png"><b>here</b></a> |
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/vault_melee_wiki.png"></img>| Vault Dwellers | Melee|<a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/textures/characters/VaultDwellers/Vault_Dweller_Melee.png"><b>here</b></a> |
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/vault_gatherer_wiki.png"></img>| Vault Dwellers | Gatherer|<a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/textures/characters/VaultDwellers/Vault_Dweller_Gatherer.png"><b>here</b></a> |
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/ghoul_ranged_wiki.png"></img>| Ghouls| Ranged|<a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/textures/characters/Ghouls/Ghouls_Ranged.png"><b>here</b></a> |
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/ghoul_melee_wiki.png"></img>| Ghouls| Melee|<a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/textures/characters/Ghouls/Ghouls_Melee.png"><b>here</b></a> |
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/ghoul_gatherer_wiki.png"></img>| Ghouls| Gatherer|<a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/textures/characters/Ghouls/Ghouls_Gatherer.png"><b>here</b></a> |
 
-##### Gatherer
-<img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/gatherer_wiki.png"></img>
-full spritesheet <a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/textures/characters/Brotherhood/Brotherhood_gatherer.png"><b>here</b></a>
-#### Super Mutants
-##### Ranged
-<img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/sm_ranged_wiki.png"></img>
-full spritesheet <a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/textures/characters/SuperMutant/SuperMutant_Ranged.png"><b>here</b></a>
-##### Melee
-<img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/sm_melee_wiki.png"></img>
-full spritesheet <a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/textures/characters/SuperMutant/SuperMutant_Mele.png"><b>here</b></a>
-##### Gatherer
-<img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/sm_gatherer_wiki.png"></img>
-full spritesheet <a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/textures/characters/SuperMutant/SuperMutant_Gatherer.png">
-#### Vault Dwellers
-##### Ranged
-<img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/vault_ranged_wiki.png"></img>
-full spritesheet <a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/textures/characters/VaultDwellers/Vault_Dweller_Ranged.png.png"><b>here</b></a>
-##### Melee
-<img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/vault_melee_wiki.png"></img>
-full spritesheet <a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/textures/characters/VaultDwellers/Vault_Dweller_Melee.png"><b>here</b></a>
-##### Gatherer
-<img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/vault_gatherer_wiki.png"></img>
-full spritesheet <a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/textures/characters/VaultDwellers/Vault_Dweller_Gatherer.png"><b>here</b></a>
-#### Ghouls
-##### Ranged
-<img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/ghoul_ranged_wiki.png"></img>
-full spritesheet <a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/textures/characters/Ghouls/Ghouls_Ranged.png"><b>here</b></a>
-##### Melee
-<img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/ghoul_melee_wiki.png"></img>
-full spritesheet <a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/textures/characters/Ghouls/Ghouls_Melee.png"><b>here</b></a>
-##### Gatherer
-<img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/ghoul_gatherer_wiki.png"></img>
-full spritesheet <a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/textures/characters/Ghouls/Ghouls_Gatherer.png"><b>here</b></a>
+
+
+
 ### Animals
 One of our main resources is food which can be looted from two animals:
 #### Braham
