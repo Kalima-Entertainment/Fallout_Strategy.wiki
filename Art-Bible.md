@@ -6,15 +6,14 @@ We have included all the sprites that we are going to use here. Including charac
 We wanted to do an RTS with a post-apocalyptic style where resources were limited. As the game must be isometric we came up with the idea of being inspired by Fallout.
 
 ## Characters
-### Factions 
+
 We have 4 different factions with it's corresponding ranged, melee and gatherer unit.
-#### Brotherhood of Steel
-##### Ranged
-<img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/boe_ranged_wiki.png"></img>
-full spritesheet <a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/textures/characters/Brotherhood/Brotherhood_Ranged.png"><b>here</b></a>
-##### Melee
-<img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/boe_melee_wiki.png"></img>
-full spritesheet <a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/textures/characters/Brotherhood/Brotherhood_melee.png"><b>here</b></a>
+
+| Image|Faction|Rol|Link|
+| ------------- | -------------------------------------- | ------------- |------------- |
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/boe_ranged_wiki.png"></img> | Brotherhood of Steel | Ranged | <a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/textures/characters/Brotherhood/Brotherhood_Ranged.png"><b>here</b></a> |
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/boe_melee_wiki.png"></img> | Brotherhood of Steel | Melee | <a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/textures/characters/Brotherhood/Brotherhood_melee.png"><b>here</b></a> |
+
 ##### Gatherer
 <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/gatherer_wiki.png"></img>
 full spritesheet <a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/textures/characters/Brotherhood/Brotherhood_gatherer.png"><b>here</b></a>
