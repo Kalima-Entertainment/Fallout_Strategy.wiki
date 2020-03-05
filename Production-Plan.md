@@ -42,9 +42,9 @@ Click to watch it bigger: <a href="https://raw.githubusercontent.com/Kalima-Ente
 ## Risk and contingency list
 |Risk|Probability|Impact|Solution|
 |:---|:---|:---|:---|
-|A member leaves the team|Very unprobable|Very high|His tasks will be distributed equally between the other team members|
-|A member's computer stops working for a medium period like a week|Unprobable|High|Part of his tasks will be equally distributed between the other team members but this member must find a way to keep working to at least do a part of the taks he should be doing|
-|Fatal error in the build which makes the game crash|Probable|High|The members in charge of code try to find the bug. If it'snot found quickly and a release must be made to accomplish the milestone, the whole team helps to find the bug|
+|A member leaves the team|Very unlikely|Very high|His tasks will be distributed equally between the other team members|
+|A member's computer stops working for a medium period like a week|Unlikely|High|Part of his tasks will be equally distributed between the other team members but this member must find a way to keep working to at least do a part of the taks he should be doing|
+|Fatal error in the build which makes the game crash|Likely|High|The members in charge of code try to find the bug. If it's not found quickly and a release must be made to accomplish the milestone, the whole team helps to find the bug|
 |||||
 
 ## Meetings and postmortems
