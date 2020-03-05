@@ -36,7 +36,7 @@ In order to reach our goal of completing the development of Fallout Strategy in 
 * No bugs left.
 
 ## Gantt Chart
-Click to watch it bigger: <a href="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/Gantt.jpg">
+Click the image watch it bigger: <a href="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/Gantt.jpg">
 <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/Gantt.jpg" height = "400" width = "1600"></img></a>
 ### Gant done in [instagantt.com](https://instagantt.com/features-asana-timeline-gantt)
 ## Risk and contingency list
@@ -48,7 +48,8 @@ Click to watch it bigger: <a href="https://raw.githubusercontent.com/Kalima-Ente
 |||||
 
 ## Meetings and postmortems
-During the development process we will meet and do postmortems. The log of this sessions will be updated at its own time.
+Even tho we have 4 sprints we meeting once a week to discuss and distribute tasks among the members of the team, for this distribution we are using <a href="https://hacknplan.com/"> Hacknplan</a> a webpage with many interesting tools to control the workflow, the times and the current situation of every task.
+Normally the asignation and control of this tasks is done while meeting by the Leader or the Manager. If any of the team members is not going to accomplish a task in it's respective time he has to comunicate this to the manager so he can update the Hacknplan to a new date or, if possible, asign someone to help this member to fulfill this task on time. 
 ||Meeting|Postmortem|Versions|
 |---|:---:|---|---|
 |**Sprint 1 - Team + Concept Discovery**|Meeting conclusions|Postmortem|Log of deviation|
