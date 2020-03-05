@@ -38,10 +38,7 @@ full spritesheet <a href="https://github.com/Kalima-Entertainment/Fallout_Strate
 ##### Gatherer
 <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/vault_gatherer_wiki.png"></img>
 full spritesheet <a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/textures/characters/VaultDwellers/Vault_Dweller_Gatherer.png"><b>here</b></a>
-##### Gatherer
-<img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/sm_gatherer_wiki.png"></img>
-full spritesheet <a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/textures/characters/SuperMutant/SuperMutant_Gatherer.png">
-#### Ghoul
+#### Ghouls
 ##### Ranged
 <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/ghoul_ranged_wiki.png"></img>
 full spritesheet <a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/textures/characters/Ghouls/Ghouls_Ranged.png"><b>here</b></a>
