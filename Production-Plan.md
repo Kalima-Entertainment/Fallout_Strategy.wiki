@@ -29,12 +29,14 @@ In order to reach our goal of completing the development of Fallout Strategy in 
 #### Gold (1st of June)
 * Polished game.
 * No bugs left.
+
+## Gantt Chart
+<dt><img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/Gantt.jpg" height = "400" width = "1600" ></img> </dt>
+
 ## Risk and contingency list
 |Risk|Probability|Impact|Solution|
 |:---|:---|:---|:---|
 |a|b|c|d|
-## Gantt Chart
-<dt><img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/Gantt.jpg" height = "400" width = "1600" ></img> </dt>
 
 ## Meetings and postmortems
 During the development process we will meet and do postmortems. The log of this sessions will be updated at its own time.
