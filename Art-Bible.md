@@ -61,6 +61,21 @@ When there are 3 minutes remaining a deathclaw is released for each player to fi
 
 <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/deathclaw.png"></img>
 full spritesheet <a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/textures/characters/Deathclaw/Deathclaw.png"><b>here</b></a>
+## Buildings
+Each faction has it's own buildings, furthermore there are two buildings in a few spots across the map to loot water and bottle caps
+### Factions
+#### Brotherhood
+<img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/FalloutStrategy/Game/textures/characters/Brotherhood/Brotherhood_Buildings.png"></img>
+full spritesheet <a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/textures/characters/Brotherhood/Brotherhood_Buildings.png"><b>here</b></a>
+#### Ghouls
+<img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/FalloutStrategy/Game/textures/characters/Ghouls/Ghouls_Buildings.png"></img>
+full spritesheet <a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/textures/characters/Ghouls/Ghouls_Buildings.png"><b>here</b></a>
+#### Vault Dwellers
+<img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/FalloutStrategy/Game/textures/characters/VaultDwellers/Vault_Dweller_Base.png"></img>
+full spritesheet <a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/textures/characters/VaultDwellers/Vault_Dweller_Base.png"><b>here</b></a>
+#### Super Mutants
+<img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/FalloutStrategy/Game/textures/characters/SuperMutant/Supermutant_Buildings.png"></img>
+full spritesheet <a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/textures/characters/SuperMutant/Supermutant_Buildings.png"><b>here</b></a>
 ## Scene
 ## Scale
 ## UI
