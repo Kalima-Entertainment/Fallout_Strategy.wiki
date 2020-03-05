@@ -1,22 +1,22 @@
 
 [1-Genre](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/#1-genre-compare-to-similar-games)
 
-[2-History of the Game](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/_edit#2-history-of-the-game)
-* [Fallout](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/_edit#fallout)
-* [Interplay](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/_edit#interplay)
+[2-History of the Game](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/#2-history-of-the-game)
+* [Fallout](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/#fallout)
+* [Interplay](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/#interplay)
 
-[3-Technical profile](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/_edit#3-technical-profile)
+[3-Technical profile](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/#3-technical-profile)
 
-[4-Plot and narrative](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/_edit#4-plot-and-narrative-add-screenshots-as-reference)
+[4-Plot and narrative](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/#4-plot-and-narrative-add-screenshots-as-reference)
 
 # 1-Genre, compare to similar games.
 # 2-History of the game
 # Fallout
 ![](https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Fallout_cartell.jpg)
 
-**Fallout: A Post Nuclear Role Playing Game**, also known as simply **Fallout**, developed by [Interplay](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/_edit#interplay) and its division, Dragonplay, and self-published on September 30, 1997, is an open-world turn-based role-playing video game that begins the Fallout series.The game has a post-apocalyptic and retro-futuristic setting, in the aftermath of a global nuclear war in an alternate history timeline mid-22nd century, where the main protagonist is an inhabitant of a vault, who has to survive after the bombs exploded.
+**Fallout: A Post Nuclear Role Playing Game**, also known as simply **Fallout**, developed by [Interplay](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/#interplay) and its division, Dragonplay, and self-published on September 30, 1997, is an open-world turn-based role-playing video game that begins the Fallout series.The game has a post-apocalyptic and retro-futuristic setting, in the aftermath of a global nuclear war in an alternate history timeline mid-22nd century, where the main protagonist is an inhabitant of a vault, who has to survive after the bombs exploded.
  
-The game was initially intended to use Steve Jackson Games' GURPS system, but when [Interplay](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/_edit#interplay)  made the decision to drop GURPS on February 12, 1997,it created its own system, SPECIAL. The designers proposed many titles, but they agreed on titling it Armageddon. However, they found out that another [Interplay](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/_edit#interplay) project was going to use that title, so they were obligated to switch again, and Fallout was the team’s favorite among the remainder.
+The game was initially intended to use Steve Jackson Games' GURPS system, but when [Interplay](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/#interplay)  made the decision to drop GURPS on February 12, 1997,it created its own system, SPECIAL. The designers proposed many titles, but they agreed on titling it Armageddon. However, they found out that another [Interplay](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/_edit#interplay) project was going to use that title, so they were obligated to switch again, and Fallout was the team’s favorite among the remainder.
 
 | Developer  | Interplay Entertainment Corp|
 | ------------- | ------------- |
@@ -32,7 +32,7 @@ The game was initially intended to use Steve Jackson Games' GURPS system, but wh
 | **Writer**  | Mark O'Green |
 | **Composer**  | [Mark Morgan](https://en.wikipedia.org/wiki/Mark_Morgan_(composer)) |
 | **Platforms** | MS-DOS,Microsoft Windows, Mac OS |
-| **Technical profile**  | [Here](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/_edit#3-technical-profile) |
+| **Technical profile**  | [Here](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/#3-technical-profile) |
 | **Available**  | [Steam](https://store.steampowered.com/app/38400/Fallout_A_Post_Nuclear_Role_Playing_Game/) |
 
 ## Interplay
