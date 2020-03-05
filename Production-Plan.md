@@ -21,17 +21,24 @@ In order to reach our goal of completing the development of Fallout Strategy in 
 * Zoom. 
 #### Vertical Slice (23rd of April)
 * Player can create and control multiple entities.
+* Group movement. 
 * Buildings fully working
 * Map fully designed and created.
-* Fog of war.
-* AI.
 * Random modular map generation. 
-
+* Fog of war.
+* Resource management.
+* Wild animals. 
+* Pause menu.
+* Particle systems. 
 #### Alpha (17th of May)
+* Minimap.
+* Loading screen.
+* Main menu.
+* Intro video.
 * Alpha installer. 
-* Deathclaws. 
 * Completely functional UI.
 #### Gold (1st of June)
+* Deathclaws. 
 * Polished game.
 * No bugs left.
 
