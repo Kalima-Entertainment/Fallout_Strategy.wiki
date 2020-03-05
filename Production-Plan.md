@@ -1,3 +1,8 @@
+## Main Index
+* [Calendar](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/Production-Plan#calendar)
+* [Gantt Chart](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/Production-Plan#gantt-chart)
+* [Risk and contingency list](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/Production-Plan#risk-and-contingency-list)
+* [Meetings and Postmortems](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/Production-Plan#meetings-and-postmortems)
 ## Calendar
 ||Dates|Miletsones|Versions|
 |---|:---:|---|---|
@@ -36,7 +41,10 @@ In order to reach our goal of completing the development of Fallout Strategy in 
 ## Risk and contingency list
 |Risk|Probability|Impact|Solution|
 |:---|:---|:---|:---|
-|a|b|c|d|
+|A member leaves the team|Very unprobable|Very high|His tasks will be distributed equally between the other team members|
+|A member's computer stops working for a medium period like a week|Unprobable|High|Part of his tasks will be equally distributed between the other team members but this member must find a way to keep working to at least do a part of the taks he should be doing|
+|Fatal error in the build which makes the game crash|Probable|High|The members in charge of code try to find the bug. If it'snot found quickly and a release must be made to accomplish the milestone, the whole team helps to find the bug|
+|||||
 
 ## Meetings and postmortems
 During the development process we will meet and do postmortems. The log of this sessions will be updated at its own time.
