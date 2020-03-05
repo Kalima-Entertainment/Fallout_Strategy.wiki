@@ -36,9 +36,13 @@
 
 ## Branching policy
 During the development of the game we will be using three branches: 
-* Master: for fully working versions.
+* Master: for fully working versions and releases. 
 * Programming: to implement new features.
 * UI: for UI implementation. 
+![Branches](https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Branching%20Policy.png)
+
+Normally all changes made in programming will be merged into master once it has been tested that these new features all work properly and there are no bugs. When a release date is close this will be made from the master branch.
+The UI branch should mainly interact with the programming one, but in the case that the differences between the two branches are very few and a release must be done, UI can directly be merged into master. 
 
 ## Version list
 In the production plan it is explained in which sprint we are going to implement each feature, here we will determine in which version it will be included. 
