@@ -48,7 +48,7 @@ Click the image watch it bigger: <a href="https://raw.githubusercontent.com/Kali
 |||||
 
 ## Meetings and postmortems
-Even tho we have 4 sprints we meeting once a week to discuss and distribute tasks among the members of the team, for this distribution we are using <a href="https://hacknplan.com/"> Hacknplan</a> a webpage with many interesting tools to control the workflow, the times and the current situation of every task.
+Even though we have 4 sprints we meeting once a week to discuss and distribute tasks among the members of the team, for this distribution we are using <a href="https://hacknplan.com/"> Hacknplan</a> a webpage with many interesting tools to control the workflow, the times and the current situation of every task.
 Normally the asignation and control of this tasks is done while meeting by the Leader or the Manager. If any of the team members is not going to accomplish a task in it's respective time he has to comunicate this to the manager so he can update the Hacknplan to a new date or, if possible, asign someone to help this member to fulfill this task on time. 
 ||Meeting|Postmortem|Versions|
 |---|:---:|---|---|
