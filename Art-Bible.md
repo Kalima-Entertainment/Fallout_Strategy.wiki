@@ -48,6 +48,8 @@ full spritesheet <a href="https://github.com/Kalima-Entertainment/Fallout_Strate
 <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/FalloutStrategy/Game/textures/characters/SuperMutant/Supermutant_Buildings.png"></img>
 full spritesheet <a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/textures/characters/SuperMutant/Supermutant_Buildings.png"><b>here</b></a>
 ## Grounds
+We thoguht that the original floors of the games we base our art on were very simple so we took other from some royalty free websites
+
 ## Scale
 # Analysis of the mood and the intention behind the graphics.
 # Our 
