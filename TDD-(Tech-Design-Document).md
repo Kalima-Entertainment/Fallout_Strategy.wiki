@@ -1,26 +1,83 @@
-## UML
-
-## Code Style
+# Main Index
+* [Target hardware]()
+* [Performance budget]()
+* [UML](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/TDD-%28Tech-Design-Document%29/_edit#uml)
+* [Code Style]()
+* [Version list]()
+* [External libraries and tools]()
+* [Build delivery method]()
 
 ## Target hardware
 Desktop computer
-* CPU: Intel Core i7-9700 3.00 GHz
-* GPU: Nvidia GeForce GTX 1050 Ti
-* RAM: 16 GB
-* Memory disk: 1 TB
-
+|Component|Requirements|
+|:---|:---|
+|CPU|Intel Core i7-9700 3.00 GHz|
+|GPU|Nvidia GeForce GTX 1050 Ti|
+|RAM|16 GB|
+|Memory disk|300 MB|
+|OS|Windows 10|
+***
 Laptop Computer
-* CPU: Intel Core i7-2720QM 2.20 GHz
-* GPU: 
-* RAM: 8 GB
-* Memory Disk: 1 TB 
+|Component|Requirements|
+|:---|:---|
+|CPU| Intel Core i7-2720QM 2.20 GHz|
+|GPU||
+|RAM|8 GB|
+|Memory disk|300 MB|
+|OS|Windows 10|
 
-## Performance budgets
+## Performance budget
+ * The game must run at 60 FPS in order to get a fluid gameplay.
+
+## UML
+// TODO
+## Code Style
 
 ## Branching policy
+During the development of the game we will be using three branches: 
+* Master: for fully working versions.
+* Programming: to implement new features.
+* UI: for ui implementation. 
 
 ## Version list
+In the production plan it is explained in which sprint we are going to implement each feature, here we will determine in which version it will be included. 
+### 0.1
+* All art included into the project.
+* Simple base for entities.
+* Basic movement implemented.
+### 0.2
+* All faction entities working.
+* Buildings basic functionality.
+* The player can create multiple entities. 
+### 0.3
+* Buildings fully working. 
+* Map fully designed and created.
+### 0.4
+* Fog of War.
+* 2
+### 0.5
+* 1
+* 2
+### 0.6
+* 1
+* 2
+### 0.7
+* Fully functional UI.
+* 2
+### 0.8
+* Deathclaws. 
+* Alpha installer.
+### 0.9
+* 1
+* 2
+### 1.0
+* Polished game. 
+* No bugs left.
 
-## External libraries
-* [SDL ](https://www.libsdl.org)
+## External libraries and tools used
+* [Visual Studio Community](https://visualstudio.microsoft.com/es/vs/)
+* [SDL](https://www.libsdl.org)
+* [Adobe Photoshop](https://www.adobe.com/ca/products/photoshop.html)
+* [Tiled 0.17](https://www.mapeditor.org/2016/08/17/tiled-0-17-0-released.html)
+
 ## Build delivery method 
