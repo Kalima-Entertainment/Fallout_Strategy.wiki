@@ -42,12 +42,20 @@ When talking about how all these sounds will be implemented in the code, we want
 ## Samples
 
 * **Music / Soundtrack**
+  * [Main Theme](https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/audio/music/FalloutStrategyMainTheme.ogg)
 
 * **Sound Effects**
 
   * Characters sounds
+    * [SuperMutants](https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/audio/music/FalloutStrategyMainTheme.ogg)
+    * Ghouls
+    * Brotherhood of steel
+    * Vault Dwellers
+
   * Ambient sounds
+
   * UI sounds
+
   * Others
 
 
