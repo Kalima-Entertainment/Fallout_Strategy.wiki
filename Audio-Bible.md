@@ -18,7 +18,7 @@ As we said before, in orther to make the experience of the player more inmersive
 
 * **UI Sounds**:
 We all know that receving feedback when something is done is a very important thing when talking about videogames, so introducing a SFX every time something is done is a very good way to do it. So, taking into account that in the UI of our game there will be lots of buttons and options, we want to make sure that everyone resproduce a sound that makes the player inmerse more in the game.
-Apart from that, we also want to maintain the essence of the original game and preserve the early mid 60s style that make these sounds special.
+Apart from that, we also want to maintain the essence of the original game and preserve the mid 20th century style that make these sounds special.
 
 * **Others**: 
 Apart from characters sounds, ambient sounds and ui sounds, we rae going to introduce some more that do not belong to any of these 3 sections. Some examples would be, cars exlosions, shooting sounds, buildings sounds, etc. Although they do not belong to any of the sections explained before, sounds like the shooting of a gun also inmerse us to the gameplay.
