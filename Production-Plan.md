@@ -38,7 +38,7 @@ In order to reach our goal of completing the development of Fallout Strategy in 
 ## Gantt Chart
 Click to watch it bigger: <a href="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/Gantt.jpg">
 <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/Gantt.jpg" height = "400" width = "1600"></img></a>
-### Gant done in <a href="app.instagantt.com">instagantt.com</a>
+### Gant done in [instagantt.com](https://instagantt.com/features-asana-timeline-gantt)
 ## Risk and contingency list
 |Risk|Probability|Impact|Solution|
 |:---|:---|:---|:---|
