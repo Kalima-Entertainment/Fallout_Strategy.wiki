@@ -58,6 +58,7 @@ full spritesheet <a href="https://github.com/Kalima-Entertainment/Fallout_Strate
 full spritesheet <a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/textures/characters/Animals/Bighorner.png"><b>here</b></a> 
 ### Deathclaw
 When there are 3 minutes remaining a deathclaw is released for each player to fight vs them.
+
 <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/deathclaw.png"></img>
 full spritesheet <a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/textures/characters/Deathclaw/Deathclaw.png"><b>here</b></a>
 ## Scene
