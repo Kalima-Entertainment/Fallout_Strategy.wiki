@@ -48,8 +48,17 @@ full spritesheet <a href="https://github.com/Kalima-Entertainment/Fallout_Strate
 <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/FalloutStrategy/Game/textures/characters/SuperMutant/Supermutant_Buildings.png"></img>
 full spritesheet <a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/textures/characters/SuperMutant/Supermutant_Buildings.png"><b>here</b></a>
 ## Grounds
-We thoguht that the original floors of the games we base our art on were very simple so we took other from some royalty free websites
+We thought that the original floors of the games we base our art on were very simple so we took other from some royalty free websites
+### Basic ground
+<img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/FalloutStrategy/Game/textures/map/Ground.png"></img>
+spritesheet <a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/textures/map/Ground.png"><b>here</b></a>
+
+### Detailed floors
+
+<img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/FalloutStrategy/Game/textures/map/Floors.png"></img>
+spritesheet <a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/textures/map/Floors.png"><b>here</b></a>
 
 ## Scale
 # Analysis of the mood and the intention behind the graphics.
+We tried to honor the aesthetics and essence of the original Fallout's. With a predominance of green and brown tones, simulating a post-nuclear war world in which the resources are limited.
 # Our 
