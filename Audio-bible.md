@@ -7,24 +7,29 @@ In the gameplay of a lot of games we can find a compilation of songs that mimeti
 
 ### Sound effects
 * **Character Sounds**:
-We consider a character sound all this that the character reproduce when he is hitted, when he punch, when he die or even when he jump or crouch. In the case of our game, jump and crouch sounds will not be necessary, because we won't use this type of animations. So, related with character sounds, those will be the sound effects:
+We consider a character everything that the character reproduce when he is hitted, when he punch, when he die or even when he jump or crouch. In the case of our game, jump and crouch sounds will not be necessary, because we won't use this type of animations. So, related with character sounds, those will be the sound effects:
   * Walk
   * Hit
   * Punch
   * Die
   * Loot
 
-
 * **Ambient Sounds**:
 As we said before, in orther to make the experience of the player more inmersive we have decided to use ambient sounds instead of a long song. Some examples wuould be animal sounds, wind, snow, rain, etc. This will make the player be more mimetized with the game and will enjoy more the hole experience.
 
 * **UI Sounds**:
 We all know that receving feedback when something is done is a very important thing when talking about videogames, so introducing a SFX every time something is done is a very good way to do it. So, taking into account that in the UI of our game there will be lots of buttons and options, we want to make sure that everyone resproduce a sound that makes the player inmerse more in the game.
-Apart from that, we also want to maintain the essens of the original game and preserve the 
+Apart from that, we also want to maintain the essence of the original game and preserve the early mid 60s style that make these sounds special.
+
 * **Others**: 
 Apart from characters sounds, ambient sounds and ui sounds, we rae going to introduce some more that do not belong to any of these 3 sections. Some examples would be, cars exlosions, shooting sounds, buildings sounds, etc. Although they do not belong to any of the sections explained before, sounds like the shooting of a gun also inmerse us to the gameplay.
 
 ## Code implementation
+When talking about how all these sounds will be implemented in the code, we want to implement it as orderly as we can, so we have decided to do it with layers.
+* **1st Layer**: The first one will contain the songs that will be used in the intro of the game and in the manu menu, basically because they are the first things to appear.
+* **2nd Layer**: This layer will contiain all the brackground sounds. So, as we said before, ambient sounds will be the ones that are going to appear during the gameplay. Some axaples would be wind, rain, snow, animal sounds, etc.
+* **3rd Layer**: In the third layer we will introduce the UI sounds, both the main menu and the ingame ui, althoug in some cases they can be similar or even the same ones.
+* **4th Layer**: Finally, the last layer will be used for the characters sounds and others, because they are the most spontaneous ones and only belong to the part of gameplay.
 
 
 ## Samples
