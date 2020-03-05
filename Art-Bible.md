@@ -48,6 +48,15 @@ full spritesheet <a href="https://github.com/Kalima-Entertainment/Fallout_Strate
 ##### Gatherer
 <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/ghoul_gatherer_wiki.png"></img>
 full spritesheet <a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/textures/characters/Ghouls/Ghouls_Gatherer.png"><b>here</b></a>
+### Animals
+One of our main resources is food which can be looted from two animals:
+#### Braham
+<img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/Braham.png"></img>
+full spritesheet <a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/textures/characters/Animals/Braham.png"><b>here</b></a> 
+#### Bighorner
+<img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/BigHorner.png"></img>
+full spritesheet <a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/textures/characters/Animals/Bighorner.png"><b>here</b></a> 
+ 
 ## Scene
 ## Scale
 ## UI
