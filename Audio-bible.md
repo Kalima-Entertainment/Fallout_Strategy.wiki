@@ -6,24 +6,19 @@ The majority of the audio that we will introduce in our videogame will be from t
 In the gameplay of a lot of games we can find a compilation of songs that mimetize with the situation of the player, but in this case, Fallout uses a huge compilation of ambient sounds that also immerse you a lot in the game. Due to this fact, songs will only be used in the initial menu of the game, while the player is changing some settings, saving the game, etc.
 
 ### Sound effects
-* Character Sounds
-
+* **Character Sounds**:
 We consider a character sound all this that the character reproduce when he is hitted, when he punch, when he die or even when he jump or crouch. In the case of our game, jump and crouch sounds will not be necessary, because we won't use this type of animations. So, realted with character sounds, those will be the sound effects:
-  ** Walk
+  * Walk
   * Hit
-* * Punch
-* * Die
-* * To loot
+  * Punch
+  * Die
+  * Loot
+
 
 * Ambient Sounds
 * UI Sounds
 * Others
-* Similar games
-  * Street Fighter
-* Similar games
-  * Street Fighter
-* Similar games
-  * Street Fighter
+
 ## Code implementation
 
 
