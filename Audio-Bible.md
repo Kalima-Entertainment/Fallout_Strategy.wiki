@@ -46,19 +46,25 @@ When talking about how all these sounds will be implemented in the code, we want
 
 * **Sound Effects**
 
-  * Characters sounds
-    * [SuperMutants](https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/audio/music/FalloutStrategyMainTheme.ogg)
-    * Ghouls
-    * Brotherhood of steel
-    * Vault Dwellers
+  * [Characters Sounds](https://github.com/Kalima-Entertainment/Fallout_Strategy/tree/master/FalloutStrategy/Game/audio/fx/Characters%20Sounds)
+    * [Super Mutants](https://github.com/Kalima-Entertainment/Fallout_Strategy/tree/master/FalloutStrategy/Game/audio/fx/Characters%20Sounds/Mutants)
+    * [Ghouls](https://github.com/Kalima-Entertainment/Fallout_Strategy/tree/master/FalloutStrategy/Game/audio/fx/Characters%20Sounds/Ghouls)
+    * [Brotherhood of Steel](https://github.com/Kalima-Entertainment/Fallout_Strategy/tree/master/FalloutStrategy/Game/audio/fx/Characters%20Sounds/Brotherhood)
+    * [Vault Dwellers](https://github.com/Kalima-Entertainment/Fallout_Strategy/tree/master/FalloutStrategy/Game/audio/fx/Characters%20Sounds/VaultDwellers)
+    * [Animals](https://github.com/Kalima-Entertainment/Fallout_Strategy/tree/master/FalloutStrategy/Game/audio/fx/Characters%20Sounds/Animals/Brahmin)
+    * [DeathClaw](https://github.com/Kalima-Entertainment/Fallout_Strategy/tree/master/FalloutStrategy/Game/audio/fx/Characters%20Sounds/Deathclaw)
 
-  * Ambient sounds
-
-  * UI sounds
-
-  * Others
+  * [Ambient sounds](https://github.com/Kalima-Entertainment/Fallout_Strategy/tree/master/FalloutStrategy/Game/audio/fx/Ambient%20Sounds)
 
 
+  * [UI Sounds](https://github.com/Kalima-Entertainment/Fallout_Strategy/tree/master/FalloutStrategy/Game/audio/fx/Others)
+    
+
+  * [Others](https://github.com/Kalima-Entertainment/Fallout_Strategy/tree/master/FalloutStrategy/Game/audio/fx/Ambient%20Sounds)
+    * [Foley](https://github.com/Kalima-Entertainment/Fallout_Strategy/tree/master/FalloutStrategy/Game/audio/fx/Others/Foley)
+    * [Miscellaneous](https://github.com/Kalima-Entertainment/Fallout_Strategy/tree/master/FalloutStrategy/Game/audio/fx/Others/Miscellaneous)
+    * [Vehicles](https://github.com/Kalima-Entertainment/Fallout_Strategy/tree/master/FalloutStrategy/Game/audio/fx/Others/Vehicles)
+    * [Weapos](https://github.com/Kalima-Entertainment/Fallout_Strategy/tree/master/FalloutStrategy/Game/audio/fx/Others/Weapons)
 
 ## Technical Guidelines
 All the file formats of the game will be .WAV or .OGG, depending on the tipe of sound that we are talking about. WAV file format will be used for short sounds such as special effects, and OGG file format for longer sounds, such as saoundtracks and dialogues. If there is any problem with the length of a concret sound Audacity will be used to edit it and do whatever is needed.
