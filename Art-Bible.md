@@ -6,6 +6,14 @@ We have included all the sprites that we are going to use here. Including charac
 We wanted to do an RTS with a post-apocalyptic style where resources were limited. As the game must be isometric we came up with the idea of being inspired by Fallout.
 
 ## Characters
+### Factions 
+We have 4 different factions with it's corresponding ranged, melee and gatherer unit.
+#### Brotherhood of Steel
+##### Ranged
+##### Melee
+##### Gatherer
+<img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/gatherer_wiki.png"></img>
+full spritesheet <a href="https://github.com/marcpages2020"><b>here</b></a>
 ## Scene
 ## Scale
 ## UI
