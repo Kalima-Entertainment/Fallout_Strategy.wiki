@@ -18,11 +18,11 @@ We consider a character sound all this that the character reproduce when he is h
 * **Ambient Sounds**:
 As we said before, in orther to make the experience of the player more inmersive we have decided to use ambient sounds instead of a long song. Some examples wuould be animal sounds, wind, snow, rain, etc. This will make the player be more mimetized with the game and will enjoy more the hole experience.
 
-* UI Sounds
+* **UI Sounds**:
 We all know that receaving feedback when something is done is a very important thing when talking about videogames, so introducing a SFX every time something is done is a very good way to do it. So, taking into account that in the UI of our game there will be lots of buttons and options, we want to make sure that everyone resproduce a sound that makes the player inmerse more in the game.
 Apart from that 
 
-* Others
+* **Others**:
 
 ## Code implementation
 
