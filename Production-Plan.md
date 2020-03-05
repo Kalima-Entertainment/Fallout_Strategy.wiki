@@ -55,7 +55,7 @@ Click the image watch it bigger: <a href="https://raw.githubusercontent.com/Kali
 |A release date is close and the work delay is too big to get in time|Likely|Medium-high|All team puts more effort to get as close to the expected content of the release as possible but trying to avoid introducing dangerous bugs|
 |A member is on a holiday with no computer for more than 2 days|Likely|Medium-High|The member has to notify to all the team this situation to prevent a posible delay in the build|
 |A member gets very sick|Likely|Low-Medium|Probably the member would work but with a lower quality and performance so it's possible to expect delays, the team can anticipate this situation and adapt the schedule|
-|||||
+|Time for a milestone was heavily misscalculated and in the middle of the process some tasks are impossible to be commited in order to deliver in time|Unlikely|Very high|The group does a quick meeting in person or by call and priorities are checked. Tasks are ordered depending on their importance and all the team tries to do them in order to at least complete the most important objectives on time. |
 
 ## Meetings and postmortems
 Even though we have 4 sprints we meeting once a week to discuss and distribute tasks among the members of the team, for this distribution we are using <a href="https://hacknplan.com/"> Hacknplan</a> a webpage with many interesting tools to control the workflow, the times and the current situation of every task.
