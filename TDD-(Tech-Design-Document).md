@@ -68,9 +68,9 @@ In the production plan it is explained in which sprint we are going to implement
 ### 0.6
 * Minimap. 
 ### 0.7
-* Fully functional UI.
-### 0.8
 * Main menu.
+### 0.8
+* Fully functional UI.
 * Alpha installer.
 ### Sprint 4
 ### 0.9
