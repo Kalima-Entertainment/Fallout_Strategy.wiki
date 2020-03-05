@@ -33,7 +33,7 @@ The game was initially intended to use Steve Jackson Games' GURPS system, but wh
 | **Composer**  | [Mark Morgan](https://en.wikipedia.org/wiki/Mark_Morgan_(composer)) |
 | **Platforms** | MS-DOS,Microsoft Windows, Mac OS |
 | **Technical profile**  | [Here](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/#3-technical-profile) |
-| **Available**  | [Steam](https://store.steampowered.com/app/38400/Fallout_A_Post_Nuclear_Role_Playing_Game/) |
+| **Available**  | [Steam](https://store.steampowered.com/app/38400/Fallout_A_Post_Nuclear_Role_Playing_Game/) [GOG](https://www.gog.com/game/fallout) |
 
 ## Interplay
 ![](https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/interplay%20logo.png)
