@@ -22,7 +22,7 @@
 |Component|Requirements|
 |:---|:---|
 |CPU| Intel Core i7-2720QM 2.20 GHz|
-|GPU||
+|GPU|Integrated|
 |RAM|8 GB|
 |Memory disk|300 MB|
 |OS|Windows 10|
