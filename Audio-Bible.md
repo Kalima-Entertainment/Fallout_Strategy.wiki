@@ -1,3 +1,12 @@
+## Main Index
+* [General Description](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/Audio-Bible#general-description)
+  * [Music/Soundtrack](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/Audio-Bible#musicsoundtrack) 
+  * [Sound Effects](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/Audio-Bible#sound-effects) 
+* [Code implementation](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/Audio-Bible#code-implementation)
+* [Samples](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/Audio-Bible#samples)
+* [Technical Guidelines](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/Audio-Bible#technical-guidelines)
+* [References](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/Audio-Bible#references)
+
 ## General description
 The majority of the audio that we will introduce in our videogame will be from the original game Fallout Tactics: Brotherhood of Steel. One thing that specially stands out from Fallout games is the usage of music from the 40s and 50s, so we will try to preserve this essence musically talking.
 
