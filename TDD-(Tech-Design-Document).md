@@ -55,24 +55,28 @@ In the production plan it is explained in which sprint we are going to implement
 ### Sprint 2
 ### 0.2
 * All faction entities working.
-* Buildings basic functionality.
 * The player can create multiple entities. 
+* Group movement. 
 ### 0.3
+* Buildings basic functionality.
 * Map fully designed and created.
 * Random map functionality implemented. 
 * Resource management. 
 ### 0.4
 * Event system.
-* Fog of War.
-* Buildings fully working. 
+* Buildings fully implemented.
+* Wild animals. 
 ### 0.5
 * Pause menu.
-* Wild animals. 
+* Fog of War.
+* Particles systems implemented.  
 ### Sprint 3
 ### 0.6
 * Minimap. 
+* Loading screen. 
 ### 0.7
 * Main menu.
+* Intro video. 
 ### 0.8
 * Fully functional UI.
 * Alpha installer.
