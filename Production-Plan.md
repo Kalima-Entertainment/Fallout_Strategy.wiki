@@ -53,6 +53,8 @@ Click the image watch it bigger: <a href="https://raw.githubusercontent.com/Kali
 |A member's computer stops working for a medium period like a week|Unlikely|High|Part of his tasks will be equally distributed between the other team members but this member must find a way to keep working to at least do a part of the taks he should be doing|
 |Fatal error in the build which makes the game crash|Likely|High|The members in charge of code try to find the bug. If it's not found quickly and a release must be made to accomplish the milestone, the whole team helps to find the bug|
 |A release date is close and the work delay is too big to get in time|Likely|Medium-high|All team puts more effort to get as close to the expected content of the release as possible but trying to avoid introducing dangerous bugs|
+|A member is on a holiday with no computer for more than 2 days|Likely|Medium-High|The member has to notify to all the team this situation to prevent a posible delay in the build|
+|A member gets very sick|Likely|Low-Medium|Probably the member would work but with a lower quality and performance so it's possible to expect delays, the team can anticipate this situation and adapt the schedule|
 |||||
 
 ## Meetings and postmortems
