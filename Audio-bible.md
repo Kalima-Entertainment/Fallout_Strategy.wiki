@@ -2,12 +2,22 @@
 The majority of the audio that we will introduce in our videogame will be from the original game Fallout Tactics: Brotherhood of Steel. One thing that specially stands out from Fallout games is the usage of music from the 40s and 50s, so we will try to preserve this essence musically talking. However, soundtracks will only appear at the initial menu, because during the course of the game only ambient sounds, characters sounds and special effects will be used.
 
 
-* ### Music / Soundtrack
+### Music/Soundtrack
+In the gameplay of a lot of games we can find a compilation of songs that mimetize with the situation of the player, but in this case, Fallout uses a huge compilation of ambient sounds that also immerse you a lot in the game. Due to this fact, songs will only be used in the initial menu of the game, while the player is changing some settings, saving the game, etc.
 
-* ### Ambient Sound
+### Sound effects
+* Character Sounds
 
-* ### Special Effects
+We consider a character sound all this that the character reproduce when he is hitted, when he punch, when he die or even when he jump or crouch. In the case of our game, jump and crouch sounds will not be necessary, because we won't use this type of animations. So, realted with character sounds, those will be the sound effects:
+  ** Walk
+  * Hit
+* * Punch
+* * Die
+* * To loot
 
+* Ambient Sounds
+* UI Sounds
+* Others
 
 ## Code implementation
 
