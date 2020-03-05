@@ -10,10 +10,14 @@ We wanted to do an RTS with a post-apocalyptic style where resources were limite
 We have 4 different factions with it's corresponding ranged, melee and gatherer unit.
 #### Brotherhood of Steel
 ##### Ranged
+<img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/boe_ranged_wiki.png"></img>
+full spritesheet <a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/textures/characters/Brotherhood/Brotherhood_Ranged.png"><b>here</b></a>
 ##### Melee
+<img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/boe_melee_wiki.png"></img>
+full spritesheet <a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/textures/characters/Brotherhood/Brotherhood_melee.png"><b>here</b></a>
 ##### Gatherer
 <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/gatherer_wiki.png"></img>
-full spritesheet <a href="https://github.com/marcpages2020"><b>here</b></a>
+full spritesheet <a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/textures/characters/Brotherhood/Brotherhood_gatherer.png"><b>here</b></a>
 ## Scene
 ## Scale
 ## UI
