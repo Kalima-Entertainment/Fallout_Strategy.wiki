@@ -19,10 +19,10 @@ We consider a character sound all this that the character reproduce when he is h
 As we said before, in orther to make the experience of the player more inmersive we have decided to use ambient sounds instead of a long song. Some examples wuould be animal sounds, wind, snow, rain, etc. This will make the player be more mimetized with the game and will enjoy more the hole experience.
 
 * **UI Sounds**:
-We all know that receaving feedback when something is done is a very important thing when talking about videogames, so introducing a SFX every time something is done is a very good way to do it. So, taking into account that in the UI of our game there will be lots of buttons and options, we want to make sure that everyone resproduce a sound that makes the player inmerse more in the game.
-Apart from that 
-
-* **Others**:
+We all know that receving feedback when something is done is a very important thing when talking about videogames, so introducing a SFX every time something is done is a very good way to do it. So, taking into account that in the UI of our game there will be lots of buttons and options, we want to make sure that everyone resproduce a sound that makes the player inmerse more in the game.
+Apart from that, we also want to maintain the essens of the original game and preserve the 
+* **Others**: 
+Apart from characters sounds, ambient sounds and ui sounds, we rae going to introduce some more that do not belong to any of these 3 sections. Some examples would be, cars exlosions, shooting sounds, buildings sounds, etc. Although they do not belong to any of the sections explained before, sounds like the shooting of a gun also inmerse us to the gameplay.
 
 ## Code implementation
 
@@ -37,3 +37,6 @@ Apart from that
 
 ## Technical Guidelines
 All the file formats of the game will be .WAV or .OGG, depending on the tipe of sound that we are talking about. WAV file format will be used for short sounds such as special effects, and OGG file format for longer sounds, such as saoundtracks and dialogues. If there is any problem with the length of a concret sound Audacity will be used to edit it and do whatever is needed.
+
+## References
+All music and sounds used are from the original game, so that, the way it is organized and the feeling that the original game produce will be the same.
