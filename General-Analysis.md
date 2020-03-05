@@ -1,5 +1,5 @@
 
-[1-Genre](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/_edit#1-genre-compare-to-similar-games)
+[1-Genre](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/#1-genre-compare-to-similar-games)
 
 [2-History of the Game](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/_edit#2-history-of-the-game)
 * [Fallout](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/_edit#fallout)
