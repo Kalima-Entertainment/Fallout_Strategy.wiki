@@ -46,6 +46,8 @@ are going to separate the map in quarters and make different versions of them, s
 
 ## Units, Buildings & Resources
 ### The factions
+Each faction has three different units, <i> Gatherer, Melee and Ranged </i> and three different buidlings Base, Barracks and Laboratory which
+
 #### The Brotherhood of Steel
 <img src="https://vignette.wikia.nocookie.net/fallout/images/a/a0/Fallout_New_Vegas_T-51b.jpg/revision/latest?cb=20100925140823" width="480" height="270"></img>
 #### Super Mutants
