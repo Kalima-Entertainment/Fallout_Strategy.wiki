@@ -67,7 +67,10 @@ spritesheet <a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/bl
 <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/FalloutStrategy/Game/textures/map/Floors.png"></img>
 spritesheet <a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/FalloutStrategy/Game/textures/map/Floors.png"><b>here</b></a>
 
-## Scale
 # Analysis of the mood and the intention behind the graphics.
+
+We would like to create a rich, varied and detailed post nuclear world. We set our goal to have a fluid experience, making a world divided into four factions taken from the Fallout game (Brotherhood of Steel, Super Mutants, Ghouls and Vault Dwellers). 
+
 We tried to honor the aesthetics and essence of the original Fallout's. With a predominance of green and brown tones, simulating a post-nuclear war world in which the resources are limited.
-# Our 
+
+
