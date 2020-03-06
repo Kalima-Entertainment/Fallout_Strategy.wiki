@@ -32,9 +32,23 @@ are going to separate the map in quarters and make different versions of them, s
 #### Ghouls
 <img src="https://external-preview.redd.it/PPqHko2n5OV1SOU1TK2P55d_5hf4WQ1oEa0ZIQriDv0.jpg?auto=webp&s=4459eb4ad08c3aa9a740c14e28265c91b5f8ef8c" width="556" height="445"></img>
 #### Vaul Dwellers
-<img src="https://vignette.wikia.nocookie.net/fallout/images/0/05/Votf.jpg/revision/latest?cb=20110116001328"></img>
+<img src="https://vignette.wikia.nocookie.net/fallout/images/d/da/Vault_34_dwellers.jpg/revision/latest?cb=20120430211127" width="525" height="375"></img>
 ### Resources
+#### Nuka Cola bottle caps
+<img src="https://www.turolgames.com/46482-large_default/fallout-wasteland-warfare-nuka-cola-caps-set-english.jpg"></img>
+#### Water
+<img src="https://vignette.wikia.nocookie.net/fallout/images/e/ec/Fo4_Lake_Quannapowitt.jpg/revision/latest?cb=20181001180804" width="563" height="316"></img>
+#### Food
+##### Braham
+<img src="https://vignette.wikia.nocookie.net/fallout/images/5/52/Brahmin_fo4.png/revision/latest?cb=20160106085003" width="563" height="429"></img>
+
+##### Bighorn
+<img src="https://vignette.wikia.nocookie.net/fallout/images/4/47/BigHorner.png/revision/latest?cb=20101110012054" width="355" height="403"></img>
+
 ## Bloodlust
 ### The Deathclaw
+<img src="https://vignette.wikia.nocookie.net/fallout/images/b/bb/Deathclaw_fo4.png/revision/latest?cb=20160101191326" width="401" height="524"></img>
 ## How to win
+<img src="https://falloutfacts.com/other/meaning-of-vault-boy-thumbs-up.jpg" width="364" height="249"></img>
+
 
