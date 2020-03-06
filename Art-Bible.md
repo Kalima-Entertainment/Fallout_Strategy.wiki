@@ -78,6 +78,10 @@ In order to make the world feel real, we have tried to avoid the repetition of e
 
 The colors of the characters, buildings and grounds are painted in bold colors drawn from a 1920s to 1950s palettes. They contrast sharply with the futuristic vibe. This mash-up of old and new results in a rich and eclectic urban jungle for the player to explore.
 
+![0f814d233b032509315a03e252dcacda](https://user-images.githubusercontent.com/47743853/76119573-05a96a00-5ff0-11ea-95d4-0a3c14c7b624.png)
+
+![6a00d834515e6669e2019b0465c8e2970d](https://user-images.githubusercontent.com/47743853/76119627-21147500-5ff0-11ea-95a0-dac52125910e.jpg)
+
 We tried to honor the aesthetics and essence of the original Fallout's. With a predominance of green and brown tones, simulating a post-nuclear war world.
 
 
