@@ -17,6 +17,7 @@
 ## Game Pillars
 
 ## Narrative structure
+Even thought the art of this game is based in the Fallout universe there is no narrative reference from this saga. On <b><i>Fallout Strategy</i></b> you are in a godlike position where you have full control of newborn colony founded in the wasteland, you have to manage different resources and troops to protect your colony from the foreigns colonies or deathly Deathclaws. If you feel with power enough you can also try to conquer the other bases to expand your borders and become the biggest power in the Commonwealth.
 
 ## The Gameplay
 
@@ -91,12 +92,17 @@ Each faction has three different units, <i> Gatherer, Melee and Ranged </i> and 
 <img src="https://www.turolgames.com/46482-large_default/fallout-wasteland-warfare-nuka-cola-caps-set-english.jpg" width="229" height="229"></img>
 #### Water
 <img src="https://vignette.wikia.nocookie.net/fallout/images/e/ec/Fo4_Lake_Quannapowitt.jpg/revision/latest?cb=20181001180804" width="563" height="316"></img>
-#### Food
+#### Food <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/Food-03.png" width="25" height="25"></img>
 ##### Braham
 <img src="https://vignette.wikia.nocookie.net/fallout/images/5/52/Brahmin_fo4.png/revision/latest?cb=20160106085003" width="563" height="429"></img>
 
+Can be directly recolected by the gatherers and produce a maximum of 300<img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/Food-03.png" width="25" height="25"></img>
+
 ##### Bighorn
 <img src="https://vignette.wikia.nocookie.net/fallout/images/4/47/BigHorner.png/revision/latest?cb=20101110012054" width="355" height="403"></img>
+
+It only can be killed by an armored troop (melee/ranged) and then recollected by a gatherer. It can produce a maximum of 500 <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/Food-03.png" width="25" 
+height="25"></img>
 
 ## Bloodlust
 To prevent ties and boring endgames we decided that when there are 3 minutes remaining a Dethclaw will be respawned for each remanining faction. These players will have to deal with this big monster who will try to kill all your troops and destroy your base. 
@@ -105,6 +111,8 @@ The faction which remains most untoched will probably win the game, attacking a 
 
 ### The Deathclaw
 <img src="https://vignette.wikia.nocookie.net/fallout/images/b/bb/Deathclaw_fo4.png/revision/latest?cb=20160101191326" width="401" height="524"></img>
+
+Killing a deathclaw will produce 2000 <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/Food-03.png" width="25" height="25"></img> which will be directly added to your base (if your base is full or has minus than 2000 units of space will be fill to it's maximum).
 
 <i>The Deathclaw is genetically-engineered creatures developed by the United States military to replace humans during close-combat search-and-destroy missions. They escaped into the wild in the aftermath of the Great War, and over the next few decades colonized much of the former United States, becoming apex predators in many of the new, post-War ecosystems.</i>
 
