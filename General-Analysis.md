@@ -63,7 +63,7 @@ At the time the game was released, the original screen resolution was **640x480*
 
 ## Context 
 
-This game takes place in a post-apocalyptic world caused by the **Great War**. This event was a thermonuclear war that faced United States and China, causing the destruction of all participating nations just in a two hours war lapse. 
+This game takes place in a post-apocalyptic world caused by the **Great War**. This event was a thermonuclear war that faced United States and China in 2077, causing the destruction of all participating nations just in a two hours war lapse. 
 
 ### The consequences of this war were: 
 * Global disruption of climate. 
@@ -72,4 +72,7 @@ This game takes place in a post-apocalyptic world caused by the **Great War**. T
 
 ## Main Plot
 
- With previous context begin our story in Fallout 1 with a nuclear shelter named ‘’Vault 13’’ located in South California.
+ With the previous context begin our story in Fallout 1 with a nuclear shelter named _Vault 13_ located in South California.
+
+We are in the year 2161 and our main character belongs to shelter 13. Everything starts with Jacoren, the main supervisor of **_Vault 13_**, wich sends us to get a replacement of the water pumping and recycling chip, for this we are forced to leave our refuge to deal with the threats that plague the outside world known now as **_Wasteland_**
+
