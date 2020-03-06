@@ -1,8 +1,6 @@
 
 [1-Genre](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/-#1-genre-compare-to-similar-games)
 
-//TO DO
-
 [2-History of the Game](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/#2-history-of-the-game)
 * [Fallout](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/#fallout)
 * [Interplay](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/#interplay)
@@ -12,6 +10,9 @@
 [4-Plot and narrative](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/#4-plot-and-narrative-add-screenshots-as-reference)
 
 # 1-Genre, compare to similar games.
+
+//TO DO
+
 # 2-History of the game
 # Fallout
 ![](https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Fallout_cartell.jpg)
