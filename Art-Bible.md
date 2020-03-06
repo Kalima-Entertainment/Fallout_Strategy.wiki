@@ -1,3 +1,11 @@
+* [Art style](#Art-Style)
+  * [Characters](#Characters)
+  * [Animals](#Animals)
+  * [Buildings](#Buildings)
+  * [Grounds](#Grounds)
+* [Analysis of the mood and the intention](#Analysis-of-the-mood-and-the-intention)
+
+
 This document describes the visual look, the mood and the intention behind the graphics for our game Fallout Strategy. It explains the game’s overall art style as well as providing descriptions, concept art and screenshots for all the heads up displays, character models, in-game assets and grounds. Also, this document is created with the intention of setting our artistic goals and to have an art guide when making the game.
 
 We have included all the sprites that we are going to use here. Including characters, grounds, assets, and buildings. 
