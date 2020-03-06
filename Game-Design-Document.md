@@ -51,30 +51,41 @@ Each faction has three different units, <i> Gatherer, Melee and Ranged </i> and 
 <img src="https://vignette.wikia.nocookie.net/fallout/images/a/a0/Fallout_New_Vegas_T-51b.jpg/revision/latest?cb=20100925140823" width="480" height="270"></img>
 |Image|Faction|Type|Damage/Storage*|Health|Movement speed|
 | ------------- | ------------- |-------------------------------------- | ------------- |------------- |-----------------|
-| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/boe_ranged_wiki.png"></img> | Brotherhood of Steel | Ranged | |
-| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/boe_melee_wiki.png"></img> | Brotherhood of Steel | Melee |  |
-| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/gatherer_wiki.png"></img> | Brotherhood of Steel | Gatherer| |
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/boe_ranged_wiki.png"></img> | Brotherhood of Steel | Ranged |200 |200|80|
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/boe_melee_wiki.png"></img> | Brotherhood of Steel | Melee |100|200|80|
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/gatherer_wiki.png"></img> | Brotherhood of Steel | Gatherer|120|200|80|
+
+<i>*The gatherer has no damage because he cannot hit, instead he has storage to carry resources</i> 
 #### Super Mutants
 <img src="https://i.pinimg.com/originals/af/c9/c3/afc9c38f13d0bdf7222f0dca537ea2ba.png" width="563" height="274"></img>
-|Image|Faction|Damage/Storage*|Health|Movement speed|
-| ------------- | -------------------------------------- | ------------- |------------- |-----------------|
-| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/sm_ranged_wiki.png"></img> | Super Mutant | Ranged||
-| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/sm_melee_wiki.png"></img>| Super Mutant | Melee||
-| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/sm_gatherer_wiki.png"></img>| Super Mutant | Gatherer| |
+|Image|Faction|Type|Damage/Storage*|Health|Movement speed|
+| ------------- | -------------------------------------- | ------------- |-------------|------------- |-----------------|
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/sm_ranged_wiki.png"></img> | Super Mutant | Ranged|200|200|80|
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/sm_melee_wiki.png"></img>| Super Mutant | Melee|100|200|80|
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/sm_gatherer_wiki.png"></img>| Super Mutant | Gatherer|100|80|120|
+
+<i>*The gatherer has no damage because he cannot hit, instead he has storage to carry resources</i> 
+
 #### Ghouls
 <img src="https://external-preview.redd.it/PPqHko2n5OV1SOU1TK2P55d_5hf4WQ1oEa0ZIQriDv0.jpg?auto=webp&s=4459eb4ad08c3aa9a740c14e28265c91b5f8ef8c" width="556" height="445"></img>
-|Image|Faction|Damage/Storage*|Health|Movement speed|
-| ------------- | -------------------------------------- | ------------- |------------- |-----------------|
-| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/ghoul_ranged_wiki.png"></img>| Ghouls| Ranged||
-| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/ghoul_melee_wiki.png"></img>| Ghouls| Melee||
-| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/ghoul_gatherer_wiki.png"></img>| Ghouls| Gatherer||
+|Image|Faction|Type|Damage/Storage*|Health|Movement speed|
+| ------------- | -------------------------------------- | ------------- |-------------|------------- |-----------------|
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/ghoul_ranged_wiki.png"></img>| Ghouls| Ranged|100|80|120|
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/ghoul_melee_wiki.png"></img>| Ghouls| Melee|80|80|120|
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/ghoul_gatherer_wiki.png"></img>| Ghouls| Gatherer|80|70|120|
+
+<i>*The gatherer has no damage because he cannot hit, instead he has storage to carry resources</i> 
+
 #### Vaul Dwellers
 <img src="https://vignette.wikia.nocookie.net/fallout/images/d/da/Vault_34_dwellers.jpg/revision/latest?cb=20120430211127" width="525" height="375"></img>
-|Image|Faction|Damage/Storage*|Health|Movement speed|
-| ------------- | -------------------------------------- | ------------- |------------- |-----------------|
-| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/vault_ranged_wiki.png"></img>| Vault Dwellers | Ranged ||
-| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/vault_melee_wiki.png"></img>| Vault Dwellers | Melee||
-| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/vault_gatherer_wiki.png"></img>| Vault Dwellers | Gatherer||
+|Image|Faction|Type|Damage/Storage*|Health|Movement speed|
+| ------------- | -------------------------------------- | -------------|------------- |------------- |-----------------|
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/vault_ranged_wiki.png"></img>| Vault Dwellers | Ranged |120|100|100|
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/vault_melee_wiki.png"></img>| Vault Dwellers | Melee|80|100|100|
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/vault_gatherer_wiki.png"></img>| Vault Dwellers | Gatherer|100|100|100|
+
+<i>*The gatherer has no damage because he cannot hit, instead he has storage to carry resources</i> 
+
 ### Resources
 #### Nuka Cola bottle caps
 <img src="https://www.turolgames.com/46482-large_default/fallout-wasteland-warfare-nuka-cola-caps-set-english.jpg" width="229" height="229"></img>
