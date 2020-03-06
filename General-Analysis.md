@@ -8,14 +8,24 @@
 
 * [Plot and narrative](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/#4-plot-and-narrative-add-screenshots-as-reference)
 
-## Genre
+# Genre
 
-Fallout genre will be RPG, known as Role-Playing Game.
+Fallout genre will be **Action RPG** known as Role-Playing Game.
 
-This implies that
+### RPG Definition
+
+It's a genre of video games where the player controls the actions of a character immersed in some detailed world
+
+***
+
+This implies that Fallout as RPG it has some elements such as:
+* Player Stats
+* Exploration
+* Equipment
+* Storytelling
 
 
-## History of the game
+# History of the game
 ### Fallout
 ![](https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Fallout_cartell.jpg)
 
@@ -49,7 +59,7 @@ More information [here](https://en.wikipedia.org/wiki/Interplay_Entertainment)
 
 
 
-## Technical profile
+# Technical profile
  |      | Windows | DOS | MAC OS |
 | ------------- | ------------- |-------------|-------------|
 | Release date  | 1997  | 1997 | 1997 |
@@ -64,7 +74,7 @@ At the time the game was released, the original screen resolution was **640x480*
 
 
 
-## Plot and narrative
+# Plot and narrative
 
 ### Context 
 
