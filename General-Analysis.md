@@ -1,6 +1,8 @@
 
 [1-Genre](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/-#1-genre-compare-to-similar-games)
 
+//TO DO
+
 [2-History of the Game](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/#2-history-of-the-game)
 * [Fallout](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/#fallout)
 * [Interplay](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/#interplay)
@@ -75,4 +77,7 @@ This game takes place in a post-apocalyptic world caused by the **Great War**. T
  With the previous context begin our story in Fallout 1 with a nuclear shelter named _Vault 13_ located in South California.
 
 We are in the year 2161 and our main character belongs to shelter 13. Everything starts with Jacoren, the main supervisor of **_Vault 13_**, wich sends us to get a replacement of the water pumping and recycling chip, for this we are forced to leave our refuge to deal with the threats that plague the outside world known now as **_Wasteland_**
+
+![Vault 13 Entry](https://i.imgur.com/RmnDnSV.jpg)
+
 
