@@ -60,3 +60,16 @@ At the time the game was released, the original screen resolution was **640x480*
 
 
 # 4-Plot and narrative. Add screenshots as reference# 
+
+## Context 
+
+This game takes place in a post-apocalyptic world caused by the **Great War**. This event was a thermonuclear war that faced United States and China, causing the destruction of all participating nations just in a two hours war lapse. 
+
+### The consequences of this war were: 
+* Global disruption of climate. 
+* Billion of casualties as a result of nuclear blasts and radiation. 
+* Collapse of social government structures. 
+
+## Main Plot
+
+ With previous context begin our story in Fallout 1 with a nuclear shelter named ‘’Vault 13’’ located in South California.
