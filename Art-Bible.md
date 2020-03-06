@@ -12,6 +12,9 @@ We have included all the sprites that we are going to use here. Including charac
 * [Analysis of the mood and the intention](#Analysis-of-the-mood-and-the-intention-behind-the-graphics)
 
 # Art Style
+
+Although Fallout was supposedly in the year 2161, it has a unique style that captured the 1920 to 1940 flavour that has always been a visual undercurrent of the Fallout series, and a high-tech futurism set that covered the city's large and modern structures and skyscrapers.
+
 We wanted to do an RTS with a post-apocalyptic style where resources were limited. As the game must be isometric we came up with the idea of being inspired by Fallout.
 
 ## Characters
@@ -71,7 +74,7 @@ spritesheet <a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/bl
 
 We would like to create a rich, varied and detailed post nuclear world. We set our goal to have a fluid experience, making a world divided into four factions taken from the Fallout game (Brotherhood of Steel, Super Mutants, Ghouls and Vault Dwellers). 
 
-In order to make the world feel real, we have tried to avoid the repetition of environments by taking different assets, buildings and grounds for each type of faction.
+In order to make the world feel real, we have tried to avoid the repetition of environments by taking different assets, buildings and grounds for each type of faction. Architectural variety is important to depict a world. We included some buildings with diferents architectural styles, each with a purpose to represent a unique character.
 
 We tried to honor the aesthetics and essence of the original Fallout's. With a predominance of green and brown tones, simulating a post-nuclear war world in which the resources are limited.
 
