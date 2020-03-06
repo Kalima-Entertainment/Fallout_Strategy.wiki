@@ -90,9 +90,9 @@ Each faction has three different units, <i> Gatherer, Melee and Ranged </i> and 
 <i>*The gatherer has no damage because he cannot hit, instead he has storage to carry resources</i> 
 
 ### Resources
-#### Nuka Cola bottle caps
+#### Nuka Cola bottle caps <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/nukacolacap.png" width="25" height="25">
 <img src="https://www.turolgames.com/46482-large_default/fallout-wasteland-warfare-nuka-cola-caps-set-english.jpg" width="229" height="229"></img>
-#### Water
+#### Water <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/Water.png" width="25" height="25">
 <img src="https://vignette.wikia.nocookie.net/fallout/images/e/ec/Fo4_Lake_Quannapowitt.jpg/revision/latest?cb=20181001180804" width="563" height="316"></img>
 #### Food <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/Food-03.png" width="25" height="25"></img>
 ##### Braham
