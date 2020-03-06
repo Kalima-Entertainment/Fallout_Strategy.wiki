@@ -33,6 +33,7 @@ In order to reach our goal of completing the development of Fallout Strategy in 
 #### Alpha (17th of May)
 * Minimap.
 * Loading screen.
+* Units and buildings can be upgraded. 
 * Main menu.
 * Intro video.
 * Alpha installer. 
