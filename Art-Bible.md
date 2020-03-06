@@ -13,7 +13,7 @@ We have included all the sprites that we are going to use here. Including charac
 
 # Art Style
 
-Although Fallout was supposedly in the year 2161, it has a unique style that captured the 1920 to 1940 flavour that has always been a visual undercurrent of the Fallout series, and a high-tech futurism set that covered the city's large and modern structures and skyscrapers.
+Although Fallout was supposedly in the year 2161, it has a unique style that captured the 1920s to 1940s flavour that has always been a visual undercurrent of the Fallout series, and a high-tech futurism set that covered the city's large and modern structures and skyscrapers.
 
 We wanted to do an RTS with a post-apocalyptic style where resources were limited. As the game must be isometric we came up with the idea of being inspired by Fallout.
 
