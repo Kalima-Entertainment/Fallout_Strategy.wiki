@@ -21,10 +21,10 @@ It's a genre of video games where the player controls the actions of a character
 ***
 
 This implies that Fallout as RPG it has some elements such as:
-* Player Stats
-* Exploration
-* Equipment
-* Storytelling
+* **Player Stats**: Stamina, Strength, Aim...
+* **Exploration**: Different locations `Ex. Caves, Forests, Cities...`
+* **Equipment**: Guns, Clothes, Power Ups...
+* **Storytelling**: Different ways to interact with the player and tell the story.
 
 ### Similar Games
 
