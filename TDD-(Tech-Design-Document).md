@@ -33,6 +33,34 @@
 ## UML
 // TODO
 ## Code Style
+This rules will be applied during the development of this game:
+### Proper variable names.
+* Useful to make code readable as possible. 
+* Variables will be written always without capital letters. `Ex: int AMMO | int ammo`
+* Short and descriptive names. 
+* Variable with more than 1 word must be spaced with ‘_’. `Ex: int player_life`
+
+
+### Proper function names
+* Try to think in a verb that will describe what is going to make that function. `Ex: EatFood()`
+* Unlike variables, functions doesn't have space between words. `Ex: Read_Book() | ReadBook()`
+* Use of capital letters must be done in first letter of each word. `Ex: walkaway() | WalkAway()`
+
+
+
+### Spacing
+* If conditions using just one line must be written in the same line, without braces {}.
+`Ex: if(life <= 0) Lose();`
+
+Ex.2: if(life <= 0)
+{
+Lose();
+}
+
+### Comments
+* Important block codes that aren't part of any function will be titled with: `/**/`
+* Try to comment whenever you can. Think about if need to be commented or not
+* Always make a brief description about each function in header files, this will be helped by function name.
 
 ## Branching policy
 During the development of the game we will be using three branches: 
