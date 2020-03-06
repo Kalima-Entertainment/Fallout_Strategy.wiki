@@ -16,6 +16,8 @@
 * [How to win](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/Game-Design-Document#how-to-win)
 ## Game Pillars
 
+<img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/pillars.png"></img>
+
 ## Narrative structure
 Even thought the art of this game is based in the Fallout universe there is no narrative reference from this saga. On <b><i>Fallout Strategy</i></b> you are in a godlike position where you have full control of newborn colony founded in the wasteland, you have to manage different resources and troops to protect your colony from the foreigns colonies or deathly Deathclaws. If you feel with power enough you can also try to conquer the other bases to expand your borders and become the biggest power in the Commonwealth.
 
