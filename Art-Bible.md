@@ -76,6 +76,8 @@ We would like to create a rich, varied and detailed post nuclear world. We set o
 
 In order to make the world feel real, we have tried to avoid the repetition of environments by taking different assets, buildings and grounds for each type of faction. Architectural variety is important to depict a world. We included some buildings with diferents architectural styles, each with a purpose to represent a unique character.
 
-We tried to honor the aesthetics and essence of the original Fallout's. With a predominance of green and brown tones, simulating a post-nuclear war world in which the resources are limited.
+The colors of the characters, buildings and grounds are painted in bold colors drawn from a 1920s to 1950s palettes. They contrast sharply with the cities of United States of that time. This mash-up of old and new results in a rich and eclectic urban jungle for the player to explore.
+
+We tried to honor the aesthetics and essence of the original Fallout's. With a predominance of green and brown tones, simulating a post-nuclear war world.
 
 
