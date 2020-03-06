@@ -100,7 +100,7 @@ This game takes place in a post-apocalyptic world caused by the **Great War**. T
 
  With the previous context begin our story in Fallout 1 with a nuclear shelter named _Vault 13_ located in South California.
 
-We are in the year 2161 and our main character belongs to shelter 13. Everything starts with Jacoren, the main supervisor of **_Vault 13_**, wich sends us to get a replacement of the water pumping and recycling chip, for this we are forced to leave our refuge to deal with the threats that plague the outside world known now as **_Wasteland_**
+We are in the year 2161 and our main character belongs to shelter 13. Everything starts with Jacoren, the main supervisor of **_Vault 13_**, who sends us to get a replacement of the water pumping and recycling chip, for this reason we are forced to leave our shelter to deal with the threats that plague the outside world known now as **_Wasteland_**
 
 ![Vault 13 Entry](https://i.imgur.com/RmnDnSV.jpg)
 
