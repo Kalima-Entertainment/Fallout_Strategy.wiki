@@ -76,7 +76,7 @@ spritesheet <a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/bl
 
 We would like to create a rich, varied and detailed post nuclear world. We set our goal to have a fluid experience, making a world divided into four factions taken from the Fallout game (Brotherhood of Steel, Super Mutants, Ghouls and Vault Dwellers). 
 
-In order to make the world feel real, we have tried to avoid the repetition of environments by taking different assets, buildings and grounds for each type of faction. Architectural variety is important to depict a world. We included some buildings with diferents architectural styles, each with a purpose to represent a unique character.
+In order to make the world feel real, we have tried to avoid the repetition of environments by taking different assets, buildings and grounds for each type of faction. Architectural variety is important to depict a world. We included some buildings with diferents architectural styles, each with a purpose to represent a unique faction.
 
 The colors of the characters, buildings and grounds are painted in bold colors drawn from a 1920s to 1950s palettes. They contrast sharply with the futuristic vibe. This mash-up of old and new results in a rich and eclectic urban jungle for the player to explore.
 
