@@ -64,7 +64,7 @@ When talking about how all these sounds will be implemented in the code, we want
     * [Foley](https://github.com/Kalima-Entertainment/Fallout_Strategy/tree/master/FalloutStrategy/Game/audio/fx/Others/Foley)
     * [Miscellaneous](https://github.com/Kalima-Entertainment/Fallout_Strategy/tree/master/FalloutStrategy/Game/audio/fx/Others/Miscellaneous)
     * [Vehicles](https://github.com/Kalima-Entertainment/Fallout_Strategy/tree/master/FalloutStrategy/Game/audio/fx/Others/Vehicles)
-    * [Weapos](https://github.com/Kalima-Entertainment/Fallout_Strategy/tree/master/FalloutStrategy/Game/audio/fx/Others/Weapons)
+    * [Weapons](https://github.com/Kalima-Entertainment/Fallout_Strategy/tree/master/FalloutStrategy/Game/audio/fx/Others/Weapons)
 
 ## Technical Guidelines
 All the file formats of the game will be .WAV or .OGG, depending on the tipe of sound that we are talking about. WAV file format will be used for short sounds such as special effects, and OGG file format for longer sounds, such as saoundtracks and dialogues. If there is any problem with the length of a concret sound Audacity will be used to edit it and do whatever is needed.
