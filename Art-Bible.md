@@ -15,7 +15,7 @@ We have included all the sprites that we are going to use here. Including charac
 
 Although Fallout was supposedly in the year 2161, it has a unique style that captured the 1920s to 1940s flavour that has always been a visual undercurrent of the Fallout series, and a high-tech futurism set that covered the city's large and modern structures and skyscrapers.
 
-We would like to do a RTS that does not lose that vibe and transmits being in that post-nuclear world of Fallout. 
+We would like to do a RTS that follows that Fallout vibe and give the feeling of being in that post-nuclear world of Fallout. 
 
 ## Characters
 
