@@ -9,7 +9,7 @@ Our goal is to make an enjoyable experience in a real-time strategy game with re
 ![LOGITO](https://user-images.githubusercontent.com/47743853/75880778-33d75000-5e1e-11ea-92d9-8bd9913b749b.png)
 
 ## About Us
-
+<img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/FotoGrupo.jpeg"></img>
 | <a href="https://github.com/marcpages2020" target="_blank">**Marc Pagès**</a> | <a href="https://github.com/JBGelsenorJ" target="_blank">**Javier Belda**</a> | <a href="https://github.com/pablogalve" target="_blank">**Pablo Galve**</a> | <a href="https://github.com/Germanins6" target="_blank">**Germán Insua**</a> |
 | :---: |:---:| :---:| :---:|
 | [![Marc Pagès](https://avatars1.githubusercontent.com/u/47534017?s=400&v=4)](https://github.com/marcpages2020)    | [![Javier Belda](https://avatars2.githubusercontent.com/u/33731319?s=400&v=4)](https://github.com/JBGelsenorJ) | [![Pablo Galve](https://avatars3.githubusercontent.com/u/30580652?s=400&v=447534017?s=400&v=4)](https://github.com/pablogalve)  | [![Germán Insua](https://avatars3.githubusercontent.com/u/47743816?s=400&v=4)](https://github.com/Germanins6)  |
