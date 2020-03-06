@@ -125,9 +125,11 @@ In the production plan it is explained in which sprint we are going to implement
 ### 0.6
 * Minimap. 
 * Loading screen. 
+* Buildings can be upgraded. 
 ### 0.7
 * Main menu.
 * Intro video. 
+* Units can be upgraded. 
 ### 0.8
 * Fully functional UI.
 * Alpha installer.
