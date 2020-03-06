@@ -12,6 +12,8 @@
 
 Fallout genre will be **Action RPG** known as Role-Playing Game.
 
+*** 
+
 ### RPG Definition
 
 It's a genre of video games where the player controls the actions of a character immersed in some detailed world
@@ -23,6 +25,14 @@ This implies that Fallout as RPG it has some elements such as:
 * Exploration
 * Equipment
 * Storytelling
+
+### Similar Games
+
+| Game | Release Date | Screenshot | Brief Comparison |
+| --- | --- | ---| --- |
+| Baldur's Gate | 1998 | ![Baldur's Gate](https://orig08.deviantart.net/9322/f/2016/118/c/6/baldurs_gate_1_enhanced_edition_g1_by_sparkenstein-da0khsc.png) | TO DO |
+| Diablo | 1996 | ![Diablo ScreenShot 1996](https://blizzardwatch.com/wp-content/uploads/2016/03/diablo-1-header.jpg) | TO DO |
+| Wasteland | 1988 | ![Wasteland 1988](https://4.bp.blogspot.com/-ulM8_bAsYNc/WWpXKAXDPUI/AAAAAAAAJVs/cv-PVQHntNI2AjvNbjNIhnUlEliK6LBvwCLcBGAs/s1600/Mundo%2Bvideojuego%2BWasteland.jpg) | TO DO |
 
 
 # History of the game
