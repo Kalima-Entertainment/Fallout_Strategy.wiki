@@ -37,14 +37,14 @@ This rules will be applied during the development of this game:
 ### Proper variable names.
 * Useful to make code readable as possible. 
 * Short and descriptive names. 
-* Mustn't use no meaning names. `Ex: int gp`
-* Variables will be written always without capital letters. `Ex: int AMMO | int ammo`
-* Variable with more than 1 word must be spaced with ‘_’. `Ex: int player_life`
+* Mustn't use no meaning names. `Ex. int gp`
+* Variables will be written always without capital letters. `Ex. int AMMO | int ammo`
+* Variable with more than 1 word must be spaced with ‘_’. `Ex. int player_life`
 
 ### Proper function names
-* Try to think in a verb that will describe the action that it's going to do that function. `Ex: EatFood()`
-* Unlike variables, functions doesn't have space between words. `Ex: Read_Book() | ReadBook()`
-* Use of capital letters must be done in first letter of each word. `Ex: walkaway() | WalkAway()`
+* Try to think in a verb that will describe the action that it's going to do that function. `Ex. EatFood()`
+* Unlike variables, functions doesn't have space between words. `Ex. Read_Book() | ReadBook()`
+* Use of capital letters must be done in first letter of each word. `Ex. walkaway() | WalkAway()`
 
 ### Use of arithmetic operators
 * Try always to simplify arithmetic operations. `Ex. life = life + 100 | life += 100`
@@ -70,6 +70,7 @@ _}_
 * If conditions using just one line must be written in the same line, without braces {}.
 
 ***
+
 `Ex: if(life <= 0) Lose(); ` | **1 Line**
 
 `Ex.2: if(life <= 0)
@@ -82,7 +83,7 @@ PROS: Readable code and less lines for same stuff. 1 line vs 4 lines.
 ### Comments
 * Important block codes that aren't part of any function will be titled with: `/**/`
 * Try to comment whenever you can. Think about if need to be commented or not
-* Always make a brief description about each function in header files, this will be helped by function name.
+* Always make a brief description about each function in header files, these will be supported by function names.
 
 ## Branching policy
 During the development of the game we will be using three branches: 
