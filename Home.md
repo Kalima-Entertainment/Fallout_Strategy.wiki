@@ -8,7 +8,7 @@ Kalima Entertainment is an indie video game company based in Terrassa, Barcelona
 Our goal is to make an enjoyable experience in a real-time strategy game with resource management.
 
 
-<img src="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Kalima%20Logo%202.png" height="400"></img>
+<img src="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Kalima%20Logo%202.png" height="380"></img>
 ## About Us
 <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/FotoGrupo.jpeg"></img>
 | <a href="https://github.com/marcpages2020" target="_blank">**Marc Pagès**</a> | <a href="https://github.com/JBGelsenorJ" target="_blank">**Javier Belda**</a> | <a href="https://github.com/pablogalve" target="_blank">**Pablo Galve**</a> | <a href="https://github.com/Germanins6" target="_blank">**Germán Insua**</a> |
