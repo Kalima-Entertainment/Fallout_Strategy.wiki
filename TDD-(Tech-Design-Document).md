@@ -38,13 +38,13 @@ This rules will be applied during the development of this game:
 * Useful to make code readable as possible. 
 * Short and descriptive names. 
 * Mustn't use no meaning names. `Ex: int gp`
-* Variables will be written always without capital letters. `Ex: int AMMO | **int ammo** `
+* Variables will be written always without capital letters. `Ex: int AMMO | int ammo`
 * Variable with more than 1 word must be spaced with ‘_’. `Ex: int player_life`
 
 ### Proper function names
 * Try to think in a verb that will describe the action that it's going to do that function. `Ex: EatFood()`
-* Unlike variables, functions doesn't have space between words. `Ex: Read_Book() | **ReadBook()** `
-* Use of capital letters must be done in first letter of each word. `Ex: walkaway() | **WalkAway()** `
+* Unlike variables, functions doesn't have space between words. `Ex: Read_Book() | ReadBook()`
+* Use of capital letters must be done in first letter of each word. `Ex: walkaway() | WalkAway()`
 
 ### Use of arithmetic operators
 * Try always to simplify arithmetic operations. `Ex. life = life + 1000 | life += 100`
