@@ -16,6 +16,12 @@
 ## Controls & Gameplay features
 
 ## The map
+Due to the lack of time for the production of our game we decided that is not attainable to make a random generated map, so to not use the same map every time you play we agreed to simulate this generation by a modular map creation system. We
+are going to separate the map in quarters and make different versions of them, so when you start a game it will ramdomly build the map from this quarters.
+<img src="https://media.moddb.com/images/articles/1/230/229234/auto/34507-utero_xl_bindi.jpg"></img>
+<div>
+    <i>We took the idea from The Binding of Isaac: Rebirth room design, each lvl of this roguelike game has a certain amount of rooms that are generated randomly from a list of room patterns, creating a "new" experience each game</i>
+</div>
 
 ## Units, Buildings & Resources
 ### The factions
