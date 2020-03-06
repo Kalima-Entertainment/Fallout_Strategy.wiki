@@ -40,7 +40,7 @@ are going to separate the map in quarters and make different versions of them, s
 <img src="https://vignette.wikia.nocookie.net/fallout/images/d/da/Vault_34_dwellers.jpg/revision/latest?cb=20120430211127" width="525" height="375"></img>
 ### Resources
 #### Nuka Cola bottle caps
-<img src="https://www.turolgames.com/46482-large_default/fallout-wasteland-warfare-nuka-cola-caps-set-english.jpg"></img>
+<img src="https://www.turolgames.com/46482-large_default/fallout-wasteland-warfare-nuka-cola-caps-set-english.jpg" width="229" height="229"></img>
 #### Water
 <img src="https://vignette.wikia.nocookie.net/fallout/images/e/ec/Fo4_Lake_Quannapowitt.jpg/revision/latest?cb=20181001180804" width="563" height="316"></img>
 #### Food
@@ -51,9 +51,19 @@ are going to separate the map in quarters and make different versions of them, s
 <img src="https://vignette.wikia.nocookie.net/fallout/images/4/47/BigHorner.png/revision/latest?cb=20101110012054" width="355" height="403"></img>
 
 ## Bloodlust
+To prevent ties and boring endgames we decided that when there are 3 minutes remaining a Dethclaw will be respawned for each remanining faction. These players will have to deal with this big monster who will try to kill all your troops and destroy your base. 
+
+The faction which remains most untoched will probably win the game, attacking a weakened rival faction.
+
 ### The Deathclaw
 <img src="https://vignette.wikia.nocookie.net/fallout/images/b/bb/Deathclaw_fo4.png/revision/latest?cb=20160101191326" width="401" height="524"></img>
+
+<i>The Deathclaw is genetically-engineered creatures developed by the United States military to replace humans during close-combat search-and-destroy missions. They escaped into the wild in the aftermath of the Great War, and over the next few decades colonized much of the former United States, becoming apex predators in many of the new, post-War ecosystems.</i>
+
+<a href="https://fallout.fandom.com/wiki/Deathclaw"><i>info from the fallout unofficial wiki</i></a>
+
 ## How to win
+<i><b>Beat all the rival factions to take control of their bases and become the biggest community of the Commonwealth </i></b>
 <img src="https://falloutfacts.com/other/meaning-of-vault-boy-thumbs-up.jpg" width="364" height="249"></img>
 
 
