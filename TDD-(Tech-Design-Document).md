@@ -46,6 +46,10 @@ This rules will be applied during the development of this game:
 * Unlike variables, functions doesn't have space between words. `Ex: Read_Book() | **ReadBook()** `
 * Use of capital letters must be done in first letter of each word. `Ex: walkaway() | **WalkAway()** `
 
+### Use of arithmetic operators
+* Try always to simplify arithmetic operations. `Ex. life = life + 1000 | life += 100`
+* To optimize computer calculation times, try to multiply instead of divide. `Ex. 100/2 | 100 * 0.5`
+
 ### Indentation Style
 * Identation style when using braces after conditions or loops. First brace will be right on the same line as condition or loop.
 
