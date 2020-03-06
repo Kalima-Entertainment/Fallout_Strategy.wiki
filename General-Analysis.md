@@ -9,9 +9,12 @@
 
 [4-Plot and narrative](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/#4-plot-and-narrative-add-screenshots-as-reference)
 
-# 1-Genre, compare to similar games.
+# 1-Genre
 
-//TO DO
+Fallout genre will be RPG, known as Role-Playing Game.
+
+This implies that
+
 
 # 2-History of the game
 # Fallout
@@ -62,7 +65,7 @@ At the time the game was released, the original screen resolution was **640x480*
 
 
 
-# 4-Plot and narrative. Add screenshots as reference# 
+# 4-Plot and narrative
 
 ## Context 
 
