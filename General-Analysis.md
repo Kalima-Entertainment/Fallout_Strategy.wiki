@@ -1,12 +1,12 @@
 # Main Index
 
-* [Genre](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/-#1-genre-compare-to-similar-games)
+* [Genre](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis#genre)
 
-* [History of the Game](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/#2-history-of-the-game)
+* [History of the Game](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis#history-of-the-game)
 
-* [Technical profile](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/#3-technical-profile)
+* [Technical profile](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis#technical-profile)
 
-* [Plot and narrative](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/#4-plot-and-narrative-add-screenshots-as-reference)
+* [Plot and narrative](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis#plot-and-narrative)
 
 # Genre
 
@@ -58,7 +58,7 @@ The game was initially intended to use Steve Jackson Games' GURPS system, but wh
 | **Writer**  | Mark O'Green |
 | **Composer**  | [Mark Morgan](https://en.wikipedia.org/wiki/Mark_Morgan_(composer)) |
 | **Platforms** | MS-DOS,Microsoft Windows, Mac OS |
-| **Technical profile**  | [Here](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/#3-technical-profile) |
+| **Technical profile**  | [Here](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis#technical-profile) |
 | **Available**  | [Steam](https://store.steampowered.com/app/38400/Fallout_A_Post_Nuclear_Role_Playing_Game/) [GOG](https://www.gog.com/game/fallout) |
 
 ### Interplay
