@@ -1,24 +1,22 @@
 ## Main Index
 
-[1-Genre](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/-#1-genre-compare-to-similar-games)
+* [Genre](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/-#1-genre-compare-to-similar-games)
 
-[2-History of the Game](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/#2-history-of-the-game)
-* [Fallout](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/#fallout)
-* [Interplay](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/#interplay)
+* [History of the Game](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/#2-history-of-the-game)
 
-[3-Technical profile](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/#3-technical-profile)
+* [Technical profile](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/#3-technical-profile)
 
-[4-Plot and narrative](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/#4-plot-and-narrative-add-screenshots-as-reference)
+* [Plot and narrative](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/#4-plot-and-narrative-add-screenshots-as-reference)
 
-# 1-Genre
+## Genre
 
 Fallout genre will be RPG, known as Role-Playing Game.
 
 This implies that
 
 
-# 2-History of the game
-# Fallout
+## History of the game
+### Fallout
 ![](https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Fallout_cartell.jpg)
 
 **Fallout: A Post Nuclear Role Playing Game**, also known as simply **Fallout**, developed by [Interplay](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/#interplay) and its division, Dragonplay, and self-published on September 30, 1997, is an open-world turn-based role-playing video game that begins the Fallout series.The game has a post-apocalyptic and retro-futuristic setting, in the aftermath of a global nuclear war in an alternate history timeline mid-22nd century, where the main protagonist is an inhabitant of a vault, who has to survive after the bombs exploded.
@@ -42,7 +40,7 @@ The game was initially intended to use Steve Jackson Games' GURPS system, but wh
 | **Technical profile**  | [Here](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/#3-technical-profile) |
 | **Available**  | [Steam](https://store.steampowered.com/app/38400/Fallout_A_Post_Nuclear_Role_Playing_Game/) [GOG](https://www.gog.com/game/fallout) |
 
-## Interplay
+### Interplay
 ![](https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/interplay%20logo.png)
 
 Interplay Entertainment Corp. is an American video game developer and publisher based in Los Angeles. The company was founded in 1983 as Interplay Productions by developers Brian Fargo, Jay Patel, Troy Worrell, and Rebecca Heineman (then known as Bill Heineman), as well as investor Chris Wells. As a developer, Interplay is best known as the creator of the Fallout series and as a publisher for the Baldur's Gate, Eartworm Jim series and Descent series.
@@ -51,7 +49,7 @@ More information [here](https://en.wikipedia.org/wiki/Interplay_Entertainment)
 
 
 
-# 3-Technical profile
+## Technical profile
  |      | Windows | DOS | MAC OS |
 | ------------- | ------------- |-------------|-------------|
 | Release date  | 1997  | 1997 | 1997 |
@@ -66,9 +64,9 @@ At the time the game was released, the original screen resolution was **640x480*
 
 
 
-# 4-Plot and narrative
+## Plot and narrative
 
-## Context 
+### Context 
 
 This game takes place in a post-apocalyptic world caused by the **Great War**. This event was a thermonuclear war that faced United States and China in 2077, causing the destruction of all participating nations just in a two hours war lapse. 
 
