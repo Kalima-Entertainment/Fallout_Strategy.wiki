@@ -18,12 +18,28 @@
 
 ## Narrative structure
 
-## Controls & Gameplay features
+## The Gameplay
 
+You start with a gatherer and a melee troop, to start enhancing your army and base you will have to collect resources from different places across the wasteland.
+* To collect water you'll have to find pump stations and send your gatherers to retrieve the water from there
+* To collect Nuka Cola bottle caps you'll have to localize old factories and send your gatherers to loot them
+* To collect food you'll have to send your gatherers to hunt brahams or your troops to hunt a Bighorn (more risk but more resources)
+
+With these resources you can do several things:
+
+* With food and water you can create gatherers
+* With food and bottle caps you can create troops
+* With bottle caps and water you can research to enhance your buildings to have more resistance, troops to dealt more damage, quicker troop deploying time...
+
+
+ 
 ## The map
+
 Due to the lack of time for the production of our game we decided that is not attainable to make a random generated map, so to not use the same map every time you play we agreed to simulate this generation by a modular map creation system. We
 are going to separate the map in quarters and make different versions of them, so when you start a game it will ramdomly build the map from this quarters.
+
 <img src="https://media.moddb.com/images/articles/1/230/229234/auto/34507-utero_xl_bindi.jpg" width="680" height="472"></img>
+
 <div>
     <i>We took the idea from The Binding of Isaac: Rebirth room design, each lvl of this roguelike game has a certain amount of rooms that are generated randomly from a list of room patterns, creating a "new" experience each run</i>
 </div>
@@ -63,7 +79,8 @@ The faction which remains most untoched will probably win the game, attacking a 
 <a href="https://fallout.fandom.com/wiki/Deathclaw"><i>info from the fallout unofficial wiki</i></a>
 
 ## How to win
-<i><b>Beat all the rival factions to take control of their bases and become the biggest community of the Commonwealth </i></b>
+<i><b>Beat all the rival factions to take control of their bases and become the biggest and strongest community of the Commonwealth </i></b>
+
 <img src="https://falloutfacts.com/other/meaning-of-vault-boy-thumbs-up.jpg" width="364" height="249"></img>
 
 
