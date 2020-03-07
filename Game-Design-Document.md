@@ -160,7 +160,7 @@ The faction which remains most untoched will probably win the game, attacking a 
 
 |Image|Resources|Life|Unit responsible|Loot|
 | ------------- | ------------- |--------------------- | ------------- |------------- |
-| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/deathclaw.png" width="100" height="100"></img> | Food | 5.000 | All the units | 2000  <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/Food-03.png" width="25" height="25"></img> which will be directly added to your base (if your base is full or has minus than 2000 units of space will be fill to it's maximum) |
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/deathclaw.png" width="100" height="136"></img> | Food | 5.000 | All the units | 2000  <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/Food-03.png" width="25" height="25"></img> which will be directly added to your base (if your base is full or has minus than 2000 units of space will be fill to it's maximum) |
 
 
 <i>The Deathclaw is genetically-engineered creatures developed by the United States military to replace humans during close-combat search-and-destroy missions. They escaped into the wild in the aftermath of the Great War, and over the next few decades colonized much of the former United States, becoming apex predators in many of the new, post-War ecosystems.</i>
