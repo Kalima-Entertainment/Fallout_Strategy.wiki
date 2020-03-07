@@ -103,9 +103,9 @@ Each faction has three different units, <i> Gatherer, Melee and Ranged </i> and 
 #### Buildings
 |Image|Building|Life| Brief Description|
 | ------------- | ------------- |--------------------- | ------------- |
-| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/base_brother.png" width="100" height="100"></img> | Base | 32.000 | It's main function is to create gatherers |
-| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/laboratory_brother.png" width="100" height="100"></img> | Laboratory | 24.000 | It's main function is to stack resources and conduct all the investigations to unlock differents boosts |
-| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/base_brother.png" width="100" height="100"></img> | Barrack | 28.000 | It's main function is to create melee and ranged units |
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/base_brother.png"></img> | Base | 32.000 | It's main function is to create gatherers |
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/laboratory_brother.png"></img> | Laboratory | 24.000 | It's main function is to stack resources and conduct all the investigations to unlock differents boosts |
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/base_brother.png"></img> | Barrack | 28.000 | It's main function is to create melee and ranged units |
 
 
 #### Super Mutants
@@ -121,8 +121,8 @@ Each faction has three different units, <i> Gatherer, Melee and Ranged </i> and 
 #### Buildings
 |Image|Building|Life| Brief Description|
 | ------------- | ------------- |--------------------- | ------------- |
-| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/super_base.png" width="100" height="100"></img> | Base | 32.000 | It's main function is to create gatherers |
-| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/super_lab.png" width="100" height="100"></img> | Laboratory | 24.000 | It's main function is to stack resources and conduct all the investigations to unlock differents boosts |
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/super_base.png"></img> | Base | 32.000 | It's main function is to create gatherers |
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/super_lab.png"></img> | Laboratory | 24.000 | It's main function is to stack resources and conduct all the investigations to unlock differents boosts |
 | <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/super_barrack.png" width="100" height="100"></img> | Barrack | 28.000 | It's main function is to create melee and ranged units |
 
 #### Ghouls
