@@ -29,6 +29,7 @@
 
 ## Performance budget
  * The game must run at 60 FPS in order to get a fluid gameplay.
+ * Update method shouldn't exceed a third of the memory processing. 
 
 ## UML
 To create the game entities we will be following this structure though it is subject to change through development.
