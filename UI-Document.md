@@ -3,7 +3,9 @@ This document includes all menus and hud, from technical and art point of view f
 From a technical point of view, our main objective is to create an intuitive and comfortable UI system for the player. On the other hand, from the point of view of art, we would like to preserve the style of Fallout and that feeling of being in a post-apocalyptic world.
 
  * [Main Menu UI](#Main-Menu-UI)
+ * [Select Faction UI](#Select-Faction-UI)
  * [In Game UI](#In-Game-UI)
+ * [Creation of UI](#Creation-of-UI)
 
 ![UML UI](https://user-images.githubusercontent.com/47743853/75981503-e70a7c80-5ee4-11ea-9074-533fa68660a9.png)
 
@@ -15,12 +17,24 @@ Main Menu is the first screen you see when you enter the game, is composed by a 
 * Resume Button: Load the last game you played.
 * Close Button: Close the game.
 * Credits Button: Display the credits of the game.
+
+[IMG]
+
 * Setting Button: Open a menu with some characteristics:
   1. Cap Button: Limit the fps to 60 if is activated, else the game is not capped.
   2. Mute Button: Puts the music and fx volume to zero.
   3. Back Button: Returns to main menu.
   4. Music Volume Slider: You can chage the volume of the music from 0 to 100.   
   5. Fx Volume Slider: You can chage the volume of the music from 0 to 100.  
+
+[IMG]
+
+***
+[Select Faction UI]
+
+In this menu you can choose the faction you are going to play at the start of the game. Appears a photo of the four gatherers of each faction and under the initial troops of each type.
+
+[IMG]
 
 ***
 
@@ -34,4 +48,10 @@ In each faction you can see three different icons from the three different types
 
 During the game you can unlock the three factions that are remaining, if the faction is bloqued appear a black screen that disable the control of the faction.
 
- 
+ [IMG]
+
+***
+
+[Creation of UI]
+
+We search different types of UI to inspiration, Starcraft, Age of Empires and of course Fallout 1,2 and tactics. We search the original sprites but we didn't find it so we start doing our own UI sprites, we have followed this guide to have a better UI ["How to Create A RTS Game UI"](https://medium.com/@treeform/strategy-game-battle-ui-3b313ffd3769).
