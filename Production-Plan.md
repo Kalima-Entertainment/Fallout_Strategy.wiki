@@ -1,5 +1,7 @@
 ## Main Index
 * [Calendar](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/Production-Plan#calendar)
+  * [Milestones](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/Production-Plan#milestones)
+  * [Releases]()
 * [Gantt Chart](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/Production-Plan#gantt-chart)
 * [Risk and contingency list](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/Production-Plan#risk-and-contingency-list)
 * [Meetings and Postmortems](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/Production-Plan#meetings-and-postmortems)
@@ -42,6 +44,21 @@ In order to reach our goal of completing the development of Fallout Strategy in 
 * Deathclaws. 
 * Polished game.
 * No bugs left.
+
+### Releases
+A release should be made with a time space of between one and two weeks betwen them. Knowing this the release dates should be the following:
+
+|Release|Date|Release|Date|
+|:--|:--|:--|:--|
+|0.1|8th of March|0.6|22nd of April|
+|0.2|22nd of March|0.7|3rd of May|
+|0.3|29th of March|0.8|16th of May|
+|0.4|5th of April|0.9|24th of May|
+|0.5|12th of April|1.0|31st of May|
+
+These release dates may be changed through time depending on unexpected problems through development. 
+
+A more detailed approach of what each release will include is detailed in our [Tech Design Document](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/TDD-(Tech-Design-Document)#version-list).
 
 ## Gantt Chart
 Click the image watch it bigger: <a href="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/Gantt.jpg">
