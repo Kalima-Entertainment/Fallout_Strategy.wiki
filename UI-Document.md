@@ -11,7 +11,7 @@ From a technical point of view, our main objective is to create an intuitive and
 
 ***
 
-* [Main Menu UI](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/Game-Design-Document#main-manu-ui)
+# Main-Menu-UI
 
 Main Menu is the first screen you see when you enter the game, is composed by a background photograph and have a series of buttons options:
 
