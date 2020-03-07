@@ -1,7 +1,7 @@
 ## Fallout Strategy
 Real-time strategy game produced by 2nd year students from CITM/UPC University in Terrassa, Barcelona.
 
-<img src="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Fallout%20Strategy%20Logo%202.png"  height="230"></img>
+<img src="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/FalloutStrategy%20Logo%203.png"  height="300"></img>
 
 ## The team: Kalima Entertainment
 Kalima Entertainment is an indie video game company based in Terrassa, Barcelona. It is formed by a group of students from the second year of the Bachelor's degree in Video Game Design and Development.
