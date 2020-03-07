@@ -31,7 +31,8 @@
  * The game must run at 60 FPS in order to get a fluid gameplay.
 
 ## UML
-// TODO
+To create the game entities we will be following this structure though it is subject to change through development.
+![uml](https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/UML's/Entities/RTS_UML.jpeg)
 ## Code Style
 This rules will be applied during the development of this game:
 ### Proper variable names.
@@ -168,3 +169,4 @@ In the production plan it is explained in which sprint we are going to implement
 * [Tiled 0.17](https://www.mapeditor.org/2016/08/17/tiled-0-17-0-released.html)
 
 ## Build delivery method 
+To automatically make builds when we upload code and content to the master branch we will be combining [cmake](https://cmake.org) with GitHub actions. This won't only let us automatize the building method it will also let us test our code automatically giving us extra time for development or finding errors we wouldn't have found in any other way.
