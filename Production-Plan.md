@@ -1,7 +1,7 @@
 ## Main Index
 * [Calendar](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/Production-Plan#calendar)
   * [Milestones](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/Production-Plan#milestones)
-  * [Releases]()
+  * [Releases](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/Production-Plan#releases)
 * [Gantt Chart](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/Production-Plan#gantt-chart)
 * [Risk and contingency list](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/Production-Plan#risk-and-contingency-list)
 * [Meetings and Postmortems](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/Production-Plan#meetings-and-postmortems)
