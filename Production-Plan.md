@@ -64,7 +64,7 @@ Even though we have 4 sprints we meeting once a week to discuss and distribute t
 Normally the asignation and control of this tasks is done while meeting by the Leader or the Manager. If any of the team members is not going to accomplish a task in it's respective time he has to comunicate this to the manager so he can update the Hacknplan to a new date or, if possible, asing someone to help this member to fulfill this task on time. 
 ||Meeting|Postmortem|Versions|
 |---|:---:|---|---|
-|**Sprint 1 - Team + Concept Discovery**|All goals set and tasks distributed|Postmortem|Log of deviation|
+|**Sprint 1 - Team + Concept Discovery**|All goals set and tasks distributed. To start with, all art should be included into the game, the wiki must be done and a simple movement and entity system must be implemented.|Postmortem|Log of deviation|
 |**Sprint 2 - Vertical Slice**|Meeting conclusions|Postmortem|Log of deviation|
 |**Sprint 3 - Alpha**|Meeting conclusions|Postmortem|Log of deviation|
 |**Sprint 4 - Gold**|Meeting conclusions|Postmortem|Log of deviation|
