@@ -15,7 +15,7 @@
 |CPU|Intel Core i7-9700 3.00 GHz|
 |GPU|Nvidia GeForce GTX 1050 Ti|
 |RAM|16 GB|
-|Memory disk|300 MB|
+|Memory disk|220 MB|
 |OS|Windows 10|
 ***
 #### Laptop Computer
@@ -24,7 +24,7 @@
 |CPU| Intel Core i7-2720QM 2.20 GHz|
 |GPU|Integrated|
 |RAM|8 GB|
-|Memory disk|300 MB|
+|Memory disk|220 MB|
 |OS|Windows 10|
 
 ## Performance budget
@@ -85,6 +85,27 @@ PROS: Readable code and less lines for same stuff. 1 line vs 4 lines.
 * Try to comment whenever you can. Think about if need to be commented or not
 * Always make a brief description about each function in header files, these will be supported by function names.
 
+### File naming
+* When naming a file it must be named the same way a function would, with capital letters for the first letter of each word. Ex. `entitymanager.h | EntityManager.h` 
+
+### Variable spacing
+When declaring variables or using them in code if a big set of variables is put together they must be grouped and separated with an intro in order to difference them more easily. 
+It shouldn't be:
+
+* int life;
+* iPoint position;
+* bool is_grounded;
+* iPoint last_position;
+* int damage;
+
+It should be:
+* int life;
+* int damage;
+* 
+* iPoint position;
+* iPoint last_position;
+*
+* bool is_grounded;
 ## Branching policy
 During the development of the game we will be using three branches: 
 * Master: for fully working versions and releases. 
