@@ -49,7 +49,7 @@ are going to separate the map in quarters and make different versions of them, s
 
 ## Units, Buildings & Resources
 ### The factions
-Each faction has three different units, <i> Gatherer, Melee and Ranged </i> and three different buidlings Base, Barracks and Laboratory which
+Each faction has three different units, <i> Gatherer, Melee and Ranged </i> and three different buidlings Base, Barracks and Laboratory.
 #### The Brotherhood of Steel
 <img src="https://vignette.wikia.nocookie.net/fallout/images/a/a0/Fallout_New_Vegas_T-51b.jpg/revision/latest?cb=20100925140823" width="480" height="270"></img>
 |Image|Faction|Type|Damage/Storage*|Health|Movement speed|Cost|
@@ -59,6 +59,15 @@ Each faction has three different units, <i> Gatherer, Melee and Ranged </i> and 
 | <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/gatherer_wiki.png"></img> | Brotherhood of Steel | Gatherer|120|200|80|x50 <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/Water.png" width="25" height="25"></img>|
 
 <i>*The gatherer has no damage because he cannot hit, instead he has storage to carry resources</i> 
+
+#### Buildings
+|Image|Building|Life| Brief Description|
+| ------------- | ------------- |--------------------- | ------------- |
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/base_brother.png" width="100" height="100"></img> | Base | 32.000 | It's main function is to create gatherers |
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/laboratory_brother.png" width="100" height="100"></img> | Laboratory | 24.000 | It's main function is to stack resources and conduct all the investigations to unlock differents boosts |
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/base_brother.png" width="100" height="100"></img> | Barrack | 28.000 | It's main function is to create melee and ranged units |
+
+
 #### Super Mutants
 <img src="https://i.pinimg.com/originals/af/c9/c3/afc9c38f13d0bdf7222f0dca537ea2ba.png" width="563" height="274"></img>
 |Image|Faction|Type|Damage/Storage*|Health|Movement speed|Cost|
@@ -68,6 +77,13 @@ Each faction has three different units, <i> Gatherer, Melee and Ranged </i> and 
 | <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/sm_gatherer_wiki.png"></img>| Super Mutant | Gatherer|100|80|120|x50 <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/Water.png" width="25" height="25"></img>|
 
 <i>*The gatherer has no damage because he cannot hit, instead he has storage to carry resources</i> 
+
+#### Buildings
+|Image|Building|Life| Brief Description|
+| ------------- | ------------- |--------------------- | ------------- |
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/super_base.png" width="100" height="100"></img> | Base | 32.000 | It's main function is to create gatherers |
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/super_lab.png" width="100" height="100"></img> | Laboratory | 24.000 | It's main function is to stack resources and conduct all the investigations to unlock differents boosts |
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/super_barrack.png" width="100" height="100"></img> | Barrack | 28.000 | It's main function is to create melee and ranged units |
 
 #### Ghouls
 <img src="https://external-preview.redd.it/PPqHko2n5OV1SOU1TK2P55d_5hf4WQ1oEa0ZIQriDv0.jpg?auto=webp&s=4459eb4ad08c3aa9a740c14e28265c91b5f8ef8c" width="556" height="445"></img>
@@ -79,6 +95,13 @@ Each faction has three different units, <i> Gatherer, Melee and Ranged </i> and 
 
 <i>*The gatherer has no damage because he cannot hit, instead he has storage to carry resources</i> 
 
+#### Buildings
+|Image|Building|Life| Brief Description|
+| ------------- | ------------- |--------------------- | ------------- |
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/ghouls_base.png" width="100" height="100"></img> | Base | 32.000 | It's main function is to create gatherers |
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/ghouls_laboratory.png" width="100" height="100"></img> | Laboratory | 24.000 | It's main function is to stack resources and conduct all the investigations to unlock differents boosts |
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/ghouls_barracks.png" width="100" height="100"></img> | Barrack | 28.000 | It's main function is to create melee and ranged units |
+
 #### Vaul Dwellers
 <img src="https://vignette.wikia.nocookie.net/fallout/images/d/da/Vault_34_dwellers.jpg/revision/latest?cb=20120430211127" width="525" height="375"></img>
 |Image|Faction|Type|Damage/Storage*|Health|Movement speed|Cost|
@@ -89,22 +112,43 @@ Each faction has three different units, <i> Gatherer, Melee and Ranged </i> and 
 
 <i>*The gatherer has no damage because he cannot hit, instead he has storage to carry resources</i> 
 
+#### Buildings
+|Image|Building|Life| Brief Description|
+| ------------- | ------------- |--------------------- | ------------- |
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/vault_base.png" width="100" height="100"></img> | Base | 32.000 | It's main function is to create gatherers |
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/ghouls_laboratory.png" width="100" height="100"></img> | Laboratory | 24.000 | It's main function is to stack resources and conduct all the investigations to unlock differents boosts |
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/ghouls_barracks.png" width="100" height="100"></img> | Barrack | 28.000 | It's main function is to create melee and ranged units |
+
 ### Resources
 #### Nuka Cola bottle caps <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/nukacolacap.png" width="25" height="25">
 <img src="https://www.turolgames.com/46482-large_default/fallout-wasteland-warfare-nuka-cola-caps-set-english.jpg" width="229" height="229"></img>
+
+|Image|Resources|Life|Unit responsible|Loot|
+| ------------- | ------------- |--------------------- | ------------- |------------- |
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/nukecolatank.png" width="100" height="100"></img> | Nuka Cola bottle caps | 800-1.900 | Gatherer | 80-200 <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/nukacolacap.png" width="25" height="25"></img> |
+
+
 #### Water <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/Water.png" width="25" height="25">
 <img src="https://vignette.wikia.nocookie.net/fallout/images/e/ec/Fo4_Lake_Quannapowitt.jpg/revision/latest?cb=20181001180804" width="563" height="316"></img>
+
+|Image|Resources|Life|Unit responsible|Loot|
+| ------------- | ------------- |--------------------- | ------------- |------------- |
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/watertank.png" width="100" height="100"></img> | Water | 600-1.500 | Gatherer | 50-150<img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/Water.png" width="25" height="25"></img> |
+
 #### Food <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/Food-03.png" width="25" height="25"></img>
 ##### Braham
 <img src="https://vignette.wikia.nocookie.net/fallout/images/5/52/Brahmin_fo4.png/revision/latest?cb=20160106085003" width="563" height="429"></img>
 
-Can be directly recolected by the gatherers and produce a maximum of 300<img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/Food-03.png" width="25" height="25"></img>
+|Image|Resources|Life|Unit responsible|Loot|
+| ------------- | ------------- |--------------------- | ------------- |------------- |
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/Braham.png" width="100" height="100"></img> | Food | 700 | Gatherer | 300 <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/Food-03.png" width="25" height="25"></img> |
 
 ##### Bighorn
 <img src="https://vignette.wikia.nocookie.net/fallout/images/4/47/BigHorner.png/revision/latest?cb=20101110012054" width="355" height="403"></img>
 
-It only can be killed by an armored troop (melee/ranged) and then recollected by a gatherer. It can produce a maximum of 500 <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/Food-03.png" width="25" 
-height="25"></img>
+|Image|Resources|Life|Unit responsible|Loot|
+| ------------- | ------------- |--------------------- | ------------- |------------- |
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/BigHorner.png" width="100" height="100"></img> | Food | 1.500 | It only can be killed by an armored troop (melee/ranged) and then recollected by a gatherer | 800 <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/Food-03.png" width="25" height="25"></img> |
 
 ## Bloodlust
 To prevent ties and boring endgames we decided that when there are 3 minutes remaining a Dethclaw will be respawned for each remanining faction. These players will have to deal with this big monster who will try to kill all your troops and destroy your base. 
@@ -114,7 +158,10 @@ The faction which remains most untoched will probably win the game, attacking a 
 ### The Deathclaw
 <img src="https://vignette.wikia.nocookie.net/fallout/images/b/bb/Deathclaw_fo4.png/revision/latest?cb=20160101191326" width="401" height="524"></img>
 
-Killing a deathclaw will produce 2000 <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/Food-03.png" width="25" height="25"></img> which will be directly added to your base (if your base is full or has minus than 2000 units of space will be fill to it's maximum).
+|Image|Resources|Life|Unit responsible|Loot|
+| ------------- | ------------- |--------------------- | ------------- |------------- |
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/deathclaw.png" width="100" height="100"></img> | Food | 5.000 | All the units | 2000  <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/Food-03.png" width="25" height="25"></img> which will be directly added to your base (if your base is full or has minus than 2000 units of space will be fill to it's maximum) |
+
 
 <i>The Deathclaw is genetically-engineered creatures developed by the United States military to replace humans during close-combat search-and-destroy missions. They escaped into the wild in the aftermath of the Great War, and over the next few decades colonized much of the former United States, becoming apex predators in many of the new, post-War ecosystems.</i>
 
