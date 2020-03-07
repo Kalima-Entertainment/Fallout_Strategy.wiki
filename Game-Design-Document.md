@@ -11,6 +11,7 @@
      * [Food](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/Game-Design-Document#food)
        * [Braham](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/Game-Design-Document#braham)
        * [Bighorner](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/Game-Design-Document#bighorn)
+   * [Boosts](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/Game-Design-Document#boosts)
 * [Bloodlust](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/Game-Design-Document#bloodlust)
   * [The Deathclaw](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/Game-Design-Document#the-deathclaw)
 * [How to win](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/Game-Design-Document#how-to-win)
@@ -193,7 +194,7 @@ Each faction has three different units, <i> Gatherer, Melee and Ranged </i> and 
 ### Boosts
 Apart from create units, the resources will be useful to upgrade all the buildings of the faction base. Every building will gain a different boost depending of the level of the upgrade.
 
-|Image|Building|Description|Cost|
+|Image|Building|Description|Costs|
 | ------------- | ------------- |--------------------- | ------------- |
 | <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/more_troops.png" width="100" height="100"></img> |Base| +Armor Troops -Creation time | 250,500,750,1000 <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/nukacolacap.png" width="25" height="25"></img> ||
 | <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/moreresources.png" width="100" height="100"></img> |Laboratory| +Resource's Capacity | 150,400,650,900 <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/nukacolacap.png" width="25" height="25"></img> ||
