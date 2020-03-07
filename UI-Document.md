@@ -24,7 +24,8 @@ Main Menu is the first screen you see when you enter the game, is composed by a 
 * Close Button: Close the game.
 * Credits Button: Display the credits of the game.
 
-[IMG]
+![UML UI](https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Fallout%20Main%20Menu.png)
+
 
 * Setting Button: Open a menu with some characteristics:
   1. Cap Button: Limit the fps to 60 if is activated, else the game is not capped.
