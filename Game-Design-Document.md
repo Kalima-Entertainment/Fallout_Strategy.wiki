@@ -103,8 +103,8 @@ Each faction has three different units, <i> Gatherer, Melee and Ranged </i> and 
 #### Buildings
 |Image|Building|Life| Brief Description|
 | ------------- | ------------- |--------------------- | ------------- |
-| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/base_brother.png"></img> | Base | 32.000 | It's main function is to create gatherers |
-| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/laboratory_brother.png"></img> | Laboratory | 24.000 | It's main function is to stack resources and conduct all the investigations to unlock differents boosts |
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/base_brother.png"></img> | Base | 32.000 | It's main function is to create gatherers and to stack resources |
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/laboratory_brother.png"></img> | Laboratory | 24.000 | It's main function is to conduct all the investigations to unlock differents boosts |
 | <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/base_brother.png"></img> | Barrack | 28.000 | It's main function is to create melee and ranged units |
 
 
@@ -121,8 +121,8 @@ Each faction has three different units, <i> Gatherer, Melee and Ranged </i> and 
 #### Buildings
 |Image|Building|Life| Brief Description|
 | ------------- | ------------- |--------------------- | ------------- |
-| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/super_base.png"></img> | Base | 32.000 | It's main function is to create gatherers |
-| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/super_lab.png"></img> | Laboratory | 24.000 | It's main function is to stack resources and conduct all the investigations to unlock differents boosts |
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/super_base.png"></img> | Base | 32.000 | It's main function is to create gatherers and to stack resources|
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/super_lab.png"></img> | Laboratory | 24.000 | It's main function is to conduct all the investigations to unlock differents boosts |
 | <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/super_barrack.png" width="100" height="100"></img> | Barrack | 28.000 | It's main function is to create melee and ranged units |
 
 #### Ghouls
@@ -138,8 +138,8 @@ Each faction has three different units, <i> Gatherer, Melee and Ranged </i> and 
 #### Buildings
 |Image|Building|Life| Brief Description|
 | ------------- | ------------- |--------------------- | ------------- |
-| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/ghouls_base.png" width="100" height="100"></img> | Base | 32.000 | It's main function is to create gatherers |
-| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/ghouls_laboratory.png" width="100" height="100"></img> | Laboratory | 24.000 | It's main function is to stack resources and conduct all the investigations to unlock differents boosts |
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/ghouls_base.png" width="100" height="100"></img> | Base | 32.000 | It's main function is to create gatherers and to stack resources|
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/ghouls_laboratory.png" width="100" height="100"></img> | Laboratory | 24.000 | It's main function is to conduct all the investigations to unlock differents boosts |
 | <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/ghouls_barracks.png" width="100" height="100"></img> | Barrack | 28.000 | It's main function is to create melee and ranged units |
 
 #### Vaul Dwellers
@@ -155,8 +155,8 @@ Each faction has three different units, <i> Gatherer, Melee and Ranged </i> and 
 #### Buildings
 |Image|Building|Life| Brief Description|
 | ------------- | ------------- |--------------------- | ------------- |
-| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/vault_base.png" width="100" height="100"></img> | Base | 32.000 | It's main function is to create gatherers |
-| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/ghouls_laboratory.png" width="100" height="100"></img> | Laboratory | 24.000 | It's main function is to stack resources and conduct all the investigations to unlock differents boosts |
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/vault_base.png"></img> | Base | 32.000 | It's main function is to create gatherers and to stack resources |
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/ghouls_laboratory.png"></img> | Laboratory | 24.000 | It's main function conduct all the investigations to unlock differents boosts |
 | <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/ghouls_barracks.png" width="100" height="100"></img> | Barrack | 28.000 | It's main function is to create melee and ranged units |
 
 ### Resources
