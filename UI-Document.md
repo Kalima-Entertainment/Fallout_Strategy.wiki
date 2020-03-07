@@ -7,7 +7,17 @@ From a technical point of view, our main objective is to create an intuitive and
 
 ![UML UI](https://user-images.githubusercontent.com/47743853/75981503-e70a7c80-5ee4-11ea-9074-533fa68660a9.png)
 
-[Main Menu UI]
+[Main Menu UI] (#Main-Menu-UI)
 
 Main Menu is the first screen you see when you enter the game, is composed by a background photograph and have a series of buttons options:
-*Play Button: If is the first time you are playing       
+
+*Play Button: If is the first time you are playing charge a new game if you played before this button overwrite the last game.
+* Resume Button: Load the last game you played.
+* Close Button: Close the game.
+* Credits Button: Display the credits of the game.
+* Setting Button: Open a menu with some characteristics:
+  1. Cap Button: Limit the fps to 60 if is activated, else the game is not capped.
+  2. Mute Button: Puts the music and fx volume to zero.
+  3. Back Button: Returns to main menu.
+  4. Music Volume Slider: You can chage the volume of the music from 0 to 100.   
+  5. Fx Volume Slider: You can chage the volume of the music from 0 to 100.  
