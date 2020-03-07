@@ -47,6 +47,21 @@ are going to separate the map in quarters and make different versions of them, s
     <i>We took the idea from The Binding of Isaac: Rebirth room design, each lvl of this roguelike game has a certain amount of rooms that are generated randomly from a list of room patterns, creating a "new" experience each run</i>
 </div>
 
+### Module concepts
+<i>To be able to create the modules we designed a simple diagrams as a guide. This are just concepts that we'll probably modify later to benefit the gameplay. 
+
+Animals will be generated randomly across the map with a bigger percet to be a Braham (70%) than a Bighorn (30%)</i>
+
+#### Upper left concepts
+
+<img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/Concept_Map_UpperLeft-02.png" width="261" height="261"></img>
+
+<img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/Concept_Map_UpperLeft-03.png" width="261" height="261"></img>
+
+<img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/Concept_Map_UpperLeft-04.png" width="261" height="261"></img>
+
+<img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/Concept_Map_UpperLeft_Mesa%20de%20trabajo%201.png" width="261" height="261"></img>
+
 ## Units, Buildings & Resources
 ### The factions
 Each faction has three different units, <i> Gatherer, Melee and Ranged </i> and three different buidlings Base, Barracks and Laboratory.
