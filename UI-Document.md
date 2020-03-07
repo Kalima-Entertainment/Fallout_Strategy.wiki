@@ -9,13 +9,13 @@ From a technical point of view, our main objective is to create an intuitive and
  * [UI UML](#UI-UML)
 
 ***
-# Menu-Flow-Diagram
+# Menu Flow Diagram
 
 ![Menu Flowchart](https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Inital%20Menu%20FlowChart.png?raw=true)
 
 ![Pause Menu Flowchart](https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/PauseMenu%20FlowChart.png?raw=true)
 
-# Main-Menu-UI
+# Main Menu UI
 
 Main Menu is the first screen you see when you enter the game, is composed by a background photograph and have a series of buttons options:
 
@@ -36,7 +36,7 @@ Main Menu is the first screen you see when you enter the game, is composed by a 
 [IMG]
 
 ***
-# Select-Faction-UI
+# Select Faction UI
 
 In this menu you can choose the faction you are going to play at the start of the game. Appears a photo of the four gatherers of each faction and under the initial troops of each type.
 
@@ -44,7 +44,7 @@ In this menu you can choose the faction you are going to play at the start of th
 
 ***
 
-# In-Game-UI
+# In Game UI
 
 The in game UI have different parts. At the top left of the window you can see the resources you have nukecolas, water and food and the amount of them. 
 
@@ -58,12 +58,12 @@ During the game you can unlock the three factions that are remaining, if the fac
 
 ***
 
-# Creation-of-UI
+# Creation of UI
 
 We search different types of UI to inspiration, Starcraft, Age of Empires and of course Fallout 1,2 and tactics. We search the original sprites but we didn't find it so we start doing our own UI sprites, we have followed this guide to have a better UI ["How to Create A RTS Game UI"](https://medium.com/@treeform/strategy-game-battle-ui-3b313ffd3769).
 
 ***
-# UI-UML
+# UI UML
 
 ![UML UI](https://user-images.githubusercontent.com/47743853/75981503-e70a7c80-5ee4-11ea-9074-533fa68660a9.png)
 
