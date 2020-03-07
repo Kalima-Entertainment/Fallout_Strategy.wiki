@@ -10,6 +10,11 @@ From a technical point of view, our main objective is to create an intuitive and
 
 ***
 # Menu-Flow-Diagram
+
+![Menu Flowchart](https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Inital%20Menu%20FlowChart.png?raw=true)
+
+![Pause Menu Flowchart](https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/PauseMenu%20FlowChart.png?raw=true)
+
 # Main-Menu-UI
 
 Main Menu is the first screen you see when you enter the game, is composed by a background photograph and have a series of buttons options:
@@ -49,7 +54,7 @@ In each faction you can see three different icons from the three different types
 
 During the game you can unlock the three factions that are remaining, if the faction is bloqued appear a black screen that disable the control of the faction.
 
- [IMG]
+![In Game UI]()
 
 ***
 
