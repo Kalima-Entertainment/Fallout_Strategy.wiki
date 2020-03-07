@@ -194,12 +194,13 @@ Each faction has three different units, <i> Gatherer, Melee and Ranged </i> and 
 ### Boosts
 Apart from create units, the resources will be useful to upgrade all the buildings of the faction base. Every building will gain a different boost depending of the level of the upgrade.
 
-|Image|Building|Description|Costs|
+|Image|Building|Description|*Costs|
 | ------------- | ------------- |--------------------- | ------------- |
 | <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/more_troops.png" width="100" height="100"></img> |Base| +Armor Troops -Creation time | 250,500,750,1000 <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/nukacolacap.png" width="25" height="25"></img> ||
 | <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/moreresources.png" width="100" height="100"></img> |Laboratory| +Resource's Capacity | 150,400,650,900 <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/nukacolacap.png" width="25" height="25"></img> ||
 | <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/more_damage.png" width="100" height="100"></img> |Barrack| +Damage and Speed | 350,600,850,1100 <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/nukacolacap.png" width="25" height="25"></img> ||
 
+*<i>It depends on the level of the building</i>
 ## Bloodlust
 To prevent ties and boring endgames we decided that when there are 3 minutes remaining a Dethclaw will be respawned for each remanining faction. These players will have to deal with this big monster who will try to kill all your troops and destroy your base. 
 
