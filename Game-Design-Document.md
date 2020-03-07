@@ -148,7 +148,7 @@ Each faction has three different units, <i> Gatherer, Melee and Ranged </i> and 
 
 |Image|Resources|Life|Unit responsible|Loot|
 | ------------- | ------------- |--------------------- | ------------- |------------- |
-| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/BigHorner.png" width="100" height="100"></img> | Food | 1.500 | It only can be killed by an armored troop (melee/ranged) and then recollected by a gatherer | 800 <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/Food-03.png" width="25" height="25"></img> |
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/BigHorner.png"></img> | Food | 1.500 | It only can be killed by an armored troop (melee/ranged) and then recollected by a gatherer | 800 <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/Food-03.png" width="25" height="25"></img> |
 
 ## Bloodlust
 To prevent ties and boring endgames we decided that when there are 3 minutes remaining a Dethclaw will be respawned for each remanining faction. These players will have to deal with this big monster who will try to kill all your troops and destroy your base. 
@@ -160,7 +160,7 @@ The faction which remains most untoched will probably win the game, attacking a 
 
 |Image|Resources|Life|Unit responsible|Loot|
 | ------------- | ------------- |--------------------- | ------------- |------------- |
-| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/deathclaw.png" width="100" height="136"></img> | Food | 5.000 | All the units | 2000  <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/Food-03.png" width="25" height="25"></img> which will be directly added to your base (if your base is full or has minus than 2000 units of space will be fill to it's maximum) |
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/deathclaw.png"></img> | Food | 5.000 | All the units | 2000  <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/Food-03.png" width="25" height="25"></img> which will be directly added to your base (if your base is full or has minus than 2000 units of space will be fill to it's maximum) |
 
 
 <i>The Deathclaw is genetically-engineered creatures developed by the United States military to replace humans during close-combat search-and-destroy missions. They escaped into the wild in the aftermath of the Great War, and over the next few decades colonized much of the former United States, becoming apex predators in many of the new, post-War ecosystems.</i>
