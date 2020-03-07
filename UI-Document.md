@@ -54,7 +54,7 @@ In each faction you can see three different icons from the three different types
 
 During the game you can unlock the three factions that are remaining, if the faction is bloqued appear a black screen that disable the control of the faction.
 
-![In Game UI]()
+![In Game UI](https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/UIGame.png?raw=true)
 
 ***
 
