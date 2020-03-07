@@ -50,7 +50,7 @@ are going to separate the map in quarters and make different versions of them, s
 ### Module concepts
 <i>To be able to create the modules we designed a simple diagrams as a guide. This are just concepts that we'll probably modify later to benefit the gameplay. 
 
-Animals will be generated randomly across the map with a bigger percet to be a Braham (70%) than a Bighorn (30%)</i>
+Most of the animals will be generated randomly across the map with a bigger percet to be a Braham (70%) than a Bighorn (30%)</i>
 
 #### Upper left concepts
 
@@ -61,6 +61,31 @@ Animals will be generated randomly across the map with a bigger percet to be a B
 <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/Concept_Map_UpperLeft-04.png" width="261" height="261"></img>
 
 <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/Concept_Map_UpperLeft_Mesa%20de%20trabajo%201.png" width="261" height="261"></img>
+#### Upper Right concepts
+<img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/Concept_Map_UpperRight_01.png" width="261" height="261"></img>
+
+<img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/Concept_Map_UpperRight_2.png" width="261" height="261"></img>
+
+<img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/Concept_Map_UpperRight_3.png" width="261" height="261"></img>
+
+<img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/Concept_Map_UpperRight_4.png" width="261" height="261"></img>
+
+#### Lower left concepts
+<img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/Concept_Map_LowerLeft_1.png" width="261" height="261"></img>
+
+<img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/Concept_Map_LowerLeft_2.png" width="261" height="261"></img>
+
+<img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/Concept_Map_LowerLeft_3.png" width="261" height="261"></img>
+
+<img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/Concept_Map_LowerLeft_4.png" width="261" height="261"></img>
+#### Lower Right concepts
+<img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/Concept_Map_LowerRight_1.png" width="261" height="261"></img>
+
+<img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/Concept_Map_LowerRight_2.png" width="261" height="261"></img>
+
+<img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/Concept_Map_LowerRight_3.png" width="261" height="261"></img>
+
+<img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/Concept_Map_LowerRight_4.png" width="261" height="261"></img>
 
 ## Units, Buildings & Resources
 ### The factions
