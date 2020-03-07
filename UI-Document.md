@@ -19,7 +19,7 @@ From a technical point of view, our main objective is to create an intuitive and
 
 Main Menu is the first screen you see when you enter the game, is composed by a background photograph and have a series of buttons options:
 
-*Play Button: If is the first time you are playing charge a new game if you played before this button overwrite the last game.
+* Play Button: If is the first time you are playing charge a new game if you played before this button overwrite the last game.
 * Resume Button: Load the last game you played.
 * Close Button: Close the game.
 * Credits Button: Display the credits of the game.
