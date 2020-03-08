@@ -14,7 +14,6 @@ In this section, we'll explain the tools, methods, parameters and test that we'l
   * [Alpha](#Alpha)
   * [Gold](#Gold) 
 * [Process for Quality Testing](#Process-for-Quality-Testing)
-* [](#)
 
 # Milestone-delivery-protocol
 ## Big Releases
@@ -34,21 +33,20 @@ We'll make a weekly build, followed by a QA test session in order to detect week
 In order to report and solve bugs we'll be using Github Issues.
 All reported issues must follow the issue template guidelines in order the ensure that the process is efficient.
 
-![GitHub Issues](https://github.blog/wp-content/uploads/2016/07/6629b442-42c7-11e6-954b-88a57821a36a.gif?fit=1994%2C1000)
-
-
+![GitHub Issues](https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/github_issues.gif)
 
 # Bug-Report-Parameters
+![Template](https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/issue_template.PNG)
 ## Template
 **Summary:** Explain briefly (1-2 sentences) what is the issue. 
 
 ### Type:
-* Game breaking, unplayable ()
-* Bug that makes game less playable than intended () 
-* Aesthetic, graphical or audio bug ()
+* Game breaking, unplayable.
+* Bug that makes game less playable than intended. 
+* Aesthetic, graphical or audio bug.
 
 ### Priority:
-* **Urgent:** It needs to be addressed and fixed immediately
+* **Urgent:** It needs to be addressed and fixed immediately.
 * **High:** It needs to be addressed and fixed within 48-72 hours.
 * **Medium:** It needs to be addressed and fixed within a week.
 * **Low:** It needs to be addressed and fixed if there aren't more important tasks to do at the moment.
