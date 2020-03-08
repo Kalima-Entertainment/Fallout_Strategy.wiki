@@ -69,8 +69,6 @@ full spritesheet <a href="https://github.com/Kalima-Entertainment/Fallout_Strate
 ##### Water Tank Building
 <img src="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/PSDs/Map/WaterTank.png"></img>
 full spritesheet <a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/PSDs/Map/WaterTank.png"><b>here</b></a>
-<img src="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/PSDs/Map/Nuke-Cola.png"></img>
-full spritesheet <a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/PSDs/Map/Nuke-Cola.png"><b>here</b></a>
 ## Grounds
 We thought that the original floors of the games we base our art on were very simple so we took other from some royalty free websites
 ### Basic ground
