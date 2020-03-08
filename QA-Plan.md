@@ -11,9 +11,9 @@ In this section, we'll explain the tools, methods, parameters and test that we'l
   * [Other Parameters](#Other-Parameters)
 * [Workflows used ](#Workflows-used)  
 * [Process for Quality Testing](#Process-for-Quality-Testing)
-* [Internal QA test](#Internal-QA-test)
-* [External QA test](#External-QA-test)
-* [External Playtesting](#External-Playtesting)
+  * [Internal QA test](#Internal-QA-test)
+  * [External QA test](#External-QA-test)
+  * [External Playtesting](#External-Playtesting)
 
 # Milestone delivery protocol
 ## Big Releases
