@@ -77,3 +77,10 @@ We search different types of UI to inspiration, Starcraft, Age of Empires and of
 ![UML UI](https://user-images.githubusercontent.com/47743853/75981503-e70a7c80-5ee4-11ea-9074-533fa68660a9.png)
 
 ***
+# Atlas
+
+We already create an Atlas and it's ready to use. 
+
+<img src="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/PSDs/User%20Interface/Atlas.png"></img>
+
+Link to download <a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/PSDs/User%20Interface/Atlas.png"><b>here</b></a>
