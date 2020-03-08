@@ -33,7 +33,7 @@
 
 ## UML
 To create the game entities we will be following this structure though it is subject to change through development.
-![uml](https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/UML's/Entities/RTS_UML.jpeg)
+![uml](https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/e38f90b7a1bd83ae1630680b80e493e7b862af2d/UML's/Entities/Entity%20System%20UML.jpeg)
 ## Code Style
 This rules will be applied during the development of this game:
 ### Proper variable names.
