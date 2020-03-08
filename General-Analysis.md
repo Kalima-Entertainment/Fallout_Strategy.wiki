@@ -123,10 +123,10 @@ During our stay in **The Hub**, we discover the **Brotheerhood of Steel**, a tec
 
 | | |
 |:-:|:-:|
-| The Hub| ![](https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Analysis_TheHub.png) |
-| Merchant |![](https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Analysis_HubMerchant.jpg ) |
-| Harold | ![](https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Analysis_Harold.png)|
-| Brotherhood of Steel | ![](https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Analysis_Brotherhood.png)|
+| The Hub| <img src="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Analysis_TheHub.png" width="600" height="400" />|
+| Merchant |<img src="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Analysis_HubMerchant.jpg" width="600" height="400" />|
+| Harold |  <img src="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Analysis_Harold.png" width="600" height="400" />|
+| Brotherhood of Steel | <img src="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Analysis_Brotherhood.png" width="600" height="400" />|
 
 On the way to the water pump, we must cross **Necropolis** a city located in the **Bakersfield** ruins at south California where there is a sewer that we must access to reach the water tank. In our stay in **Necropolis** we will meet ghoul **Seth** that tells us that the water pump is broken so it will be useless to access it.
 
@@ -134,9 +134,8 @@ Even knowing this information about the water pump, we decide to continue with o
 
 | | |
 |:-:|:-:|
-| Seth | ![](https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Analysis_Seth.png) |
-| Supermutant Harry | ![](https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Analysis_Harry.png) |
-
+| Seth |  <img src="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Analysis_Seth.png" width="600" height="400" /> |
+| Supermutant Harry |   <img src="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Analysis_Harry.png" width="600" height="400" />|
 
 We are again into Shelter 13 ready to talk with Jacoren, where we give him the chip. Jacoren let us know about other problem and give us a new mission, find a supermutant focus. Jacoren believe that they are being created artificially.
 
@@ -146,8 +145,9 @@ When we reach the location we discover a sect called **Children of the Cathedral
 
 | | |
 |:-:|:-:|
-| Children of Cathedral | ![](https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Analysis_ChildrenOFCathedral.jpg) | 
-| Master | ![](https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Analysis_Master.png) |
+| Children of Cathedral | <img src="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Analysis_ChildrenOFCathedral.jpg" width="600" height="400" />| 
+| Master | <img src="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Analysis_Master.png" width="600" height="400" /> | 
+
 
 Once we return to Shelter 13, Jacoren congratulates us, we saved the Shelter and also human race, even Jacoren forces us to leave the shelter. Our influence now can be negative to motivate others to leave the Shelter.
 
