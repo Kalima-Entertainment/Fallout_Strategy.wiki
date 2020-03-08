@@ -102,7 +102,7 @@ The colors of the characters, buildings and grounds are painted in bold colors d
 
 ![6a00d834515e6669e2019b0465c8e2970d](https://user-images.githubusercontent.com/47743853/76119627-21147500-5ff0-11ea-95a0-dac52125910e.jpg)
 
-Fallout 1 and 2 made a strong visual statement with a heavily controlled palette and moody art design that conveyed the bleakness of the world. They use a varied palette with vibrant accent colors to create emotional range. This apressive atmposphere can take its tall on a player emotionally, and we would like to move recreate it for our game. 
+Fallout 1 and 2 made a strong visual statement with a heavily controlled palette and moody art design that conveyed the bleakness of the world. They use a varied palette with vibrant accent colors to create emotional range. This apressive atmosphere can take its tall on a player emotionally, and we would like to move recreate it for our game. 
 
 We love the story of that game. The fact about the despair of barely surviving to one of rebuilding and looking to the future of humanity. We would like to transmits a post-apocalyptic atmosphere like all Fallout classic games. We will try to honor the aesthetics and essence of the original Fallout's. With a predominance of green and brown tones, simulating a post-nuclear war world.
 
