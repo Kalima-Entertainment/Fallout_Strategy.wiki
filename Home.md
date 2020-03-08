@@ -3,10 +3,16 @@ Real-time strategy game produced by 2nd year students from CITM/UPC University i
 
 <img src="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/FalloutStrategy%20Logo%203.png"  height="300"></img>
 
+##### Table of Contents 
+ 
+* [The team: Kalima Entertainment](#The-team:-Kalima-Entertainment)
+* [About Us](#About-Us)
+* [Social Media](#Social-Media)
+* [License](#License)
+
 ## The team: Kalima Entertainment
 Kalima Entertainment is an indie video game company based in Terrassa, Barcelona. It is formed by a group of students from the second year of the Bachelor's degree in Video Game Design and Development.
 Our goal is to make an enjoyable experience in a real-time strategy game with resource management.
-
 
 <img src="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Kalima%20Logo%202.png" height="380"></img>
 ## About Us
@@ -15,7 +21,6 @@ Our goal is to make an enjoyable experience in a real-time strategy game with re
 | :---: |:---:| :---:| :---:|
 | [![Marc Pagès](https://avatars1.githubusercontent.com/u/47534017?s=400&v=4)](https://github.com/marcpages2020)    | [![Javier Belda](https://avatars2.githubusercontent.com/u/33731319?s=400&v=4)](https://github.com/JBGelsenorJ) | [![Pablo Galve](https://avatars3.githubusercontent.com/u/30580652?s=400&v=447534017?s=400&v=4)](https://github.com/pablogalve)  | [![Germán Insua](https://avatars3.githubusercontent.com/u/47743816?s=400&v=4)](https://github.com/Germanins6)  |
 | Team Leader| Management | Quality Assurance | Code |
-
 
 | <a href="https://github.com/maciadalmau" target="_blank">**Macià Dalmau**</a> | <a href="https://github.com/sauko22" target="_blank">**Pol Juan**</a> | <a href="https://github.com/silvino00" target="_blank">**Silvino Medina**</a> | <a href="https://github.com/christianpi4" target="_blank">**Christian Piña**</a> |
 | :---: |:---:| :---:| :---:|
