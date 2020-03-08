@@ -88,7 +88,19 @@ All reported issues must follow the issue template guidelines in order the ensur
 
 # Process for Quality Testing
 ## Internal QA test
+The team will be making internal QA tests every week. They will be big tests if we are in front an important delivery or small tests if we are in the normal production process.
+* Big Test
+  * It will be performed by the entire team.
+  * It will consist in a 1-hour session in which all the team will be searching for bugs and reporting them to GitHub Issues. 
+  * After the session, the QA manager will make sure that they are correctly reported. 
+* Small Test
+  * It will have an approximate duration of 30-45 minutes.
+  * It will be performed by one or two team members.
 ## External QA test
+External users will play the game and report bugs and errors in the same way that it is done in "Internal QA test".
+It will have an approximate duration of 30-45 minutes.
+It is important because external people will play the game differently than team members so they are likely to find different bugs caused by different results.
+External testers may be any people, there are no requirements nor limitations.
 ## External Playtesting
 We'll perform a playtesting session with people who are not from the team
 * Presentation (2 min)
