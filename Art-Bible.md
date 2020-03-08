@@ -66,7 +66,7 @@ full spritesheet <a href="https://github.com/Kalima-Entertainment/Fallout_Strate
 ##### Nuke-Cola Building
 <img src="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/PSDs/Map/Nuke-Cola.png"></img>
 full spritesheet <a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/PSDs/Map/Nuke-Cola.png"><b>here</b></a>
-##### water Tank Building
+##### Water Tank Building
 <img src="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/PSDs/Map/WaterTank.png"></img>
 full spritesheet <a href="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/PSDs/Map/WaterTank.png"><b>here</b></a>
 <img src="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/PSDs/Map/Nuke-Cola.png"></img>
