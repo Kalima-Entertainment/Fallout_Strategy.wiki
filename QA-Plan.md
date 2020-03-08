@@ -87,4 +87,22 @@ All reported issues must follow the issue template guidelines in order the ensur
 ## Gold
 
 # Process for Quality Testing
-
+## Internal QA test
+## External QA test
+## External Playtesting
+We'll perform a playtesting session with people who are not from the team
+* Presentation (2 min)
+  * Explain the user briefly what are we going to do.
+  * Ask them about themselves and how are they feeling.
+* Pre-game questions (5 min)
+  * Which is your favourite genre and game?
+  * Do you usually play games?
+* In-game (20 min)
+  * Thinking Aloud Method
+  * Test holder observes tester and takes notes.
+  * Test holder and taster don't interact during the game session.
+* Post-game questions (10 min)
+  * What is your general opinion about the game?
+  * What would you improve?
+  * What would you remove from the game?
+  * What would you keep in the game?
