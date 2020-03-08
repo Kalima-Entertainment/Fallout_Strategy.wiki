@@ -20,7 +20,7 @@ From a technical point of view, our main objective is to create an intuitive and
 Main Menu is the first screen you see when you enter the game, is composed by a background photograph and a serie of buttons options:
 
 * New Game Button: If is the first time you are playing charge a new game if you played before this button overwrite the last game.
-* Load Game Butoon: Load the last game you played.
+* Load Game Button: Load the last game you played.
 * Settings Button: Where you can adjust the music volume, sound effects and framerate.
 * Credits Button: Display the credits of the game.
 * Exit: Close the game.
