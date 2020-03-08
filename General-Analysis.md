@@ -104,8 +104,8 @@ We are in the year 2161 and our main character belongs to shelter 13. Everything
 
 | | |
 |:-:|:-:|
-| Jacoren | ![](https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Analysis_Jacoren.png) |
-| Vault 13 Entry | ![](https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Analysis_Vault13Entry.jpg)|
+| Jacoren |  <img src="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Analysis_Jacoren.png" width="600" height="400" />|
+| Vault 13 Entry |  <img src="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Analysis_Vault13Entry.jpg" width="600" height="400" />|
 
 
 Our next step it's advance in the direction of **Shelter 15**, we walk to discover **Shady Sands** founded by Shelter 15 vaults. Shady Sands it's now the new capital of the Republic of California and one of the biggest settlements after the war, in this city we give our first steps to get money and equipment to continue our mission.
@@ -114,7 +114,7 @@ For this, we go to the Shelter 15 to obtain the chip that we were entrusted to f
 
 | | |
 |:-:|:-:|
-| Shady Sands| ![](https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Analysis_ShadySands.jpg) |
+| Shady Sands| <img src="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Analysis_ShadySands.jpg" width="600" height="400" /> |
 
 
 After exploring in search of another chip, we arrive to **The Hub**, a major trading city, were we negotiate with some water merchants, who will allow us to send this resource to our shelter and obtain more time while we continue our mission searching a chip replacement.
