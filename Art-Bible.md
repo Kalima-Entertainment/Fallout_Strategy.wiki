@@ -101,4 +101,8 @@ The colors of the characters, buildings and grounds are painted in bold colors d
 
 We tried to honor the aesthetics and essence of the original Fallout's. With a predominance of green and brown tones, simulating a post-nuclear war world.
 
+# Technical Guideline
+Due to future code implementation and because part of the art will be used for creating animations, we had to make sure that all our file were saved in .PNG format.
+
+In orther to structure and adapt all the art we have used two edition tools. The first one is Photoshop, which we have used mainly to realize the characters, buildings and animals spritesheets. As a second editing tool we have used Illustrator, mainly for logos and static art.
 
