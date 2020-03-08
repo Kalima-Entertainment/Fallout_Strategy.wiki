@@ -124,7 +124,7 @@ We are in the year 2161 and our main character belongs to shelter 13. Everything
 
 Our next step it's advance in the direction of **Shelter 15**, we walk to discover **Shady Sands** founded by Shelter 15 vaults. Shady Sands it's now the new capital of the Republic of California and one of the biggest settlements after the war, in this city we give our first steps to get money and equipment to continue our mission.
 
-For this, we go to the Shelter 15 to obtain the chip that we were entrusted to find, after an arduous search we discovered that the chip is in another place and not in the Shelter 15 as we expected, so we can not bring it from back home, in this way our character is forced to explore other routes.
+For this, we go to the Shelter 15 to obtain the chip that we were entrusted to find, after a hard search we discover that the chip is in another place and not in the Shelter 15 as we expected, so we cannot bring it back. Now our character is forced to explore other alternatives.
 
 | | |
 |:-:|:-:|
