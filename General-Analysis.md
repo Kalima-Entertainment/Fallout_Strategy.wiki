@@ -10,19 +10,19 @@
 
 # Genre
 
-Fallout genre will be **Action RPG** known as Role-Playing Game.
+Fallout's genre will be **Action RPG** known as Role-Playing Game.
 
 *** 
 
 ### RPG Definition
 
-It's a genre of video games where the player controls the actions of a character immersed in some detailed world
+It's a genre of video games where the player takes control of the actions of a character immersed in a detailed world
 
 ***
 
 This implies that Fallout as RPG it has some elements such as:
 * **Player Stats**: Stamina, Strength, Aim...
-* **Exploration**: Different locations `Ex. Caves, Forests, Cities...`
+* **Exploration**: Location varieties `Ex. Caves, Forests, Cities...`
 * **Equipment**: Guns, Clothes, Power Ups...
 * **Storytelling**: Different ways to interact with the player and tell the story.
 
@@ -37,26 +37,26 @@ This implies that Fallout as RPG it has some elements such as:
 
 ### Comparison
 
-Previous games have several elements in common with Fallout like:
+The games depicted previously have several elements in common with Fallout like:
 
 * Main/Secondary Quest Design
 * Economic/Exchange System
 * Loot and Equipment
 * Fast action
 
-Differences betweeen these games are:
+The differences betweeen these games are:
 
 * Use of magic as a unique element and as a weapon: _Spells, Potions..._
 * More freedom to customize your character as RPG
-* Worlds built on Fantasy
+* Fantasy worlds
 
 # History of the game
 ### Fallout
 ![](https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Fallout_cartell.jpg)
 
-**Fallout: A Post Nuclear Role Playing Game**, also known as simply **Fallout**, developed by [Interplay](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis#interplay) and its division, Dragonplay, and self-published on September 30, 1997, is an open-world turn-based role-playing video game that begins the Fallout series.The game has a post-apocalyptic and retro-futuristic setting, in the aftermath of a global nuclear war in an alternate history timeline mid-22nd century, where the main protagonist is an inhabitant of a vault, who has to survive after the bombs exploded.
+**Fallout: A Post Nuclear Role Playing Game**, also known as simply **Fallout**, developed by [Interplay](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis#interplay) and its division, Dragonplay. It was self-published on September 30, 1997, it's an open-world turn-based role-playing video game that begins the Fallout series. The game has a post-apocalyptic and retro-futuristic setting, in the aftermath of a global nuclear war in an alternate history timeline mid-22nd century, where the main protagonist is an inhabitant of a vault, a bunker-like refuge where people settled to avoid the radioactivity resulted of the war.
  
-The game was initially intended to use Steve Jackson Games' GURPS system, but when [Interplay](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/#interplay)  made the decision to drop GURPS on February 12, 1997,it created its own system, SPECIAL. The designers proposed many titles, but they agreed on titling it Armageddon. However, they found out that another [Interplay](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis#interplay) project was going to use that title, so they were obligated to switch again, and Fallout was the team’s favorite among the remainder.
+The game was initially intended to use Steve Jackson Games' GURPS system, but when [Interplay](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis/#interplay)  made the decision to drop GURPS on February 12, 1997, they created its own system, SPECIAL. The designers proposed many titles, but they agreed on title it Armageddon. However, they found out that another [Interplay](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/General-Analysis#interplay) project was going to use that title, so they were obligated to switch again, and Fallout was the team’s favorite among the remainder.
 
 | Developer  | Interplay Entertainment Corp|
 | ------------- | ------------- |
@@ -78,7 +78,7 @@ The game was initially intended to use Steve Jackson Games' GURPS system, but wh
 ### Interplay
 ![](https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/interplay%20logo.png)
 
-Interplay Entertainment Corp. is an American video game developer and publisher based in Los Angeles. The company was founded in 1983 as Interplay Productions by developers Brian Fargo, Jay Patel, Troy Worrell, and Rebecca Heineman (then known as Bill Heineman), as well as investor Chris Wells. As a developer, Interplay is best known as the creator of the Fallout series and as a publisher for the Baldur's Gate, Eartworm Jim series and Descent series.
+Interplay Entertainment Corp. is an American video game developer and publisher based in Los Angeles. The company was founded in 1983 as Interplay Productions by the developers Brian Fargo, Jay Patel, Troy Worrell, and Rebecca Heineman (then known as Bill Heineman), as well as their investor Chris Wells. As a developer, Interplay is best known as the creator of the Fallout series and as a publisher for the Baldur's Gate, the Eartworm Jim series and the Descent series.
 More information [here](https://en.wikipedia.org/wiki/Interplay_Entertainment)
 
 
@@ -114,7 +114,7 @@ This game takes place in a post-apocalyptic world caused by the **Great War**. T
 
  With the previous context begin our story in Fallout 1 with a nuclear shelter named _Vault 13_ located in South California.
 
-We are in the year 2161 and our main character belongs to shelter 13. Everything starts with Jacoren, the main supervisor of **_Vault 13_**, who sends us to get a replacement of the water pumping and recycling chip, for this reason we are forced to leave our shelter to deal with the threats that plague the outside world known now as **_Wasteland_**
+We are in the year 2161 and our main character belongs to the 13th Vault. Everything starts with Jacoren, the main supervisor of **_Vault 13_**, who sends us to get a replacement of the water pumping and recycling chip, for this reason we are forced to leave our shelter to deal with the threats that plague the outside world known now as **_Wasteland_**
 
 | | |
 |:-:|:-:|
@@ -122,18 +122,18 @@ We are in the year 2161 and our main character belongs to shelter 13. Everything
 | Vault 13 Entry |  <img src="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Analysis_Vault13Entry.jpg" width="600" height="400" />|
 
 
-Our next step it's advance in the direction of **Shelter 15**, we walk to discover **Shady Sands** founded by Shelter 15 vaults. Shady Sands it's now the new capital of the Republic of California and one of the biggest settlements after the war, in this city we give our first steps to get money and equipment to continue our mission.
+Our next step it's travel to the **Vault 15**, then we arrive at **Shady Sands** a city founded by Shelter 15 vaults. Shady Sands it's now the new capital of the Republic of California and one of the biggest settlements after the war, in this city we give our first steps to get money and equipment to continue our mission.
 
-For this, we go to the Shelter 15 to obtain the chip that we were entrusted to find, after a hard search we discover that the chip is in another place and not in the Shelter 15 as we expected, so we cannot bring it back. Now our character is forced to explore other alternatives.
+After this, we go to the Shelter 15 to obtain the chip that we were entrusted to find, after a hard search we discover that the chip is in another place and not in there 15 as expected. Now our character is forced to explore other alternatives.
 
 | | |
 |:-:|:-:|
 | Shady Sands | <img src="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Analysis_ShadySands.jpg" width="600" height="400" /> |
 
 
-After exploring in search of another chip, we arrive to **The Hub**, a major trading city, were we negotiate with some water merchants, who will allow us to send this resource to our shelter and obtain more time while we continue our mission searching a chip replacement.
+After exploring in search of another chip, we arrive to **The Hub**, a major trading city, where we negotiate with some water merchants, who will allow us to send this resource to our shelter and obtain more time while we continue our mission and look for a chip replacement.
 
-During our stay in **The Hub**, we discover the **Brotheerhood of Steel**, a techno-religious military organization that aims to rebuild the pre-war world. In this place we met **Harold**, a human severely affected by radiation, also known as **Ghouls**. Talking with Harold allow us to discover a location of a water tank where we can possibly find the chip replacement.
+During our stay in **The Hub**, we meet the **Brotheerhood of Steel**, a techno-religious military organization that aims to rebuild the pre-war world. In this place we meet **Harold**, a human severely affected by radiation, also known as **Ghouls**. Talking with Harold allow us to discover a location of a water tank where we can possibly find the chip replacement.
 
 | | |
 |:-:|:-:|
@@ -142,9 +142,9 @@ During our stay in **The Hub**, we discover the **Brotheerhood of Steel**, a tec
 | Harold |  <img src="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Analysis_Harold.png" width="600" height="400" />|
 | Brotherhood of Steel | <img src="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Analysis_Brotherhood.png" width="600" height="400" />|
 
-On the way to the water pump, we must cross **Necropolis** a city located in the **Bakersfield** ruins at south California where there is a sewer that we must access to reach the water tank. In our stay in **Necropolis** we will meet ghoul **Seth** that tells us that the water pump is broken so it will be useless to access it.
+On the way to the water pump, we must cross **Necropolis** a city located in the **Bakersfield** ruins at south California where there is a sewer that we must access to reach the water tank. In our stay in **Necropolis** we will meet a ghoul  called **Seth** that tells us that the water pump is broken so it will be useless to access it.
 
-Even knowing this information about the water pump, we decide to continue with our path and we face a supermutant called **Harry** which we must eliminate to access the water pump. After defeating Harry we access shelter 12 and get the chip. Now our next step will be return to Shelter 13, but now we must face ghouls that turn against us because we stole the water pump chip.
+Even knowing this information about the water pump, we decide to continue with our path and we face a supermutant called **Harry** which we must eliminate to access the water pump. After defeating Harry we access the 12th vault and get the chip. Now our next step will be return to Shelter 13, but now we must face the ghouls that turn against us because we stole their water pump chip.
 
 | | |
 |:-:|:-:|
@@ -155,7 +155,7 @@ We are again into Shelter 13 ready to talk with Jacoren, where we give him the c
 
 Through the **Brotherhood of Steel** and other allies we can obtain the location of an old military base where these Supermutants are being created by the Forced Evolutionary Virus (FEV).
 
-When we reach the location we discover a sect called **Children of the Cathedral** leaded by the **Master**. His goal was none other than to create the next race of super humans where they sought the cessation of wars. Later we met the Master a deformed creature formed by radiation. Master was also a Shelter 8 partner of ghoul **Harold**. Master was convinced to dominate the world with his super-army. After defeating Master and destroying the military base, we decided to return definitively to refuge 13.
+When we reach that location we discover a sect called **Children of the Cathedral** led by the **Master**. Their goal was none other than to create the next race of super humans and achieve a cessation of wars. Later we met the Master, a deformed creature created by radiation. Master was also a Shelter 8 partner of **Harold**. Master is convinced to dominate the world with his super-army. After defeating Master and destroying the military base, we decided to return definitively to vault 13.
 
 | | |
 |:-:|:-:|
@@ -163,7 +163,7 @@ When we reach the location we discover a sect called **Children of the Cathedral
 | Master | <img src="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Analysis_Master.png" width="600" height="400" /> | 
 
 
-Once we return to Shelter 13, Jacoren congratulates us, we saved the Shelter and also human race, even Jacoren forces us to leave the shelter. Our influence now can be negative to motivate others to leave the Shelter.
+Once we return to Shelter 13, Jacoren congratulates us, we saved the Shelter and also human race, then Jacoren betrays us and forces us to leave the shelter. The reason he gives us is that our influence can be negative and motivate others to leave the Shelter.
 
 | | |
 |:-:|:-:|
