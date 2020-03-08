@@ -34,7 +34,7 @@ Main Menu is the first screen you see when you enter the game, is composed by a 
   4. Music Volume Slider: You can chage the volume of the music from 0 to 100.   
   5. Fx Volume Slider: You can chage the volume of the music from 0 to 100.  
 
-<img src="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Settings%20interface.png"  height="300"></img>
+<img src="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Settings%20interface.png"  height="400"></img>
 
 ***
 # Select Faction UI
