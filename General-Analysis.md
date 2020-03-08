@@ -102,20 +102,40 @@ This game takes place in a post-apocalyptic world caused by the **Great War**. T
 
 We are in the year 2161 and our main character belongs to shelter 13. Everything starts with Jacoren, the main supervisor of **_Vault 13_**, who sends us to get a replacement of the water pumping and recycling chip, for this reason we are forced to leave our shelter to deal with the threats that plague the outside world known now as **_Wasteland_**
 
-![Vault 13 Entry](https://i.imgur.com/RmnDnSV.jpg)
+| | |
+|:-:|:-:|
+| Jacoren | ![](https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Analysis_Jacoren.png) |
+| Vault 13 Entry | ![](https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Analysis_Vault13Entry.jpg)|
 
-Our next step it's advance in the direction of **Shelter 15**, we walk to discover **Shandy Sands** founded by Shelter 15 vaults. Shandy Sands it's now the new capital of the Republic of California and one of the biggest settlements after the war, in this city we give our first steps to get money and equipment to continue our mission.
 
-For this, we go to the SHelter 15 to obtain the chip that we were entrusted to find, after an arduous search we discovered that the chip is in another place and not in the Shelter 15 as we expected, so we can not bring it from back home, in this way our character is forced to explore other routes.
+Our next step it's advance in the direction of **Shelter 15**, we walk to discover **Shady Sands** founded by Shelter 15 vaults. Shady Sands it's now the new capital of the Republic of California and one of the biggest settlements after the war, in this city we give our first steps to get money and equipment to continue our mission.
+
+For this, we go to the Shelter 15 to obtain the chip that we were entrusted to find, after an arduous search we discovered that the chip is in another place and not in the Shelter 15 as we expected, so we can not bring it from back home, in this way our character is forced to explore other routes.
+
+| | |
+|:-:|:-:|
+| Shady Sands| ![](https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Analysis_ShadySands.jpg) |
 
 
 After exploring in search of another chip, we arrive to **The Hub**, a major trading city, were we negotiate with some water merchants, who will allow us to send this resource to our shelter and obtain more time while we continue our mission searching a chip replacement.
 
 During our stay in **The Hub**, we discover the **Brotheerhood of Steel**, a techno-religious military organization that aims to rebuild the pre-war world. In this place we met **Harold**, a human severely affected by radiation, also known as **Ghouls**. Talking with Harold allow us to discover a location of a water tank where we can possibly find the chip replacement.
 
+| | |
+|:-:|:-:|
+| The Hub| ![](https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Analysis_TheHub.png) |
+| Merchant |![](https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Analysis_HubMerchant.jpg ) |
+| Harold | ![](https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Analysis_Harold.png)|
+| Brotherhood of Steel | ![](https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Analysis_Brotherhood.png)|
+
 On the way to the water pump, we must cross **Necropolis** a city located in the **Bakersfield** ruins at south California where there is a sewer that we must access to reach the water tank. In our stay in **Necropolis** we will meet ghoul **Seth** that tells us that the water pump is broken so it will be useless to access it.
 
-Even knowing this information about the water pump, we decide to continue with our path and we face a supermutant called **Harry** which we must eliminate to access the water pump. After defeating Harry we access shelter 12 and get the chip. Now our next step will be return to Shelter 13, but now we must face ghoulst that turn against us because we stole the water pump chip.
+Even knowing this information about the water pump, we decide to continue with our path and we face a supermutant called **Harry** which we must eliminate to access the water pump. After defeating Harry we access shelter 12 and get the chip. Now our next step will be return to Shelter 13, but now we must face ghouls that turn against us because we stole the water pump chip.
+
+| | |
+|:-:|:-:|
+| Seth | ![](https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Analysis_Seth.png) |
+| Supermutant Harry | ![](https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Analysis_Harry.png) |
 
 
 We are again into Shelter 13 ready to talk with Jacoren, where we give him the chip. Jacoren let us know about other problem and give us a new mission, find a supermutant focus. Jacoren believe that they are being created artificially.
@@ -124,4 +144,13 @@ Through the **Brotherhood of Steel** and other allies we can obtain the location
 
 When we reach the location we discover a sect called **Children of the Cathedral** leaded by the **Master**. His goal was none other than to create the next race of super humans where they sought the cessation of wars. Later we met the Master a deformed creature formed by radiation. Master was also a Shelter 8 partner of ghoul **Harold**. Master was convinced to dominate the world with his super-army. After defeating Master and destroying the military base, we decided to return definitively to refuge 13.
 
+| | |
+|:-:|:-:|
+| Children of Cathedral | ![](https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Analysis_ChildrenOFCathedral.jpg) | 
+| Master | ![](https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Analysis_Master.png) |
+
 Once we return to Shelter 13, Jacoren congratulates us, we saved the Shelter and also human race, even Jacoren forces us to leave the shelter. Our influence now can be negative to motivate others to leave the Shelter.
+
+| | |
+|:-:|:-:|
+| Endgame | ![](https://steamuserimages-a.akamaihd.net/ugc/964232955165155282/0E63AD9A1365F6CA99A0460C463A48E51E29AB4A/) | 
