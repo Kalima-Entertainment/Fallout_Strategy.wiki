@@ -139,10 +139,10 @@ In the production plan it is explained in which sprint we are going to implement
 ### 0.4
 * Event system.
 * Buildings fully implemented.
-* Wild animals. 
-### 0.5
 * Pause menu.
+### 0.5
 * Fog of War.
+* Wild animals. 
 * Particles systems implemented.  
 ### Sprint 3
 ### 0.6
