@@ -10,9 +10,6 @@ In this section, we'll explain the tools, methods, parameters and test that we'l
   * [Labels](#Labels)
   * [Other Parameters](#Other-Parameters)
 * [Workflows used ](#Workflows-used)  
-  * [Pre-production](#Pre-production) 
-  * [Alpha](#Alpha)
-  * [Gold](#Gold) 
 * [Process for Quality Testing](#Process-for-Quality-Testing)
 
 # Milestone delivery protocol
@@ -80,11 +77,8 @@ All reported issues must follow the issue template guidelines in order the ensur
 **Milestone:** The issue will be assigned to the milestone in which we are currently working.
 
 # Workflows used 
-## Pre-production
-
-## Alpha
-
-## Gold
+This is the workflow that we'll be using for our QA tests:
+![Workflows](QAWorkflow.png)
 
 # Process for Quality Testing
 ## Internal QA test
