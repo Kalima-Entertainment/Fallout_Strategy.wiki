@@ -16,7 +16,8 @@ Although Fallout was supposedly in the year 2161, it has a unique style that cap
 
 We would like to do a RTS that follows that Fallout vibe and give the feeling of being in that post-nuclear world.
 
-![df50392388bffacb76685c4fcab49a0c](https://user-images.githubusercontent.com/47743853/76120064-ff67bd80-5ff0-11ea-9247-8ebb5e45b4b1.jpg)
+
+<img src="https://user-images.githubusercontent.com/47743853/76120064-ff67bd80-5ff0-11ea-9247-8ebb5e45b4b1.jpg"  height="500"></img>
 
 ## Characters
 
