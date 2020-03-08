@@ -9,7 +9,7 @@
 * [Analysis of the mood and the intention](#Analysis-of-the-mood-and-the-intention-behind-the-graphics)
 * [Technical Guideline](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/Art-Bible#technical-guideline)
 
-This document includes all the art that will be used and concept art of any new art needed to support our new features. Also, we describe the visual look, the mood and the intention behind the graphics for our game Fallout Strategy. It explains the game’s overall art style as well as providing descriptions, concept art and screenshots for all the heads up displays, character models, in-game assets and grounds. Also, this document is created with the intention of setting our artistic goals and to have an art guide when making the game.
+This document includes all the art that will be used. Also, we describe the visual look, the mood and the intention behind the graphics for our game Fallout Strategy. It explains the game’s overall art style as well as providing descriptions, concept art and character models, in-game assets and grounds. Also, this document is created with the intention of setting our artistic goals and to have an art guide when making the game.
 
 We have included all the sprites that we are going to use here. Including characters, grounds, assets, and buildings. 
 
@@ -21,6 +21,8 @@ We would like to do a RTS that follows that Fallout vibe and give the feeling of
 
 
 <img src="https://user-images.githubusercontent.com/47743853/76120064-ff67bd80-5ff0-11ea-9247-8ebb5e45b4b1.jpg"  height="500"></img>
+
+
 
 ## Characters
 
@@ -100,7 +102,11 @@ The colors of the characters, buildings and grounds are painted in bold colors d
 
 ![6a00d834515e6669e2019b0465c8e2970d](https://user-images.githubusercontent.com/47743853/76119627-21147500-5ff0-11ea-95a0-dac52125910e.jpg)
 
-We tried to honor the aesthetics and essence of the original Fallout's. With a predominance of green and brown tones, simulating a post-nuclear war world.
+Fallout 1 and 2 made a strong visual statement with a heavily controlled palette and moody art design that conveyed the bleakness of the world. They use a varied palette with vibrant accent colors to create emotional range. This apressive atmposphere can take its tall on a player emotionally, and we would like to move recreate it for our game. 
+
+We love the story of that game. The fact about the despair of barely surviving to one of rebuilding and looking to the future of humanity. We would like to transmits a post-apocalyptic atmosphere like all Fallout classic games. We will try to honor the aesthetics and essence of the original Fallout's. With a predominance of green and brown tones, simulating a post-nuclear war world.
+
+
 
 # Technical Guideline
 Due to future code implementation and because part of the art will be used for creating animations, we had to make sure that all our file were saved in .PNG format.
