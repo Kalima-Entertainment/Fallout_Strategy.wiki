@@ -7,6 +7,7 @@
   * [Grounds](#Grounds)
   * [Font](#Font)
 * [Analysis of the mood and the intention](#Analysis-of-the-mood-and-the-intention-behind-the-graphics)
+* [Technocal Guideline](https://github.com/Kalima-Entertainment/Fallout_Strategy/wiki/Art-Bible#technical-guideline)
 
 This document includes all the art that will be used and concept art of any new art needed to support our new features. Also, we describe the visual look, the mood and the intention behind the graphics for our game Fallout Strategy. It explains the game’s overall art style as well as providing descriptions, concept art and screenshots for all the heads up displays, character models, in-game assets and grounds. Also, this document is created with the intention of setting our artistic goals and to have an art guide when making the game.
 
