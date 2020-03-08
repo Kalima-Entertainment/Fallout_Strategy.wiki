@@ -17,7 +17,7 @@ From a technical point of view, our main objective is to create an intuitive and
 
 # Main Menu UI
 
-Main Menu is the first screen you see when you enter the game, is composed by a background photograph and a serie of buttons options:
+Main Menu is the first screen you see when you enter the game, is composed by a background texture and a serie of buttons options:
 
 * New Game Button: If is the first time you are playing charge a new game if you played before this button overwrite the last game.
 * Load Game Button: Load the last game you played.
