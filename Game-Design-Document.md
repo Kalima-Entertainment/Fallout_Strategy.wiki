@@ -106,7 +106,7 @@ Each faction has three different units, <i> Gatherer, Melee and Ranged </i> and 
 | ------------- | ------------- |--------------------- | ------------- |
 | <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/base_brother.png"></img> | Base | 32.000 | It's main function is to create gatherers and to stack resources |
 | <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/laboratory_brother.png"></img> | Laboratory | 24.000 | It's main function is to conduct all the investigations to unlock differents boosts |
-| <i><b>TO BE DEFINED</b></i> | Barrack | 28.000 | It's main function is to create melee and ranged units |
+| <img src="https://raw.githubusercontent.com/Kalima-Entertainment/Fallout_Strategy/master/Wiki/BarraconBrotherhood.png"> | Barrack | 28.000 | It's main function is to create melee and ranged units |
 
 
 #### Super Mutants
