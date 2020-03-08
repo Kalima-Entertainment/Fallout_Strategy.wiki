@@ -124,7 +124,7 @@ We are in the year 2161 and our main character belongs to the 13th Vault. Everyt
 
 Our next step it's travel to the **Vault 15**, then we arrive at **Shady Sands** a city founded by Vault 15 survivors. Shady Sands it's now the new capital of the Republic of California and one of the biggest settlements after the war, in this city we give our first steps to get money and equipment to continue our mission.
 
-After this, we go to the Vault 15 to obtain the chip that we were entrusted to find, after a hard search we discover that the chip is in another place and not in there 15 as expected. Now our character is forced to explore other alternatives.
+After this, we go to the Vault 15 to obtain the chip that we were entrusted to find, after a hard search we discover that the chip is in another place and not in there as expected. Now our character is forced to explore other alternatives.
 
 | | |
 |:-:|:-:|
