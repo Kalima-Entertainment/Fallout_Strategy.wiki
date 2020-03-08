@@ -15,7 +15,7 @@ In this section, we'll explain the tools, methods, parameters and test that we'l
   * [Gold](#Gold) 
 * [Process for Quality Testing](#Process-for-Quality-Testing)
 
-# Milestone-delivery-protocol
+# Milestone delivery protocol
 ## Big Releases
 We'll do a major internal QA testing one week before the delivery of bigger milestones, done both with team members and external users. After the issues have been detected and reported, we'll be fixing them in the week we have of security margin.
 
@@ -28,14 +28,14 @@ We'll do a major internal QA testing one week before the delivery of bigger mile
 ## Small Milestones
 We'll make a weekly build, followed by a QA test session in order to detect weekly issues and to report them to fix them as soon as possible.
 
-# Software-to-be-used
+# Software to be used
 ## Github Issues
 In order to report and solve bugs we'll be using Github Issues.
 All reported issues must follow the issue template guidelines in order the ensure that the process is efficient.
 
 ![GitHub Issues](https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/github_issues.gif)
 
-# Bug-Report-Parameters
+# Bug Report Parameters
 ![Template](https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/issue_template.PNG)
 ## Template
 **Summary:** Explain briefly (1-2 sentences) what is the issue. 
@@ -73,18 +73,18 @@ All reported issues must follow the issue template guidelines in order the ensur
 * **Invalid:** Issue marked as invalid because it doesn't comply with the reporting requirements.
 * **WontFix: The bug has been detected and reported**
 
-## Other-Parameters
+## Other Parameters
 **Assignees:** Person assigned to fix the issue.
 **Labels:** Indicates information about the bug that will be seen in a sight.
 **Projects:** We won't use that property as we'll only use one project.
 **Milestone:** The issue will be assigned to the milestone in which we are currently working.
 
-# Workflows-used 
+# Workflows used 
 ## Pre-production
 
 ## Alpha
 
 ## Gold
 
-# Process-for-Quality-Testing
+# Process for Quality Testing
 
