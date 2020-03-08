@@ -78,7 +78,7 @@ All reported issues must follow the issue template guidelines in order the ensur
 
 # Workflows used 
 This is the workflow that we'll be using for our QA tests:
-![Workflows](QAworkflow.png)
+![Workflows](https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/QAworkflow.png)
 
 # Process for Quality Testing
 ## Internal QA test
