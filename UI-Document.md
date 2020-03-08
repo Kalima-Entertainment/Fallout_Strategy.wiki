@@ -24,7 +24,7 @@ Main Menu is the first screen you see when you enter the game, is composed by a 
 * Close Button: Close the game.
 * Credits Button: Display the credits of the game.
 
-<img src="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Fallout%20Main%20Menu.png"  height="300"></img>
+<img src="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Main%20Menu%20interface.png"  height="500"></img>
 
 
 * Setting Button: Open a menu with some characteristics:
@@ -41,7 +41,7 @@ Main Menu is the first screen you see when you enter the game, is composed by a 
 
 In this menu you can choose the faction you are going to play at the start of the game. Appears a photo of the four gatherers of each faction and under the initial troops of each type.
 
-<img src="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Select%20Faction.png?raw=true"  height="300"></img>
+<img src="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Select%20Faction.png?raw=true"  height="500"></img>
 
 ***
 
