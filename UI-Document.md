@@ -60,9 +60,9 @@ During the game you can unlock the three factions that are remaining, if the fac
 
 Also when you open the Pause menu you can return to the game, exit the game or change the settings.
 
-<img src="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Pause%20Interface.png?raw=true"  height="500"></img>
+<img src="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Pause%20Interface.png?raw=true"  height="250"></img>
 
-<img src="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/SettingsPause%20Inteface.png?raw=true"  height="500"></img>
+<img src="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/SettingsPause%20Inteface.png?raw=true"  height="250"></img>
 
 
 ***
