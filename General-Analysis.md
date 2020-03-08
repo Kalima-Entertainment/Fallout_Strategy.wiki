@@ -133,7 +133,7 @@ After this, we go to the Vault 15 to obtain the chip that we were entrusted to f
 
 After exploring in search of another chip, we arrive to **The Hub**, a major trading city, where we negotiate with some water merchants, who will allow us to send this resource to our vault and obtain more time while we continue our mission and look for a chip replacement.
 
-During our stay in **The Hub**, we meet the **Brotheerhood of Steel**, a techno-religious military organization that aims to rebuild the pre-war world. In this place we meet **Harold**, a human severely affected by radiation, also known as **Ghouls**. Talking with Harold allow us to discover a location of a water tank where we can possibly find the chip replacement.
+During our stay in **The Hub**, we meet the **Brotheerhood of Steel**, a techno-religious military organization that aims to rebuild the pre-war world. In this place we meet **Harold**, a human severely affected by radiation, also known as **Ghouls**. Talking with Harold allows us to discover the location of a water tank where we can possibly find the chip replacement.
 
 | | |
 |:-:|:-:|
