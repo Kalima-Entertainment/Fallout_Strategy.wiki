@@ -104,6 +104,24 @@ We are in the year 2161 and our main character belongs to shelter 13. Everything
 
 ![Vault 13 Entry](https://i.imgur.com/RmnDnSV.jpg)
 
-**WIP**
+Our next step it's advance in the direction of **Shelter 15**, we walk to discover **Shandy Sands** founded by Shelter 15 vaults. Shandy Sands it's now the new capital of the Republic of California and one of the biggest settlements after the war, in this city we give our first steps to get money and equipment to continue our mission.
+
+For this, we go to the SHelter 15 to obtain the chip that we were entrusted to find, after an arduous search we discovered that the chip is in another place and not in the Shelter 15 as we expected, so we can not bring it from back home, in this way our character is forced to explore other routes.
 
 
+After exploring in search of another chip, we arrive to **The Hub**, a major trading city, were we negotiate with some water merchants, who will allow us to send this resource to our shelter and obtain more time while we continue our mission searching a chip replacement.
+
+During our stay in **The Hub**, we discover the **Brotheerhood of Steel**, a techno-religious military organization that aims to rebuild the pre-war world. In this place we met **Harold**, a human severely affected by radiation, also known as **Ghouls**. Talking with Harold allow us to discover a location of a water tank where we can possibly find the chip replacement.
+
+On the way to the water pump, we must cross **Necropolis** a city located in the **Bakersfield** ruins at south California where there is a sewer that we must access to reach the water tank. In our stay in **Necropolis** we will meet ghoul **Seth** that tells us that the water pump is broken so it will be useless to access it.
+
+Even knowing this information about the water pump, we decide to continue with our path and we face a supermutant called **Harry** which we must eliminate to access the water pump. After defeating Harry we access shelter 12 and get the chip. Now our next step will be return to Shelter 13, but now we must face ghoulst that turn against us because we stole the water pump chip.
+
+
+We are again into Shelter 13 ready to talk with Jacoren, where we give him the chip. Jacoren let us know about other problem and give us a new mission, find a supermutant focus. Jacoren believe that they are being created artificially.
+
+Through the **Brotherhood of Steel** and other allies we can obtain the location of an old military base where these Supermutants are being created by the Forced Evolutionary Virus (FEV).
+
+When we reach the location we discover a sect called **Children of the Cathedral** leaded by the **Master**. His goal was none other than to create the next race of super humans where they sought the cessation of wars. Later we met the Master a deformed creature formed by radiation. Master was also a Shelter 8 partner of ghoul **Harold**. Master was convinced to dominate the world with his super-army. After defeating Master and destroying the military base, we decided to return definitively to refuge 13.
+
+Once we return to Shelter 13, Jacoren congratulates us, we saved the Shelter and also human race, even Jacoren forces us to leave the shelter. Our influence now can be negative to motivate others to leave the Shelter.
