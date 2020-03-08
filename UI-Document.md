@@ -40,7 +40,7 @@ Main Menu is the first screen you see when you enter the game, is composed by a 
 ***
 # Select Faction UI
 
-In this menu you can choose the faction you are going to play at the start of the game. Appears a photo of the four gatherers of each faction and under the initial troops of each type.
+In this menu you can choose the faction that you are going to play with. For a better visualization there are a photos of the four gatherers of each faction and under the initial troops of each type.
 
 <img src="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Select%20Faction.png?raw=true"  height="500"></img>
 
