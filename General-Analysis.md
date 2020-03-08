@@ -44,9 +44,9 @@ Previous games have several elements in common with Fallout like:
 * Loot and Equipment
 * Fast action
 
-Differences with these games will be:
+Differences betweeen these games are:
 
-* Use of magic as a unique element
+* Use of magic as a unique element and as a weapon: _Spells, Potions..._
 * More freedom to customize your character as RPG
 * Worlds built on Fantasy
 
@@ -128,7 +128,7 @@ For this, we go to the Shelter 15 to obtain the chip that we were entrusted to f
 
 | | |
 |:-:|:-:|
-| Shady Sands| <img src="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Analysis_ShadySands.jpg" width="600" height="400" /> |
+| Shady Sands | <img src="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Analysis_ShadySands.jpg" width="600" height="400" /> |
 
 
 After exploring in search of another chip, we arrive to **The Hub**, a major trading city, were we negotiate with some water merchants, who will allow us to send this resource to our shelter and obtain more time while we continue our mission searching a chip replacement.
@@ -137,7 +137,7 @@ During our stay in **The Hub**, we discover the **Brotheerhood of Steel**, a tec
 
 | | |
 |:-:|:-:|
-| The Hub| <img src="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Analysis_TheHub.png" width="600" height="400" />|
+| The Hub | <img src="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Analysis_TheHub.png" width="600" height="400" />|
 | Merchant |<img src="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Analysis_HubMerchant.jpg" width="600" height="400" />|
 | Harold |  <img src="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Analysis_Harold.png" width="600" height="400" />|
 | Brotherhood of Steel | <img src="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Analysis_Brotherhood.png" width="600" height="400" />|
