@@ -144,7 +144,7 @@ During our stay in **The Hub**, we meet the **Brotheerhood of Steel**, a techno-
 
 On the way to the water pump, we must cross **Necropolis** a city located in the **Bakersfield** ruins at south California where there is a sewer that we must access to reach the water tank. In our stay in **Necropolis** we will meet a ghoul  called **Seth** that tells us that the water pump is broken so it will be useless to access it.
 
-Even knowing this information about the water pump, we decide to continue with our path and we face a supermutant called **Harry** which we must eliminate to access the water pump. After defeating Harry we access the 12th vault and get the chip. Now our next step will be return to Vault 13, but now we must face the ghouls that turn against us because we stole their water pump chip.
+Even knowing this information about the water pump, we decide to continue with our path and we face a supermutant called **Harry** which we must eliminate to access the water pump. After defeating Harry we access the 12th vault and get the chip. Now our next step will be return to Vault 13, but we must face the ghouls we met before that turned against us because we stole their water pump chip.
 
 | | |
 |:-:|:-:|
