@@ -24,7 +24,7 @@ Main Menu is the first screen you see when you enter the game, is composed by a 
 * Close Button: Close the game.
 * Credits Button: Display the credits of the game.
 
-<img src="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Main%20Menu%20interface.png"  height="500"></img>
+<img src="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Main%20Menu%20interface.png"  height="600"></img>
 
 
 * Setting Button: Open a menu with some characteristics:
