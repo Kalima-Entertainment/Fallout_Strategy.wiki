@@ -163,7 +163,7 @@ When we reach that location we discover a sect called **Children of the Cathedra
 | Master | <img src="https://github.com/Kalima-Entertainment/Fallout_Strategy/blob/master/Wiki/Analysis_Master.png" width="600" height="400" /> | 
 
 
-Once we return to our vault, Jacoren congratulates us, we saved the lives of the vault's residents and also the future of the human race. After that Jacoren betrays us and forces us to leave the vault. The reason he gives us is that our influence can be negative and motivate others to leave.
+Once we return to our vault, Jacoren congratulates us, we saved the lives of the vault's residents and also the future of the human race. After that he betrays us and forces us to leave the vault. The reason he gives us is that our influence can be negative and motivate others to leave.
 
 | | |
 |:-:|:-:|
